@@ -1,7 +1,7 @@
 import React from 'react';
 
 import './Footer.css';
-import Socials from './Socials'
+import Socials from './parts/Socials'
 
 function Footer() {
 

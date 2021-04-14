@@ -1,6 +1,6 @@
 .App {
   text-align: center;
-  padding: 10% 17.5%;
+  padding: 10% 15%;
   background: linear-gradient(180deg, rgba(94, 217, 206, 0.3) 0%, rgba(255, 255, 255, 0) 50%);
 }
 
@@ -23,11 +23,11 @@
   align-items: center;
   justify-content: center;
   font-size: calc(10px + 2vmin);
-  color: white;
+  color: #F2F2F2;
 }
 
 .App-link {
-  color: #61dafb;
+  color: #5ED9CE;
 }
 
 @keyframes App-logo-spin {
@@ -37,4 +37,11 @@
   to {
     transform: rotate(360deg);
   }
+}
+
+@media screen and (min-width: 576px) {
+  .App {
+    padding: 10% 17.5%;
+  }
+
 }

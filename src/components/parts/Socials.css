@@ -8,19 +8,38 @@ ul {
     margin: 0;
 }
 
+.social-object, .social-icon, .icon-background {
+    transition: all 250ms ease-in-out;
+}
 
 .social-object {
-    font-size: 15px;
+    font-size: 18px;
     text-decoration: none;
     margin: 3px;
+}
+
+.social-object:hover {
+    transform: scale(1.1);
+}
+
+.social-object:hover .icon-background{
+    color: #5ED9CE;
 }
 
 .social-icon{
     color: #191919;
 }
 
+.social-icon:hover{
+
+}
+
+.icon-background:hover {
+
+}
+
 .icon-background{
-    color: white;
+    color: #F2F2F2;
 }
 
 @media screen and (min-width: 576px) {

@@ -2,6 +2,8 @@
 
 }
 
+
+
 a:hover {
     text-decoration: none;
     color: #191919;
@@ -20,6 +22,7 @@ p {
 
 .col {
     padding: 0;
+    margin-bottom: 15px;
 }
 
 .col-sm {
@@ -48,28 +51,33 @@ p {
 
 .resume-btn-holder {
     display: flex;
-    justify-content: center;
+    justify-content: start;
     align-items: center;
 
+    min-width: 130px;
     padding: 0;
+}
+
+.resume-btn:hover {
+    transform: scale(1.05);
+    color: #5ED9CE;
 }
 
 .resume-btn{
     text-decoration: none;
-    color: #191919;
+    /** color: #191919;
+    background: #5ED9CE;
+    **/
+
+    color: #f2f2f2;
     padding: 5px;
     font-weight: 700;
     letter-spacing: 0.03em;
-    font-size: 11px;
-    background: #5ED9CE;
     border-radius: 40px;
-    width: 100%;
+    border: 3px solid;
+    width: 60%;
 
     transition: all 250ms ease-in-out;
-}
-
-.resume-btn:hover {
-    transform: scale(1.05)
 }
 
 .pfp-holder {
@@ -77,6 +85,7 @@ p {
     display: flex;
     justify-content: center;
     padding: 0;
+    margin-bottom: 50px;
 }
 
 .pfp {
@@ -88,7 +97,7 @@ p {
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    background-image: url("images/pfp.jpg");
+    background-image: url("../images/pfp.jpg");
 }
 
 .socials-holder {
@@ -106,6 +115,7 @@ p {
 
     .pfp-holder, .resume-btn-holder {
         max-width: 200px;
+        margin-bottom: 15px;
     }
 
     .profile-descrip, .socials-holder {
@@ -116,6 +126,7 @@ p {
 
     }
 
+
     .col-sm {
         width: 200px;
     }
@@ -124,6 +135,10 @@ p {
         width: 20vw;
         height: 20vw;
         max-height: 200px;
+    }
+
+    .resume-btn-holder{
+        justify-content: center;
     }
 
     .resume-btn {
@@ -147,6 +162,7 @@ p {
 
     .socials-holder {
         transform: translateX(-10px);
+        text-align: left;
     }
 
 }

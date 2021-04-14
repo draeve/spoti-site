@@ -1,0 +1,10 @@
+
+.topic-card {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+
+.thumbnail {
+
+}
