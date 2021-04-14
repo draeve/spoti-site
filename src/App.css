@@ -1,5 +1,7 @@
 .App {
   text-align: center;
+  padding: 10% 17.5%;
+  background: linear-gradient(180deg, rgba(94, 217, 206, 0.3) 0%, rgba(255, 255, 255, 0) 50%);
 }
 
 .App-logo {

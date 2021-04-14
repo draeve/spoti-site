@@ -1,0 +1,23 @@
+{
+  "7wc": {
+    "name": "7 Week Challenge",
+    "tagline": "Co-Director",
+    "start": "Oct 2020",
+    "end": "Present",
+    "links": {
+      "main": "https://7wc.vmcs.club",
+      "github": "http://github.com/masseyhacks"
+    },
+    "description": "The 7 Week Challenge (7WC) is a series of free virtual workshops, activities, and challenges dedicated to exposing students of all skill levels to the different aspects of computer science and technology, such as web development, algorithmic programming, game development, cybersecurity, and more."
+  },
+  "masseyhacks": {
+    "name": "MasseyHacks",
+    "tagline": "Co-Director and Head of Funding",
+    "start": "May 2020",
+    "end": "Present",
+    "links": {
+      "main": "https://masseyhacks.ca"
+    },
+    "description": "MasseyHacks is Canada’s oldest and largest high school hackathon, where over 200 students from across the world come together to learn and create. Through mentors, activities, workshops, and tailored learning streams, this 36-hour online event opens the door to students to the world of computer science and technology."
+  }
+}
