@@ -2,6 +2,7 @@ import React from 'react';
 
 import './Splash.css';
 import Socials from './parts/Socials'
+import Resume from './parts/Resume'
 
 function Splash() {
 
@@ -10,7 +11,7 @@ function Splash() {
     //https://tilomitra.github.io/infinite/
     //maybe make a loading screen?
     return (
-        <div className="splash-intro">
+        <section id="home" className="splash-intro">
             <div className="row">
                 <div className="col col-sm pfp-holder">
                     <div className="pfp"/>
@@ -25,13 +26,13 @@ function Splash() {
 
             <div className="row">
                 <div className="col col-sm resume-btn-holder">
-                    <a className="resume-btn" href="resume.pdf">RESUME</a>
+                    <Resume />
                 </div>
                 <div className="col col-md socials-holder">
                     <Socials />
                 </div>
             </div>
-        </div>
+        </section>
     )
 }
 

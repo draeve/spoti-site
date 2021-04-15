@@ -1,0 +1,23 @@
+
+.topic-header {
+    color: white;
+    font-size: 28px;
+    font-weight: 700;
+    border-bottom: 1px solid #333333;
+}
+
+.topic-wrapper {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.card-wrapper {
+    padding: 2%;
+}
+
+.topic-card-container {
+    display: inline-flex;
+    width: 19vw;
+    height: 25vw;
+
+}

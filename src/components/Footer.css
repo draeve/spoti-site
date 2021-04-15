@@ -1,0 +1,42 @@
+.footer {
+    text-align: center;
+    padding: 8% 20%;
+    border-top: 1px solid #333;
+}
+
+.footer *{
+    margin-bottom: 20px;
+    list-style-type: none;
+}
+
+.footer a{
+    color: #F2F2F2;
+}
+
+.footer a:hover{
+    color: #5ED9CE;
+}
+
+.contact {
+    text-align: left;
+}
+
+.contact-nav-wrapper {
+
+}
+
+.resume-copyright-wrapper {
+    width: 100%;
+    display: block;
+    text-transform: uppercase
+}
+
+.resume-copyright-wrapper *{
+    text-align: center;
+}
+
+.nav {
+    text-transform: uppercase;
+    text-align: right;
+    display: block;
+}

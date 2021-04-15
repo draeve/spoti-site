@@ -4,7 +4,7 @@ import swal from 'sweetalert';
 import './Modal.css';
 
 function Modal() {
-    swal("Hello World")
+    //swal("Hello World")
 
     return (
         <div>
