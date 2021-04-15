@@ -1,5 +1,6 @@
 {
   "hosting": {
+    "site": "spotisite",
     "public": "build",
     "ignore": [
       "firebase.json",
