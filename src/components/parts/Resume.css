@@ -1,5 +1,3 @@
-
-
 .resume-btn:hover {
     transform: scale(1.05);
     color: #5ED9CE;
@@ -14,6 +12,7 @@
 }
 
 .resume-btn{
+    max-width: 250px;
     text-decoration: none;
     text-transform: uppercase;
     /** color: #191919;
@@ -31,7 +30,6 @@
 .resume-btn a{
     color: #f2f2f2;
 }
-
 
 @media screen and (min-width: 576px) {
     .resume-btn {

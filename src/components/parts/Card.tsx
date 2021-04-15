@@ -16,14 +16,21 @@ handleClick: any | undefined;}) {
         tagline = props.tagline,
         tagArr = props.tags,
     handleClick = props.handleClick,
-    imgPath = '../images/' + image;
+    imgPath = '/images/' + image;
+
+
+    var imgStyle = {
+        backgroundImage: `url(${imgPath})`
+    }
+
+    console.log(imgStyle)
 
     //<img src={require(`${imgPath}`)} />
     //find a way to dynamically import images
     return (
         <div className="topic-card" onClick={handleClick}>
             <div className="thumbnail">
-
+                <div className="thumbnail-inner" style={imgStyle}/>
             </div>
 
             <div className="topic-info">
