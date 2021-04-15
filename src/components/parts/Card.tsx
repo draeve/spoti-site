@@ -20,17 +20,18 @@ handleClick: any | undefined;}) {
 
 
     var imgStyle = {
-        backgroundImage: `url(${imgPath})`
-    }
+        backgroundImage: `url(${imgPath}) !important`
+    };
 
-    console.log(imgStyle)
+    console.log(imgStyle);
 
     //<img src={require(`${imgPath}`)} />
     //find a way to dynamically import images
     return (
         <div className="topic-card" onClick={handleClick}>
             <div className="thumbnail">
-                <div className="thumbnail-inner" style={imgStyle}/>
+                <div className="thumbnail-inner" style={{ backgroundImage: `url("${imgPath}")`, height: 100, width: 100 }}/>
+
             </div>
 
             <div className="topic-info">
