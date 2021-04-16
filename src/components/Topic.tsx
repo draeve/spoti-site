@@ -1,5 +1,7 @@
 import React from 'react';
-import swal from 'sweetalert';
+
+import Swal2 from 'sweetalert2'
+import withReactContent from 'sweetalert2-react-content'
 
 import ProjectInfo from '../docs/projects.json'
 import ExperienceInfo from '../docs/experience.json'
@@ -10,11 +12,53 @@ import Card from './parts/Card'
 import Modal from './parts/Modal'
 import {setDefaults} from "sweetalert/typings/modules/options";
 
-function handleClick(props: any | undefined) {
+const Swal = withReactContent(Swal2)
+
+function handleClick() {
     return (
-        <h1>props.name</h1>
+        Swal.fire({
+            showConfirmButton: false,
+            showCloseButton: true,
+            showCancelButton: false,
+            showClass: {
+                popup: 'animate__animated animate__fadeOutUp',
+            },
+            hideClass: {
+                popup: 'animate__animated animate__fadeOutDown',
+            }
+            },
+        )
     )
 }
+
+    //     swal( {
+    //         buttons: [false, false],
+    //         content: (
+    //             <Modal image={props.image}
+    //                    section={props.section}
+    //                    name={props.name}
+    //                    tagline={props.tagline}
+    //                    start={props.start}
+    //                    end={props.end}
+    //                    links={props.links}
+    //                    description={props.description}
+    //                    tags={props.tags}
+    //             />
+    //         )
+    //     }
+    // );
+
+    // swal({
+    //     showConfirmButton: false,
+    //     showCloseButton: true,
+    //     showCancelButton: false,
+    //     html: htmlContent,
+    //     showClass: {
+    //         popup: 'animated fadeIn faster',
+    //     },
+    //     hideClass: {
+    //         popup: 'animated fadeOut faster',
+    //     }
 
 // integrate card click thing
 function Topic(props: { section: any; header: any; }) {
@@ -30,9 +74,9 @@ function Topic(props: { section: any; header: any; }) {
 
             <div className="card-wrapper">
                 {sectionContent.map((topicInfo: { image: string; name: any; tagline: any; tags: any; }) => (
-                        <div className="topic-card-container">
-                            <Card handleClick={handleClick(topicInfo)}
-                                  image={topicInfo.image}
+                        <div className="topic-card-container" onClick={handleClick}>
+                            <Card
+                                image={topicInfo.image}
                                   title={topicInfo.name}
                                   tagline={topicInfo.tagline}
                                   tags={topicInfo.tags}

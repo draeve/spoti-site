@@ -25,14 +25,27 @@
 .thumbnail {
     min-height: 50px;
     min-width: 50px;
+    height: 60%;
+    width: 100%;
+}
+
+.thumbnail-inner {
+    border-radius: 2px;
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
+    height: 100%;
+    width: 100%;
 }
 
 .topic-info {
     width: 100%;
     bottom: 0;
+    padding: 15px 5px;
+}
+
+.topic-info * {
+    padding-top: 10px;
 }
 
 .title {
@@ -44,28 +57,4 @@
 .tagline {
     color: #BDBDBD;
     font-size: 12px;
-}
-
-.software-tag {
-    color: #5ED9CE;
-}
-
-.design-tag {
-    color: #EB5E55;
-}
-
-.tags {
-    display: inline-flex;
-}
-
-.tags *{
-    padding: 3px 12px;
-    border-radius: 30px;
-    border: 1px solid;
-    margin: 5px;
-    font-size: 9px;
-    font-weight: lighter;
-    min-width: 30px;
-    max-width: 100px;
-    text-transform: uppercase;
 }
