@@ -14,23 +14,6 @@ import {setDefaults} from "sweetalert/typings/modules/options";
 
 const Swal = withReactContent(Swal2)
 
-function handleClick() {
-    return (
-        Swal.fire({
-            showConfirmButton: false,
-            showCloseButton: true,
-            showCancelButton: false,
-            showClass: {
-                popup: 'animate__animated animate__fadeOutUp',
-            },
-            hideClass: {
-                popup: 'animate__animated animate__fadeOutDown',
-            }
-            },
-        )
-    )
-}
-
     //     swal( {
     //         buttons: [false, false],
     //         content: (
@@ -64,17 +47,41 @@ function handleClick() {
 function Topic(props: { section: any; header: any; }) {
     var section = props.section,
         header = props.header;
-
-
     var sectionContent = ContentInfo.filter(a => a.section == section)
+
+
     // @ts-ignore
     return (
         <section id={section} className="topic-wrapper">
             <div className="topic-header">{header}</div>
 
             <div className="card-wrapper">
-                {sectionContent.map((topicInfo: { image: string; name: any; tagline: any; tags: any; }) => (
-                        <div className="topic-card-container" onClick={handleClick}>
+                {sectionContent.map((topicInfo) => (
+                        <div className="topic-card-container" onClick={ () => {
+
+                            var modalContent =
+                                <Modal image={topicInfo.image}
+                                       section={topicInfo.section}
+                                       name={topicInfo.name}
+                                       tagline={topicInfo.tagline}
+                                       start={topicInfo.start}
+                                       end={topicInfo.end}
+                                       links={topicInfo.links}
+                                       description={topicInfo.description}
+                                       tags={topicInfo.tags}
+                                />;
+
+
+                            return (
+                                Swal.fire({
+                                    html: modalContent,
+                                    showConfirmButton: false,
+                                    showCloseButton: true,
+                                    showCancelButton: false,
+                                })
+                            )
+
+                        }}>
                             <Card
                                 image={topicInfo.image}
                                   title={topicInfo.name}

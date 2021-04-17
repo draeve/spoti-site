@@ -59,7 +59,8 @@
     "start": "May 2020",
     "end": "Present",
     "links": {
-      "main": "https://masseyhacks.ca"
+      "main": "https://masseyhacks.ca",
+      "github": "https://masseyhacks.ca"
     },
     "tags": ["design", "software"],
     "image": "throwing computer out the window.jpg",
