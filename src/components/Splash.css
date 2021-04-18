@@ -1,5 +1,5 @@
 .splash-intro {
-
+    flex-direction: column;
 }
 
 a:hover {
@@ -15,7 +15,8 @@ p {
 }
 
 .row {
-    padding: 5px 0;
+    padding: 5px 20px;
+    flex: fit-content;
 }
 
 .col {
@@ -85,6 +86,7 @@ p {
 
     .row {
         padding-bottom: 30px;
+        display: flex;
     }
 
     .profile-item {

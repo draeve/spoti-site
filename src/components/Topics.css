@@ -1,3 +1,7 @@
+.topic-card-container {
+    margin: 10px;
+
+}
 
 .topic-header {
     color: white;
@@ -12,18 +16,33 @@
 }
 
 .card-wrapper {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: scroll;
+
     padding: 2%;
+    -webkit-overflow-scrolling: touch;
 }
 
-.topic-card-container {
-    display: inline-flex;
-    width: 19vw;
-    height: 24vw;
+.card-wrapper::-webkit-scrollbar {
+    display: none;
 }
 
 
 
 @media screen and (min-width: 576px) {
+    .topic-card-container {
+        background: #191919;
+        display: inline-flex;
 
+        max-width: 30%;
+        min-height: 300px;
+        margin: 1%;
+    }
+
+    .card-wrapper {
+        flex-wrap: wrap;
+        width: 60vw;
+    }
 
 }

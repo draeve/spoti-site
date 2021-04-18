@@ -1,7 +1,7 @@
 .App {
   text-align: center;
-  padding: 10% 15%;
-  background: linear-gradient(180deg, rgba(94, 217, 206, 0.3) 0%, rgba(255, 255, 255, 0) 20%);
+  padding: 10% 20px;
+  background: linear-gradient(180deg, rgba(94, 217, 206, 0.3) 0%, rgba(255, 255, 255, 0) 20%), #191919;
 }
 
 .App-logo {
@@ -29,6 +29,8 @@
 .App-link {
   color: #5ED9CE;
 }
+
+
 
 @keyframes App-logo-spin {
   from {

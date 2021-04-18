@@ -4,15 +4,13 @@
 }
 
 .resume-btn, .resume-btn a{
+    transition: all 250ms ease-in-out;
     color: #f2f2f2;
 }
 
-.resume-btn *{
-
-}
 
 .resume-btn{
-    max-width: 250px;
+    max-width: 200px;
     text-decoration: none;
     text-transform: uppercase;
     /** color: #191919;
@@ -33,6 +31,7 @@
 
 @media screen and (min-width: 576px) {
     .resume-btn {
+        max-width: 250px;
         width: 20vw;
         font-size: 16px;
         padding: 10px 30px;

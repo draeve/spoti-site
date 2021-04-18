@@ -8,23 +8,29 @@
 
 .tags {
     display: inline-flex;
+    flex-wrap: wrap;
 }
 
 .tags *{
-    padding: 3px 12px;
     border-radius: 30px;
+    text-transform: uppercase;
     border: 1px solid;
-    margin-right: 10px;
     font-size: 9px;
     font-weight: lighter;
-    min-width: 30px;
-    max-width: 100px;
-    text-transform: uppercase;
+
+    padding: 3px 12px;
+    margin: 10px;
+
 }
 
 
 
 @media screen and (min-width: 576px) {
+    .tags * {
+        min-width: 30px;
+        max-width: 100px;
+        margin-right: 10px;
+    }
 
 
 }

@@ -50,7 +50,6 @@ function Topic(props: { section: any; header: any; }) {
     var sectionContent = ContentInfo.filter(a => a.section == section)
 
 
-    // @ts-ignore
     return (
         <section id={section} className="topic-wrapper">
             <div className="topic-header">{header}</div>
@@ -74,10 +73,13 @@ function Topic(props: { section: any; header: any; }) {
 
                             return (
                                 Swal.fire({
+                                    width: 700,
+                                    background: 'linear-gradient(180deg, rgba(94, 217, 206, 0.3) 0%, rgba(255, 255, 255, 0) 30%), #191919',
                                     html: modalContent,
                                     showConfirmButton: false,
                                     showCloseButton: true,
                                     showCancelButton: false,
+
                                 })
                             )
 
