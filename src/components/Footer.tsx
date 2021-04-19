@@ -7,6 +7,9 @@ import Socials from './parts/Socials'
 
 function Footer() {
 
+    const current = new Date();
+    const year = `${current.getFullYear()}`;
+
     return (
         
         <div className="footer">
@@ -35,7 +38,7 @@ function Footer() {
             </div>
             <div className="resume-copyright-wrapper">
                 <Resume />
-                <p className="copyright-text">Copyright © 2021 Yuxi Qin</p>
+                <p className="copyright-text">Copyright © {year} Yuxi Qin</p>
             </div>
         </div>
     )

@@ -16,10 +16,26 @@ function Modal(props: { image: any; section: any; name: any; tagline: any; start
         tagArr = props.tags,
         imgPath = '/images/' + image;
 
-    //swal("Hello World")
+    var startDate = new Date(start);
+    //calculating the duration of time spent on a project/experience
+    var msDiff, monthDiff, startMo, endMo, timeline;
 
-    console.log(linksArr)
+    startMo = new Date(start).getMonth() + " " + new Date(start).getFullYear(); // for the actual content
+    if (end === "present"){
+        msDiff = new Date().getTime() - startDate.getTime() // current date - past date
+        endMo = "Present"
+    } else {
+        msDiff = new Date(end).getTime() - new Date(start).getTime();
+        endMo = new Date(end).getMonth() + " " + new Date(end).getFullYear();
+    }
 
+    console.log(msDiff)
+
+    monthDiff = Math.floor(msDiff / (1000 * 60 * 60 * 24 * 30)); //duration of the project/exp
+
+    console.log(monthDiff)
+
+    timeline = startMo + " - " + endMo + "  •  " + monthDiff + " mo";
     return (
         <div className="modal-container">
             <div className="thumbnail-info-wrapper row">
@@ -28,11 +44,10 @@ function Modal(props: { image: any; section: any; name: any; tagline: any; start
                 </div>
                 <div className="topic-header-info col col-7">
                     <p className="section-text">{section}</p>
-                    <p className="project-name">{name}</p>
+                    <p className="topic-name">{name}</p>
                     <p className="tagline-text">{tagline}</p>
                     <div className="timeline">
-                        <p>{start}</p>
-                        <p>{end}</p>
+                        <p>{timeline}</p>
                     </div>
                     <div className="topic-links">
                         {
