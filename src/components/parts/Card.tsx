@@ -28,19 +28,20 @@ function Card(props: { image: string; title: any; tagline: any; tags: any | unde
             </div>
 
             <div className="topic-info">
-
-                <p className="title">{title}</p>
-                <p className="tagline">{tagline}</p>
-
+                <div className="topic-heading-info">
+                    <p className="title">{title}</p>
+                    <p className="tagline">{tagline}</p>
+                </div>
                 <div className="tags">{
 
                     //takes each individual tag found in the JSON file and turns it into a stylized div
-                    tagArr.map( function(tag: string) {
-                        var className=tag + "-tag";
+                    tagArr.map(function (tag: string) {
+                        var className = tag + "-tag";
                         return <Tag classes={className} tag={tag}/>
                     })
                 }
                 </div>
+
             </div>
 
         </div>

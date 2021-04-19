@@ -8,19 +8,19 @@ a:hover {
     text-underline: none;
 }
 
-
 p {
     text-align: left;
     margin: 0;
 }
 
 .row {
-    padding: 5px 20px;
-    flex: fit-content;
+    flex: none;
+    margin: 0;
 }
 
 .col {
     padding: 0;
+    min-width: 200px;
     margin-bottom: 15px;
 }
 
@@ -38,7 +38,7 @@ p {
     letter-spacing: 2px;
 }
 
-.name{
+.name {
     font-size: 56px;
     font-weight: 700;
 }
@@ -74,22 +74,27 @@ p {
     justify-content: start;
     align-items: center;
 
-    min-width: 130px;
+    min-width: 200px;
     padding: 0;
 }
 
 .socials-holder {
     text-align: left;
+
+}
+
+.copyright-text{
+    font-size: 14px;
 }
 
 @media screen and (min-width: 576px) {
-
     .row {
         padding-bottom: 30px;
         display: flex;
     }
 
     .profile-item {
+
     }
 
     .pfp-holder, .resume-btn-holder {
@@ -135,6 +140,10 @@ p {
     .socials-holder {
         transform: translateX(-10px);
         text-align: left;
+    }
+
+    .copyright-text{
+        font-size: 14px;
     }
 
 }

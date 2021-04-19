@@ -1,5 +1,5 @@
 .topic-card-container {
-    margin: 10px;
+    margin-right: 10px;
 
 }
 
@@ -20,8 +20,7 @@
     flex-wrap: nowrap;
     overflow-x: scroll;
 
-    padding: 2%;
-    -webkit-overflow-scrolling: touch;
+    padding: 2% 0;
 }
 
 .card-wrapper::-webkit-scrollbar {
@@ -35,12 +34,14 @@
         background: #191919;
         display: inline-flex;
 
+        min-width: 200px;
         max-width: 30%;
         min-height: 300px;
         margin: 1%;
     }
 
     .card-wrapper {
+        justify-content: center;
         flex-wrap: wrap;
         width: 60vw;
     }

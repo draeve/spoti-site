@@ -37,11 +37,16 @@
 }
 
 .topic-info {
-    bottom: 0;
+    position: relative;
+    height: 40%;
 }
 
-.topic-info * {
-    padding-top: 10px;
+
+.topic-heading-info {
+    position: absolute;
+    top: 0;
+
+    padding: 5px 0;
 }
 
 .title {
@@ -55,11 +60,15 @@
     font-size: 12px;
 }
 
+.tags-wrapper{
+    position: absolute;
+    bottom: 0;
+}
 
 @media screen and (min-width: 576px) {
     .topic-card {
-        max-width: 200px;
-        min-height: 300px;
+        max-width: 250px;
+        min-height: 350px;
         padding: 6%;
         overflow-clip: auto;
         height: 100%;

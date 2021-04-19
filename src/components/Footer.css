@@ -1,6 +1,6 @@
 .footer {
+    padding: 20px;
     text-align: center;
-    padding: 8% 20%;
     border-top: 1px solid #333;
 }
 
@@ -18,11 +18,24 @@
 }
 
 .contact {
-    text-align: left;
+    text-align: center;
+}
+
+.contact .socials{
+    transform: none;
+}
+
+.footer .contact{
+    flex: none;
+    max-width: 100%;
+}
+
+.footer .resume-btn {
+    display: none;
 }
 
 .contact-nav-wrapper {
-
+    width: 100%;
 }
 
 .resume-copyright-wrapper {
@@ -38,5 +51,33 @@
 .nav {
     text-transform: uppercase;
     text-align: right;
-    display: block;
+    display: none;
+}
+
+@media screen and (min-width: 576px) {
+    .footer{
+        padding: 8% 20%;
+        transform: inherit;
+    }
+
+    .contact {
+        text-align: left;
+        max-width: 50%;
+    }
+
+    .contact .socials {
+        transform: translateX(-10px)
+    }
+
+    .footer .contact{
+        flex: 0 0 50%
+    }
+
+    .nav {
+        display: block;
+    }
+
+    .footer .resume-btn {
+        display: inline-block;
+    }
 }
