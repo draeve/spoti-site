@@ -1,5 +1,4 @@
 import React from 'react';
-import swal from 'sweetalert';
 
 import './Modal.css';
 import Linkbtn from "./Linkbtn";

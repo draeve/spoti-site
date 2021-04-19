@@ -1,6 +1,5 @@
 // @ts-ignore
 import React from 'react';// Require context image folder
-import swal from 'sweetalert';
 
 import './Card.css';
 import Tag from './Tag'
