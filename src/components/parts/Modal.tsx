@@ -23,10 +23,10 @@ function Modal(props: { image: any; section: any; name: any; tagline: any; start
     return (
         <div className="modal-container">
             <div className="thumbnail-info-wrapper row">
-                <div className="topic-cover col">
+                <div className="topic-cover col col-5">
                     <div className="cover-inner" style={{ backgroundImage: `url("${imgPath}")`}}/>
                 </div>
-                <div className="topic-header-info col">
+                <div className="topic-header-info col col-7">
                     <p className="section-text">{section}</p>
                     <p className="project-name">{name}</p>
                     <p className="tagline-text">{tagline}</p>

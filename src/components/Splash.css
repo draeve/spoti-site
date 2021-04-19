@@ -21,7 +21,6 @@ p {
 .col {
     padding: 0;
     min-width: 200px;
-    margin-bottom: 15px;
 }
 
 .col-sm {
@@ -46,8 +45,8 @@ p {
 .blurb {
     color: #BDBDBD;
     font-size: 12px;
+    font-weight: 500;
 }
-
 
 .pfp-holder {
     align-items: center;
@@ -80,7 +79,11 @@ p {
 
 .socials-holder {
     text-align: left;
+    transform: translateX(-10px);
+}
 
+.profile-descrip, .resume-btn-holder, .socials-holder {
+    margin-bottom: 20px;
 }
 
 .copyright-text{

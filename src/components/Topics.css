@@ -1,6 +1,5 @@
 .topic-card-container {
-    margin-right: 10px;
-
+    margin-right: 20px;
 }
 
 .topic-header {
@@ -12,7 +11,7 @@
 
 .topic-wrapper {
     text-align: left;
-    margin-bottom: 20px;
+    padding: 20px 0;
 }
 
 .card-wrapper {
@@ -20,7 +19,7 @@
     flex-wrap: nowrap;
     overflow-x: scroll;
 
-    padding: 2% 0;
+    padding: 5% 0;
 }
 
 .card-wrapper::-webkit-scrollbar {
@@ -30,6 +29,10 @@
 
 
 @media screen and (min-width: 576px) {
+    .topic-wrapper{
+        padding: 15px 0;
+    }
+
     .topic-card-container {
         background: #191919;
         display: inline-flex;
@@ -37,13 +40,14 @@
         min-width: 200px;
         max-width: 30%;
         min-height: 300px;
-        margin: 1%;
+        margin: 1.5%;
     }
 
     .card-wrapper {
         justify-content: center;
         flex-wrap: wrap;
         width: 60vw;
+        padding: 2.5% 0 5%;
     }
 
 }

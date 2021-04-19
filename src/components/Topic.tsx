@@ -3,8 +3,6 @@ import React from 'react';
 import Swal2 from 'sweetalert2'
 import withReactContent from 'sweetalert2-react-content'
 
-import ProjectInfo from '../docs/projects.json'
-import ExperienceInfo from '../docs/experience.json'
 import ContentInfo from '../docs/content.json'
 
 import './Topics.css';
@@ -72,7 +70,7 @@ function Topic(props: { section: any; header: any; }) {
 
                             return (
                                 Swal.fire({
-                                    width: 700,
+                                    width: 800,
                                     background: 'linear-gradient(180deg, rgba(94, 217, 206, 0.3) 0%, rgba(255, 255, 255, 0) 30%), #191919',
                                     html: modalContent,
                                     showConfirmButton: false,

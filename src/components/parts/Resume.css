@@ -1,11 +1,15 @@
-.resume-btn:hover {
-    transform: scale(1.05);
-    color: #5ED9CE;
-}
-
 .resume-btn, .resume-btn a{
     transition: all 250ms ease-in-out;
-    color: #f2f2f2;
+    background: transparent;
+    color: #5ED9CE;
+    border-color: #5ED9CE;
+}
+
+.resume-btn:hover {
+    border-color: #5ED9CE;
+    transform: scale(1.08);
+    background: #5ED9CE;
+    color: #191919;
 }
 
 
