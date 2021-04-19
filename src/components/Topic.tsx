@@ -10,7 +10,6 @@ import ContentInfo from '../docs/content.json'
 import './Topics.css';
 import Card from './parts/Card'
 import Modal from './parts/Modal'
-import {setDefaults} from "sweetalert/typings/modules/options";
 
 const Swal = withReactContent(Swal2)
 
