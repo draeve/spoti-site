@@ -21,6 +21,7 @@ function Modal(props: { image: any; section: any; name: any; tagline: any; start
 
     //calculating and displaying the duration of time spent on a project/experience
 
+    //next step - make code cleaner and implement string substitution instead of the janky + signs
     const monthNames = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
     var msDiff, monthDiff, startMo, endMo, timeline, duration,
         startDate = new Date(start);
