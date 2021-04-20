@@ -1,6 +1,6 @@
 .App {
   text-align: center;
-  padding: 10% 20px;
+  padding: 40px 20px 20px;
   background: linear-gradient(180deg, rgba(94, 217, 206, 0.3) 0%, rgba(255, 255, 255, 0) 20%), #191919;
 }
 
@@ -43,7 +43,7 @@
 
 @media screen and (min-width: 576px) {
   .App {
-    padding: 10% 20%;
+    padding: 10% 20% 5%;
   }
 
 }

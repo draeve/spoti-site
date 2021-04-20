@@ -9,7 +9,7 @@ function Linkbtn(props: { content: any; link: any; type: any; }) {
         btnType = props.type,
         classes = "modal-link-btn";
 
-    if (btnType !== "main") {
+    if (btnType !== "view") {
         classes += " other-btn"
     } else {
         classes += " main-btn"

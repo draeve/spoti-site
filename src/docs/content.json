@@ -5,12 +5,19 @@
     "section": "experience",
     "start": "October 2, 2020",
     "end": "present",
-    "description": "The 7 Week Challenge (7WC) is a series of free virtual workshops, activities, and challenges dedicated to exposing students of all skill levels to the different aspects of computer science and technology, such as web development, algorithmic programming, game development, cybersecurity, and more.",
     "image": "throwing computer out the window.jpg",
     "tags": ["software"],
     "links": {
-      "main": "https://7wc.vmcs.club",
-      "github": "http://github.com/masseyhacks"
+      "view": "https://7wc.vmcs.club",
+      "github": "http://github.com/masseyhacks",
+      "figma": "https://google.ca",
+      "yolo": "https://7wc.vmcs.club",
+      "facebook" : "https://7wc.vmcs.club"
+    },
+    "description": {
+      "text": "MasseyHacks is Canada’s oldest and largest high school hackathon, where over 200 students from across the world come together to learn and create. Through mentors, activities, workshops, and tailored learning streams, this 36-hour online event opens the door to students to the world of computer science and technology.",
+      "image": "description filler.png",
+      "text ": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Condimentum nisi, tincidunt molestie imperdiet amet, eu feugiat. Felis enim platea in diam. Et, est tristique adipiscing viverra suscipit ut. Sed habitant molestie nunc, consequat rutrum donec. In nulla eu eget malesuada ac parturient at mollis ornare."
     }
   },
   {
@@ -18,13 +25,17 @@
     "tagline": "Co-Director and Head of Funding",
     "section": "experience",
     "start": "May 3, 2020",
-    "end": "October 2nd, 2020",
+    "end": "October 2, 2020",
     "links": {
-      "main": "https://masseyhacks.ca"
+      "view": "https://masseyhacks.ca"
     },
     "tags": ["software", "design"],
     "image": "throwing computer out the window.jpg",
-    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Condimentum nisi, tincidunt molestie imperdiet amet, eu feugiat. Felis enim platea in diam. Et, est tristique adipiscing viverra suscipit ut. Sed habitant molestie nunc, consequat rutrum donec. In nulla eu eget malesuada ac parturient at mollis ornare.\n\nSemper quam in sapien turpis a varius et orci lacus. Mattis ultrices dictum mus consectetur quis. Quis dignissim bibendum massa dolor vel, id non, morbi. Felis eu, nibh ipsum quis et lectus in scelerisque. <div>hi</div> Nec at egestas nec vitae. Et amet, ante nibh hendrerit egestas commodo. Viverra adipiscing odio quam adipiscing lobortis libero, sed. Elementum ut enim, laoreet quis volutpat. MasseyHacks is Canada’s oldest and largest high school hackathon, where over 200 students from across the world come together to learn and create. Through mentors, activities, workshops, and tailored learning streams, this 36-hour online event opens the door to students to the world of computer science and technology."
+    "description": {
+      "text": "MasseyHacks is Canada’s oldest and largest high school hackathon, where over 200 students from across the world come together to learn and create. Through mentors, activities, workshops, and tailored learning streams, this 36-hour online event opens the door to students to the world of computer science and technology.",
+      "image": "description filler.png",
+      "text ": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Condimentum nisi, tincidunt molestie imperdiet amet, eu feugiat. Felis enim platea in diam. Et, est tristique adipiscing viverra suscipit ut. Sed habitant molestie nunc, consequat rutrum donec. In nulla eu eget malesuada ac parturient at mollis ornare."
+    }
   },
   {
     "name": "Alksdjf asdfdfasd",
@@ -33,11 +44,15 @@
     "start": "May 4, 2020",
     "end": "present",
     "links": {
-      "main": "https://masseyhacks.ca"
+      "view": "https://masseyhacks.ca"
     },
     "tags": ["software", "design"],
     "image": "throwing computer out the window.jpg",
-    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Condimentum nisi, tincidunt molestie imperdiet amet, eu feugiat. Felis enim platea in diam. Et, est tristique adipiscing viverra suscipit ut. Sed habitant molestie nunc, consequat rutrum donec. In nulla eu eget malesuada ac parturient at mollis ornare.\n\nSemper quam in sapien turpis a varius et orci lacus. Mattis ultrices dictum mus consectetur quis. Quis dignissim bibendum massa dolor vel, id non, morbi. Felis eu, nibh ipsum quis et lectus in scelerisque. Nec at egestas nec vitae. Et amet, ante nibh hendrerit egestas commodo. Viverra adipiscing odio quam adipiscing lobortis libero, sed. Elementum ut enim, laoreet quis volutpat. MasseyHacks is Canada’s oldest and largest high school hackathon, where over 200 students from across the world come together to learn and create. Through mentors, activities, workshops, and tailored learning streams, this 36-hour online event opens the door to students to the world of computer science and technology."
+    "description": {
+      "text": "MasseyHacks is Canada’s oldest and largest high school hackathon, where over 200 students from across the world come together to learn and create. Through mentors, activities, workshops, and tailored learning streams, this 36-hour online event opens the door to students to the world of computer science and technology.",
+      "image": "description filler.png",
+      "text ": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Condimentum nisi, tincidunt molestie imperdiet amet, eu feugiat. Felis enim platea in diam. Et, est tristique adipiscing viverra suscipit ut. Sed habitant molestie nunc, consequat rutrum donec. In nulla eu eget malesuada ac parturient at mollis ornare."
+    }
   },
   {
     "name": "asdfasdf",
@@ -46,11 +61,17 @@
     "start": "May 24, 2020",
     "end": "present",
     "links": {
-      "main": "https://masseyhacks.ca"
+      "view": "https://masseyhacks.ca"
     },
-    "tags": ["design"],
+    "tags": [
+      "design"
+    ],
     "image": "young dumb and broke.jpg",
-    "description": "MasseyHacks is Canada’s oldest and largest high school hackathon, where over 200 students from across the world come together to learn and create. Through mentors, activities, workshops, and tailored learning streams, this 36-hour online event opens the door to students to the world of computer science and technology."
+    "description": {
+      "text": "MasseyHacks is Canada’s oldest and largest high school hackathon, where over 200 students from across the world come together to learn and create. Through mentors, activities, workshops, and tailored learning streams, this 36-hour online event opens the door to students to the world of computer science and technology.",
+      "image": "description filler.png",
+      "text ": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Condimentum nisi, tincidunt molestie imperdiet amet, eu feugiat. Felis enim platea in diam. Et, est tristique adipiscing viverra suscipit ut. Sed habitant molestie nunc, consequat rutrum donec. In nulla eu eget malesuada ac parturient at mollis ornare."
+    }
   },
   {
     "name": "kljklkjlkjsadfas",
@@ -59,11 +80,15 @@
     "start": "May 19, 2020",
     "end": "March 31, 2021",
     "links": {
-      "main": "https://masseyhacks.ca"
+      "view": "https://masseyhacks.ca"
     },
     "tags": ["design"],
     "image": "cute cat.jpg",
-    "description": "MasseyHacks is Canada’s oldest and largest high school hackathon, where over 200 students from across the world come together to learn and create. Through mentors, activities, workshops, and tailored learning streams, this 36-hour online event opens the door to students to the world of computer science and technology."
+    "description": {
+      "text": "MasseyHacks is Canada’s oldest and largest high school hackathon, where over 200 students from across the world come together to learn and create. Through mentors, activities, workshops, and tailored learning streams, this 36-hour online event opens the door to students to the world of computer science and technology.",
+      "image": "description filler.png",
+      "text ": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Condimentum nisi, tincidunt molestie imperdiet amet, eu feugiat. Felis enim platea in diam. Et, est tristique adipiscing viverra suscipit ut. Sed habitant molestie nunc, consequat rutrum donec. In nulla eu eget malesuada ac parturient at mollis ornare."
+    }
   },
   {
     "name": "kasjdflaskjs",
@@ -72,25 +97,33 @@
     "start": "May 21, 2020",
     "end": "present",
     "links": {
-      "main": "https://masseyhacks.ca",
+      "view": "https://masseyhacks.ca",
       "github": "https://masseyhacks.ca"
     },
     "tags": ["design", "software"],
     "image": "throwing computer out the window.jpg",
-    "description": "MasseyHacks is Canada’s oldest and largest high school hackathon, where over 200 students from across the world come together to learn and create. Through mentors, activities, workshops, and tailored learning streams, this 36-hour online event opens the door to students to the world of computer science and technology."
+    "description": {
+      "text": "MasseyHacks is Canada’s oldest and largest high school hackathon, where over 200 students from across the world come together to learn and create. Through mentors, activities, workshops, and tailored learning streams, this 36-hour online event opens the door to students to the world of computer science and technology.",
+      "image": "description filler.png",
+      "text ": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Condimentum nisi, tincidunt molestie imperdiet amet, eu feugiat. Felis enim platea in diam. Et, est tristique adipiscing viverra suscipit ut. Sed habitant molestie nunc, consequat rutrum donec. In nulla eu eget malesuada ac parturient at mollis ornare."
+    }
   },
   {
-    "name": "lorem ipsum whatever",
+    "name": "lorem ipsum",
     "tagline": "Co-Director and Head of Funding",
     "section": "project",
     "start": "June 12, 2020",
     "end": "December 21, 2020",
     "links": {
-      "main": "https://masseyhacks.ca",
+      "view": "https://masseyhacks.ca",
       "github": "https://masseyhacks.ca"
     },
     "tags": ["design", "software"],
     "image": "throwing computer out the window.jpg",
-    "description": "MasseyHacks is Canada’s oldest and largest high school hackathon, where over 200 students from across the world come together to learn and create. Through mentors, activities, workshops, and tailored learning streams, this 36-hour online event opens the door to students to the world of computer science and technology."
+    "description": {
+      "text": "MasseyHacks is Canada’s oldest and largest high school hackathon, where over 200 students from across the world come together to learn and create. Through mentors, activities, workshops, and tailored learning streams, this 36-hour online event opens the door to students to the world of computer science and technology.",
+      "image": "description filler.png",
+      "text ": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Condimentum nisi, tincidunt molestie imperdiet amet, eu feugiat. Felis enim platea in diam. Et, est tristique adipiscing viverra suscipit ut. Sed habitant molestie nunc, consequat rutrum donec. In nulla eu eget malesuada ac parturient at mollis ornare."
+    }
   }
 ]

@@ -1,20 +1,39 @@
 .footer {
-    padding: 20px;
+    padding: 40px 20px;
     text-align: center;
     border-top: 1px solid #333;
 }
 
-.footer *{
-    margin-bottom: 20px;
+.footer ul{
     list-style-type: none;
+    margin: 0;
 }
 
-.footer a{
+.contact-nav-wrapper {
+    width: 100%;
+}
+
+.nav {
+    display: flex;
+    justify-content: end;
+    align-content: center;
+}
+
+.nav *, .email-link a{
+    transition: all 200ms ease-in-out;
     color: #F2F2F2;
 }
 
-.footer a:hover{
+.nav *:hover, .email-link a:hover{
     color: #5ED9CE;
+}
+
+.nav * {
+    padding: 10px 0;
+}
+
+.contact, .resume-copyright-wrapper {
+    padding: 20px 0;
 }
 
 .contact {
@@ -25,6 +44,10 @@
     transform: none;
 }
 
+.email-link {
+    padding: 20px 0;
+}
+
 .footer .contact{
     flex: none;
     max-width: 100%;
@@ -32,10 +55,6 @@
 
 .footer .resume-btn {
     display: none;
-}
-
-.contact-nav-wrapper {
-    width: 100%;
 }
 
 .resume-copyright-wrapper {
@@ -48,6 +67,10 @@
     text-align: center;
 }
 
+.copyright-text {
+    padding: 0;
+}
+
 .nav {
     text-transform: uppercase;
     text-align: right;
@@ -55,7 +78,7 @@
 }
 
 @media screen and (min-width: 576px) {
-    .footer{
+    .footer {
         padding: 8% 20%;
         transform: inherit;
     }
@@ -79,5 +102,9 @@
 
     .footer .resume-btn {
         display: inline-block;
+    }
+
+    .copyright-text {
+        padding-top: 20px;
     }
 }

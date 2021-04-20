@@ -15,8 +15,6 @@ function Card(props: { image: string; title: any; tagline: any; tags: any | unde
         backgroundImage: `url(${imgPath}) !important`
     };
 
-    console.log(imgStyle);
-
     //<img src={require(`${imgPath}`)} />
     //find a way to dynamically import images
     return (

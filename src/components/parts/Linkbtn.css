@@ -10,8 +10,10 @@
     border: 2px solid;
     color: #F2F2F2;
 
-    padding: 5px 10px;
-    font-size: 12px;
+    padding: 2% 8%;
+    font-size: 14px;
+
+    margin-bottom: 15px;
 }
 
 .modal-link-btn:hover {
@@ -21,6 +23,7 @@
 }
 
 .main-btn {
+    padding: 2% 15%;
     color: #5ED9CE;
 }
 
@@ -39,10 +42,19 @@
 }
 
 @media screen and (min-width: 576px) {
+    .main-btn {
+        padding: 5px 40px;
+    }
+
     .modal-link-btn {
         max-width: 150px;
-        font-size: 14px;
-        padding: 5px 10px;
+        font-size: 16px;
         border-radius: 40px;
+
+        margin-bottom: 2.5%;
+    }
+
+    .other-btn {
+        padding: 5px 20px;
     }
 }
