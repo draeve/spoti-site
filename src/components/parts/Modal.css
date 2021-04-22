@@ -147,6 +147,10 @@ body > * {
         font-size: 18px;
     }
 
+    /*
+- make tagline text bigger but figure it out prperly and not janky
+*/
+
     .tagline-text {
         padding-top: 15px;
         font-size: 15px;
