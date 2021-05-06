@@ -38,7 +38,12 @@ function Footer() {
             </div>
             <div className="resume-copyright-wrapper">
                 <Resume />
-                <p className="copyright-text">Copyright © {year} Yuxi Qin</p>
+                <p className="copyright-text">
+                    Handmade with React and 🤍
+                    <br/>
+                    <br/>
+                    Copyright © {year} Yuxi Qin
+                </p>
             </div>
         </div>
     )

@@ -2,17 +2,21 @@
 
 }
 
-.webdev-tag{
+.hardware-tag{
+    color: #F19A3E;
+}
+
+.web-dev-tag{
     color: #007EA7;
 }
 
 .software-tag {
-    color: #5ED9CE;
+    color: #EB5E55;
 }
 
 
 .design-tag {
-    color: #EB5E55;
+    color: #5ED9CE;
 }
 
 .tags {

@@ -20,7 +20,7 @@ function Splash() {
                     <p className="role profile-item">WEB DEVELOPER</p>
 
                     <p className="name profile-item">Yuxi Qin</p>
-                    <p className="blurb profile-item">insert tagline about who i am, what i do, and what i’m passionate about lol, all that jazz and yeahhhh good stuff!!!</p>
+                    <p className="blurb profile-item">Tagline description about myself. Go over interests, passion projects, fun fact! All that good stuff.</p>
                 </div>
             </div>
 
