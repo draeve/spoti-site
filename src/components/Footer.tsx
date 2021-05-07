@@ -27,7 +27,7 @@ function Footer() {
                         </li>
 
                         <li>
-                            <a href="#projects">top projects</a>
+                            <a href="#project">top projects</a>
                         </li>
 
                         <li>

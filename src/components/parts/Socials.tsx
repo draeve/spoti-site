@@ -44,4 +44,8 @@ function Socials() {
     )
 }
 
+/* <i className="fab fa-spotify"></i>
+http://go.yuxiqin.ca/spotify
+ */
+
 export default Socials;
