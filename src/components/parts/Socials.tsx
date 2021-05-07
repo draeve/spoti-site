@@ -35,7 +35,7 @@ function Socials() {
             </li>
 
             <li className="social-object fa-stack fa-2x">
-                <a href="http://go.yuxiqin.ca/contact" target="_blank">
+                <a href="mailto:contact@yuxiqin.ca/" target="_blank">
                     <i className="fa fa-circle fa-stack-2x icon-background"/>
                     <i className="fas fa-envelope fa-stack-1x social-icon"/>
                 </a>
