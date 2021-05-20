@@ -11,10 +11,6 @@ function Card(props: { image: string; title: any; tagline: any; tags: any | unde
         tagArr = props.tags,
     imgPath = '/images/' + image;
 
-    var imgStyle = {
-        backgroundImage: `url(${imgPath}) !important`
-    };
-
     //<img src={require(`${imgPath}`)} />
     //find a way to dynamically import images
     return (
@@ -45,16 +41,5 @@ function Card(props: { image: string; title: any; tagline: any; tags: any | unde
     )
 }
 
-function parseTags(props: any[]){
-
-    return (
-        props.map(tag => (
-                <div>tag
-                </div>
-            )
-        )
-    )
-
-}
 
 export default Card;

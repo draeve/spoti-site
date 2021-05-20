@@ -16,7 +16,7 @@ function Linkbtn(props: { content: any; link: any; type: any; }) {
     }
 
     return(
-        <a type="button" className={classes} href={link}>{content}</a>
+        <a type="button" className={classes} href={link} target="_blank" rel="noreferrer noopener">{content}</a>
     )
 }
 

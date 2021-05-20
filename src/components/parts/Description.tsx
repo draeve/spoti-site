@@ -17,7 +17,19 @@ function Description(props: { type: any; content: any; }){
                     <div className="descrip-image" style={{backgroundImage: `url("${imgPath}")`}}/>
                 </div>
         )
-    } else {
+    } else if (type === "video") {
+        return (
+            <div className="yt-container">
+            <iframe src={`https://www.youtube-nocookie.com/embed/${content}`}
+                    className="yt-video"
+                    title="YouTube video player" frameBorder="0"
+                    allow="autoplay; encrypted-media;"
+                    allowFullScreen/>
+            </div>
+        )
+    }
+
+    else {
         return (<div/>)
     }
 }

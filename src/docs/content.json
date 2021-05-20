@@ -25,89 +25,94 @@
     "start": "January 15, 2021",
     "end": "January 17, 2021",
     "links": {
-      "view": "http://go.yuxiqin.ca/aortta-yt-demo",
+      "view": "http://go.yuxiqin.ca/aortta-figma-demo",
       "figma": "http://go.yuxiqin.ca/aortta-figma",
-      "demo": "http://go.yuxiqin.ca/aortta-figma-demo"
+      "demo": "http://go.yuxiqin.ca/aortta-ytdemo"
     },
     "tags": [
       "design", "web-dev"
     ],
     "image": "AOR banner.png",
     "description": {
-      "text": "MasseyHacks is Canada’s oldest and largest high school hackathon, where over 200 students from across the world come together to learn and create. Through mentors, activities, workshops, and tailored learning streams, this 36-hour online event opens the door to students to the world of computer science and technology.",
+      "text": "WORK IN PROGRESS",
       "image": "description filler.png",
-      "text ": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Condimentum nisi, tincidunt molestie imperdiet amet, eu feugiat. Felis enim platea in diam. Et, est tristique adipiscing viverra suscipit ut. Sed habitant molestie nunc, consequat rutrum donec. In nulla eu eget malesuada ac parturient at mollis ornare."
+      "text ": "WORK IN PROGRESS"
     }
   },
   {
     "name": "Essential Hours",
     "tagline": "Crowd-sourced Database",
     "section": "project",
-    "start": "May 1, 2020",
-    "end": "May 4, 2020",
+    "start": "May 16, 2020",
+    "end": "May 18, 2020",
     "links": {
-      "view": "https://masseyhacks.ca"
+      "view": "http://go.yuxiqin.ca/essential-hours-ghpages",
+      "github": "http://go.yuxiqin.ca/essential-hours-github",
+      "demo": "http://go.yuxiqin.ca/essential-hours-map-ytdemo"
     },
     "tags": ["web-dev"],
     "image": "cute cat.jpg",
     "description": {
-      "text": "MasseyHacks is Canada’s oldest and largest high school hackathon, where over 200 students from across the world come together to learn and create. Through mentors, activities, workshops, and tailored learning streams, this 36-hour online event opens the door to students to the world of computer science and technology.",
+      "text": "WORK IN PROGRESS",
       "image": "description filler.png",
-      "text ": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Condimentum nisi, tincidunt molestie imperdiet amet, eu feugiat. Felis enim platea in diam. Et, est tristique adipiscing viverra suscipit ut. Sed habitant molestie nunc, consequat rutrum donec. In nulla eu eget malesuada ac parturient at mollis ornare."
+      "text ": "WORK IN PROGRESS"
     }
   },
   {
     "name": "PySafe",
     "tagline": "Arduino-Powered Safe",
     "section": "project",
-    "start": "Dec 17, 2019",
-    "end": "Dec 20, 2019",
+    "start": "Dec 15, 2019",
+    "end": "Dec 16, 2019",
     "links": {
-      "view": "https://masseyhacks.ca",
-      "github": "https://masseyhacks.ca"
+      "view": "http://go.yuxiqin.ca/pysafe-ytdemo",
+      "github": "http://go.yuxiqin.ca/pysafe-github"
     },
     "tags": ["python", "hardware"],
     "image": "throwing computer out the window.jpg",
     "description": {
-      "text": "MasseyHacks is Canada’s oldest and largest high school hackathon, where over 200 students from across the world come together to learn and create. Through mentors, activities, workshops, and tailored learning streams, this 36-hour online event opens the door to students to the world of computer science and technology.",
+      "text": "WORK IN PROGRESS",
       "image": "description filler.png",
-      "text ": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Condimentum nisi, tincidunt molestie imperdiet amet, eu feugiat. Felis enim platea in diam. Et, est tristique adipiscing viverra suscipit ut. Sed habitant molestie nunc, consequat rutrum donec. In nulla eu eget malesuada ac parturient at mollis ornare."
+      "text ": "WORK IN PROGRESS"
     }
   },
   {
     "name": "Duck Duck Goose",
     "tagline": "Choose Your Own Story",
     "section": "project",
-    "start": "June 12, 2020",
-    "end": "June 15, 2020",
+    "start": "June 6, 2020",
+    "end": "June 7, 2020",
     "links": {
-      "view": "https://masseyhacks.ca",
-      "github": "https://masseyhacks.ca"
+      "view": "http://go.yuxiqin.ca/ddg-ghpages",
+      "github": "http://go.yuxiqin.ca/ddg-github",
+      "demo": "http://go.yuxiqin.ca/ddg-ytdemo"
     },
     "tags": ["web-dev"],
     "image": "DDG banner.png",
     "description": {
-      "text": "MasseyHacks is Canada’s oldest and largest high school hackathon, where over 200 students from across the world come together to learn and create. Through mentors, activities, workshops, and tailored learning streams, this 36-hour online event opens the door to students to the world of computer science and technology.",
+      "text": "WORK IN PROGRESS",
       "image": "description filler.png",
-      "text ": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Condimentum nisi, tincidunt molestie imperdiet amet, eu feugiat. Felis enim platea in diam. Et, est tristique adipiscing viverra suscipit ut. Sed habitant molestie nunc, consequat rutrum donec. In nulla eu eget malesuada ac parturient at mollis ornare."
+      "text ": "WORK IN PROGRESS"
     }
   },
   {
-    "name": "Mohan Simulator",
-    "tagline": "SPH3UN-based Game",
+    "name": "SPH3UN Simulator",
+    "tagline": "Grade 11 Enriched Physics Simulator",
     "section": "project",
-    "start": "December 21, 2019",
-    "end": "December 27, 2019",
+    "start": "December 25, 2019",
+    "end": "December 29, 2019",
     "links": {
-      "view": "https://masseyhacks.ca",
-      "github": "https://masseyhacks.ca"
+      "view": "http://go.yuxiqin.ca/sph3un-sim-ytdemo",
+      "github": "http://go.yuxiqin.ca/sph3un-sim-github"
     },
     "tags": ["python"],
     "image": "MS banner.png",
     "description": {
-      "text": "MasseyHacks is Canada’s oldest and largest high school hackathon, where over 200 students from across the world come together to learn and create. Through mentors, activities, workshops, and tailored learning streams, this 36-hour online event opens the door to students to the world of computer science and technology.",
+      "text": "WORK IN PROGRESS",
       "image": "description filler.png",
-      "text ": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Condimentum nisi, tincidunt molestie imperdiet amet, eu feugiat. Felis enim platea in diam. Et, est tristique adipiscing viverra suscipit ut. Sed habitant molestie nunc, consequat rutrum donec. In nulla eu eget malesuada ac parturient at mollis ornare."
+      "text ": "WORK IN PROGRESS",
+      "video": "EMcNa_L6yHo",
+      "text  ": "WORK IN PROGRESS"
     }
   },
   {
@@ -123,9 +128,9 @@
     "tags": ["python"],
     "image": "10FH banner.png",
     "description": {
-      "text": "MasseyHacks is Canada’s oldest and largest high school hackathon, where over 200 students from across the world come together to learn and create. Through mentors, activities, workshops, and tailored learning streams, this 36-hour online event opens the door to students to the world of computer science and technology.",
+      "text": "WORK IN PROGRESS",
       "image": "description filler.png",
-      "text ": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Condimentum nisi, tincidunt molestie imperdiet amet, eu feugiat. Felis enim platea in diam. Et, est tristique adipiscing viverra suscipit ut. Sed habitant molestie nunc, consequat rutrum donec. In nulla eu eget malesuada ac parturient at mollis ornare."
+      "text ": "WORK IN PROGRESS"
     }
   },
   {
@@ -141,9 +146,9 @@
     "tags": ["python"],
     "image": "DST banner.png",
     "description": {
-      "text": "MasseyHacks is Canada’s oldest and largest high school hackathon, where over 200 students from across the world come together to learn and create. Through mentors, activities, workshops, and tailored learning streams, this 36-hour online event opens the door to students to the world of computer science and technology.",
+      "text": "WORK IN PROGRESS",
       "image": "description filler.png",
-      "text ": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Condimentum nisi, tincidunt molestie imperdiet amet, eu feugiat. Felis enim platea in diam. Et, est tristique adipiscing viverra suscipit ut. Sed habitant molestie nunc, consequat rutrum donec. In nulla eu eget malesuada ac parturient at mollis ornare."
+      "text ": "WORK IN PROGRESS"
     }
   },
 
@@ -168,9 +173,9 @@
       "figma": "https://google.ca"
     },
     "description": {
-      "text": "MasseyHacks is Canada’s oldest and largest high school hackathon, where over 200 students from across the world come together to learn and create. Through mentors, activities, workshops, and tailored learning streams, this 36-hour online event opens the door to students to the world of computer science and technology.",
+      "text": "WORK IN PROGRESS",
       "image": "description filler.png",
-      "text ": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Condimentum nisi, tincidunt molestie imperdiet amet, eu feugiat. Felis enim platea in diam. Et, est tristique adipiscing viverra suscipit ut. Sed habitant molestie nunc, consequat rutrum donec. In nulla eu eget malesuada ac parturient at mollis ornare."
+      "text ": "WORK IN PROGRESS"
     }
   },
   {
@@ -186,9 +191,9 @@
     "tags": ["design"],
     "image": "MH7 banner.png",
     "description": {
-      "text": "MasseyHacks is Canada’s oldest and largest high school hackathon, where over 200 students from across the world come together to learn and create. Through mentors, activities, workshops, and tailored learning streams, this 36-hour online event opens the door to students to the world of computer science and technology.",
+      "text": "WORK IN PROGRESS",
       "image": "description filler.png",
-      "text ": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Condimentum nisi, tincidunt molestie imperdiet amet, eu feugiat. Felis enim platea in diam. Et, est tristique adipiscing viverra suscipit ut. Sed habitant molestie nunc, consequat rutrum donec. In nulla eu eget malesuada ac parturient at mollis ornare."
+      "text ": "WORK IN PROGRESS"
     }
   },
   {
@@ -203,9 +208,9 @@
     "tags": ["design"],
     "image": "EHC banner.png",
     "description": {
-      "text": "MasseyHacks is Canada’s oldest and largest high school hackathon, where over 200 students from across the world come together to learn and create. Through mentors, activities, workshops, and tailored learning streams, this 36-hour online event opens the door to students to the world of computer science and technology.",
+      "text": "WORK IN PROGRESS",
       "image": "description filler.png",
-      "text ": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Condimentum nisi, tincidunt molestie imperdiet amet, eu feugiat. Felis enim platea in diam. Et, est tristique adipiscing viverra suscipit ut. Sed habitant molestie nunc, consequat rutrum donec. In nulla eu eget malesuada ac parturient at mollis ornare."
+      "text ": "WORK IN PROGRESS"
     }
   },
   {
@@ -220,9 +225,9 @@
     "tags": [],
     "image": "MH6 banner.png",
     "description": {
-      "text": "MasseyHacks is Canada’s oldest and largest high school hackathon, where over 200 students from across the world come together to learn and create. Through mentors, activities, workshops, and tailored learning streams, this 36-hour online event opens the door to students to the world of computer science and technology.",
+      "text": "WORK IN PROGRESS",
       "image": "description filler.png",
-      "text ": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Condimentum nisi, tincidunt molestie imperdiet amet, eu feugiat. Felis enim platea in diam. Et, est tristique adipiscing viverra suscipit ut. Sed habitant molestie nunc, consequat rutrum donec. In nulla eu eget malesuada ac parturient at mollis ornare."
+      "text ": "WORK IN PROGRESS"
     }
   },
   {
@@ -237,9 +242,9 @@
     "tags": [],
     "image": "FRC banner.png",
     "description": {
-      "text": "MasseyHacks is Canada’s oldest and largest high school hackathon, where over 200 students from across the world come together to learn and create. Through mentors, activities, workshops, and tailored learning streams, this 36-hour online event opens the door to students to the world of computer science and technology.",
+      "text": "WORK IN PROGRESS",
       "image": "description filler.png",
-      "text ": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Condimentum nisi, tincidunt molestie imperdiet amet, eu feugiat. Felis enim platea in diam. Et, est tristique adipiscing viverra suscipit ut. Sed habitant molestie nunc, consequat rutrum donec. In nulla eu eget malesuada ac parturient at mollis ornare."
+      "text ": "WORK IN PROGRESS"
     }
   },
   {
@@ -254,9 +259,9 @@
     "tags": ["python"],
     "image": "CR banner.png",
     "description": {
-      "text": "MasseyHacks is Canada’s oldest and largest high school hackathon, where over 200 students from across the world come together to learn and create. Through mentors, activities, workshops, and tailored learning streams, this 36-hour online event opens the door to students to the world of computer science and technology.",
+      "text": "WORK IN PROGRESS",
       "image": "description filler.png",
-      "text ": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Condimentum nisi, tincidunt molestie imperdiet amet, eu feugiat. Felis enim platea in diam. Et, est tristique adipiscing viverra suscipit ut. Sed habitant molestie nunc, consequat rutrum donec. In nulla eu eget malesuada ac parturient at mollis ornare."
+      "text ": "WORK IN PROGRESS"
     }
   },
   {
@@ -271,9 +276,9 @@
     "tags": ["hardware"],
     "image": "SD banner.png",
     "description": {
-      "text": "MasseyHacks is Canada’s oldest and largest high school hackathon, where over 200 students from across the world come together to learn and create. Through mentors, activities, workshops, and tailored learning streams, this 36-hour online event opens the door to students to the world of computer science and technology.",
+      "text": "WORK IN PROGRESS",
       "image": "description filler.png",
-      "text ": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Condimentum nisi, tincidunt molestie imperdiet amet, eu feugiat. Felis enim platea in diam. Et, est tristique adipiscing viverra suscipit ut. Sed habitant molestie nunc, consequat rutrum donec. In nulla eu eget malesuada ac parturient at mollis ornare."
+      "text ": "WORK IN PROGRESS"
     }
   }
 

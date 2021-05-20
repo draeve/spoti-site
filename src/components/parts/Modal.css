@@ -51,7 +51,7 @@ body > * {
 .topic-header-info {
     max-width: 100%;
     display: flex;
-    justify-content: start;
+    justify-content: flex-start;
     align-items: center;
 }
 
@@ -135,7 +135,7 @@ body > * {
         padding: 0;
 
         display: flex;
-        justify-content: start;
+        justify-content: flex-start;
     }
 
     .cover-inner {

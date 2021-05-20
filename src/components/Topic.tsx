@@ -56,7 +56,7 @@ function Topic(props: { section: any; header: any; }) {
 
     ContentInfo.sort(custom_sort);
 
-    var sectionContent = ContentInfo.filter(a => a.section == section);
+    var sectionContent = ContentInfo.filter(a => a.section === section);
 
     return (
         <section id={section} className="topic-wrapper">

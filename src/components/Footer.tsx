@@ -23,16 +23,17 @@ function Footer() {
                 <div className="nav col col-6">
                     <ul>
                         <li>
-                            <a href="#home">home</a>
+                            <a href="#root">home</a>
+                        </li>
+
+                        <li>
+                            <a href="#experience">experience</a>
                         </li>
 
                         <li>
                             <a href="#project">top projects</a>
                         </li>
 
-                        <li>
-                            <a href="#experience">experience</a>
-                        </li>
                     </ul>
                 </div>
             </div>

@@ -11,8 +11,8 @@ function App() {
     return (
         <div className="App">
             <Splash/>
-            <Topic section="project" header="Top Projects"/>
             <Topic section="experience" header="Experience"/>
+            <Topic section="project" header="Top Projects"/>
         </div>
     );
 }
