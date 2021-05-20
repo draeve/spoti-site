@@ -33,7 +33,6 @@ function Footer() {
                         <li>
                             <a href="#project">top projects</a>
                         </li>
-
                     </ul>
                 </div>
             </div>
