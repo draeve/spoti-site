@@ -39,6 +39,7 @@ function Footer() {
             <div className="resume-copyright-wrapper">
                 <Resume />
                 <p className="copyright-text">
+                    <br/>
                     Handmade with React and 🤍
                     <br/>
                     <br/>

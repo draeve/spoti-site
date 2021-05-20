@@ -44,8 +44,19 @@ const Swal = withReactContent(Swal2)
 function Topic(props: { section: any; header: any; }) {
     var section = props.section,
         header = props.header;
-    var sectionContent = ContentInfo.filter(a => a.section == section)
 
+
+    //sorting the things by date
+    function custom_sort(a: { end: string | number | Date; }, b: { end: string | number | Date; }) {
+        var a_newEnd = (a.end === "present") ? (new Date().getTime()) : (a.end);
+        var b_newEnd = (b.end === "present") ? (new Date().getTime()) : (b.end);
+
+        return new Date(b_newEnd).getTime() - new Date(a_newEnd).getTime();
+    }
+
+    ContentInfo.sort(custom_sort);
+
+    var sectionContent = ContentInfo.filter(a => a.section == section);
 
     return (
         <section id={section} className="topic-wrapper">

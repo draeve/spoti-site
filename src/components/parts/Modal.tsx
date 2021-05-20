@@ -41,6 +41,12 @@ function Modal(props: { image: any; section: any; name: any; tagline: any; start
     timeline = startMo + " - " + endMo;
     duration =  "  •  " + monthDiff + " mo";
 
+    //if it was a <1 month project/exp
+    if (startMo === endMo){
+        timeline = startMo;
+        duration = "  •  1 mo"
+    }
+
     return (
         <div className="modal-container">
             <div className="thumbnail-info-wrapper row">
