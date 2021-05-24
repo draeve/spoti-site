@@ -34,6 +34,7 @@
     ],
     "image": "AOR banner.png",
     "description": {
+      "video": "gwiFnPR-_Bc",
       "text": "WORK IN PROGRESS",
       "image": "description filler.png",
       "text ": "WORK IN PROGRESS"
@@ -53,6 +54,7 @@
     "tags": ["web-dev"],
     "image": "cute cat.jpg",
     "description": {
+      "video": "9fc0nwjsDy4",
       "text": "WORK IN PROGRESS",
       "image": "description filler.png",
       "text ": "WORK IN PROGRESS"
@@ -71,6 +73,7 @@
     "tags": ["python", "hardware"],
     "image": "throwing computer out the window.jpg",
     "description": {
+      "video": "4i5Rg6EGQqU",
       "text": "WORK IN PROGRESS",
       "image": "description filler.png",
       "text ": "WORK IN PROGRESS"
@@ -90,6 +93,7 @@
     "tags": ["web-dev"],
     "image": "DDG banner.png",
     "description": {
+      "video": "rsJX7Yymyfg",
       "text": "WORK IN PROGRESS",
       "image": "description filler.png",
       "text ": "WORK IN PROGRESS"
@@ -108,10 +112,10 @@
     "tags": ["python"],
     "image": "MS banner.png",
     "description": {
+      "video": "EMcNa_L6yHo",
       "text": "WORK IN PROGRESS",
       "image": "description filler.png",
       "text ": "WORK IN PROGRESS",
-      "video": "EMcNa_L6yHo",
       "text  ": "WORK IN PROGRESS"
     }
   },
