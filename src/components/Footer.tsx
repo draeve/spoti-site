@@ -23,7 +23,7 @@ function Footer() {
                 <div className="nav col col-6">
                     <ul>
                         <li>
-                            <a href="#root">home</a>
+                            <a href="#home">home</a>
                         </li>
 
                         <li>

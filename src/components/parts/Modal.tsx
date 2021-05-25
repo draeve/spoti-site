@@ -5,7 +5,7 @@ import Linkbtn from "./Linkbtn";
 import Tag from "./Tag";
 import Description from "./Description";
 
-function Modal(props: { image: any; section: any; name: any; tagline: any; start: any; end: any; links: any; description: any; tags: any; }) {
+function Modal(props: { image: string; section: string; name: string; tagline: string; start: string; end: string; links: any; description: any; tags: any; }) {
     var image = props.image,
         section = props.section,
         name = props.name,
