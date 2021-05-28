@@ -18,6 +18,7 @@ function Modal(props: { image: string; section: string; name: string; tagline: s
 
     var imgPath = '/images/' + image;
 
+    //https://github.com/Vibrant-Colors/node-vibrant
 
     //calculating and displaying the duration of time spent on a project/experience
 
