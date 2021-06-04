@@ -27,8 +27,7 @@ function Description(props: { type: any; content: any; }){
                     allowFullScreen/>
             </div>
         )
-    }
-
+    } //look into imgur embedding - blockquote fix - https://stackoverflow.com/questions/60577345/imgur-embed-does-not-show-image-in-angular-web-app
     else {
         return (<div/>)
     }

@@ -12,10 +12,10 @@
     "tags": ["design", "web-dev"],
     "image": "throwing computer out the window.jpg",
     "description": {
-      "text": "This personal website portfolio was inspired by Spotify, a popular music streaming service. I used Figma to design and prototype the initial product for both desktop and mobile users, and developed it with a mobile-first mindset when implementing web design / CSS properties.",
+      "text": "This personal website portfolio was inspired by Spotify, a popular music streaming service. I used Figma to design and prototype the initial product for both desktop and mobile users, and developed it with a mobile-first mindset during implementation.",
       "text ": "I used React and Typescript to dynamically generate content from a JSON file, and SweetAlert2 to display said content into modals. All components and stylesheets are original, although the UI/UX was heavily inspired by Spotify — kudos to them for a beautiful interface and simple colour scheme!",
       "text  ": "SpotiSite is currently hosted on Firebase Hosting, although all the code is kept on Github. I keep my original code private to prevent plagiarism, but am willing to provide sneak peeks upon request.",
-      "text    ": "The development (design, implementation, refinement) of this project took 4 - 5 hours a day over the course of 5 days, bringing it to an estimated total of 20 - 25 hours of development. This does not include writing the content."
+      "text    ": "The development (design, implementation, refinement) of this scalable project took an estimated total of 20 hours."
     }
   },
   {
@@ -36,7 +36,7 @@
     "description": {
       "video": "gwiFnPR-_Bc",
       "text": "Every student knows the struggle of using too many different platforms for a single class. One for meetings, another for notes, and countless others to finish niche tasks for the sake of coursework. It’s exhausting, and alt-tabbing can only get you so far.",
-      "text ": "This web app aims to centralize different platforms to streamline communication and productivity. Every distinct platform has its own place, and within its section, all the information a user would need to stay updated.",
+      "text ": "Aortta aims to centralize different platforms to streamline communication and productivity. Every distinct platform has its own place, and within its section, all the information a user would need to stay updated.",
       "text  ": "Backend user verification involved the Vonage API, and Microsoft Teams/Slack for starter platforms.",
       "text   ": "Designed in Figma, implemented using React."
     }
@@ -53,7 +53,7 @@
       "demo": "http://go.yuxiqin.ca/essential-hours-map-ytdemo"
     },
     "tags": ["web-dev"],
-    "image": "cute cat.jpg",
+    "image": "EH banner.png",
     "description": {
       "video": "9fc0nwjsDy4",
       "text": "WORK IN PROGRESS",
@@ -114,46 +114,42 @@
     "image": "MS banner.png",
     "description": {
       "video": "EMcNa_L6yHo",
-      "text": "WORK IN PROGRESS",
-      "image": "description filler.png",
-      "text ": "WORK IN PROGRESS",
-      "text  ": "WORK IN PROGRESS"
+      "text": "Ever wanted to relive the golden days of Grade 11 Enriched Physics? Well, look no further, for an elegant and time-machine-less solution has appeared! Take your rightful place as a merciless physics teacher and defend yourself against the endless hordes of students asking for their marks and tests back! Make them rue the day they chose to go against you!",
+      "text ": "Disclaimer: Made for CodeReach volunteer applications using Python and the Pygame module."
     }
   },
   {
     "name": "10 Fast Honks",
     "tagline": "ICS3U Final Project",
     "section": "project",
-    "start": "June 12, 2020",
-    "end": "December 21, 2020",
+    "start": "April 9, 2019",
+    "end": "June 17, 2019",
     "links": {
-      "view": "https://masseyhacks.ca",
-      "github": "https://masseyhacks.ca"
+      "view": "http://go.yuxiqin.ca/10fh-ytdemo",
+      "github": "http://go.yuxiqin.ca/10fh-github"
     },
     "tags": ["python"],
     "image": "10FH banner.png",
     "description": {
-      "text": "WORK IN PROGRESS",
-      "image": "description filler.png",
-      "text ": "WORK IN PROGRESS"
+      "video": "mIIrXhh67To",
+      "text": "Inspired by 10 Fast Fingers, 10 Fast Honks is a goose-themed typing test created using Python and the Pygame module. It features two fully developed mini-games in addition to the primary typing test.",
+      "text ": "Developed for my ICS3U final project over the course of 2 months."
     }
   },
   {
     "name": "DST PyPaint",
     "tagline": "ICS3U Midterm Project",
     "section": "project",
-    "start": "June 12, 2020",
-    "end": "December 21, 2020",
+    "start": "November 13, 2018",
+    "end": "January 21, 2019",
     "links": {
-      "view": "https://masseyhacks.ca",
-      "github": "https://masseyhacks.ca"
+      "view": "http://go.yuxiqin.ca/pypaint-github"
     },
     "tags": ["python"],
     "image": "DST banner.png",
     "description": {
-      "text": "WORK IN PROGRESS",
-      "image": "description filler.png",
-      "text ": "WORK IN PROGRESS"
+      "text": "This is a “Don’t Starve Together” themed paint program created using Python and the Pygame module, complete with 170+ unique stamps, 15+ backgrounds, and full music playback capability!",
+      "text ": "Developed for my ICS3U midterm project over the course of 2 months."
     }
   },
 
@@ -164,41 +160,22 @@
 
 
   {
-    "name": "7 Week Challenge",
-    "tagline": "Co-Director",
+    "name": "7 Week Challenge x MasseyHacks",
+    "tagline": "Co-Founder + Co-Director",
     "section": "experience",
-    "start": "October 2, 2020",
+    "start": "October 9, 2020",
     "end": "present",
-    "image": "7WC banner.png",
+    "image": "7WC x MH7.png",
     "tags": ["design"],
     "links": {
       "view": "https://7wc.vmcs.club",
-      "VMCSC": "https://vmcs.club",
-      "github": "http://github.com/masseyhacks",
-      "figma": "https://google.ca"
+      "7WC": "https://vmcs.club",
+      "MH7": "http://github.com/masseyhacks"
     },
     "description": {
-      "text": "WORK IN PROGRESS",
+      "text": "The 7 Week Challenge (7WC) is a series of events hosted by Vincent Massey’s Computer Science in partnership with Canada’s oldest and largest high school hackathon, Masseyhacks. The 7WC is an extension of MasseyHacks’ goal to inspire innovation, the development of big ideas, and a passion for learning.",
       "image": "description filler.png",
-      "text ": "WORK IN PROGRESS"
-    }
-  },
-  {
-    "name": "MasseyHacks VII",
-    "tagline": "Co-Director",
-    "section": "experience",
-    "start": "September 1, 2020",
-    "end": "present",
-    "links": {
-      "view": "https://masseyhacks.ca",
-      "filter": "https://masseyhacks.ca"
-    },
-    "tags": ["design"],
-    "image": "MH7 banner.png",
-    "description": {
-      "text": "WORK IN PROGRESS",
-      "image": "description filler.png",
-      "text ": "WORK IN PROGRESS"
+      "text ": "I established and designed a comprehensive brand image and custom outreach strategy to increase community engagement and reach. This entailed designing a branding package and website prototype, coordinating weekly articles, creating the sponsorship prospectus, and developing promotional materials. "
     }
   },
   {
@@ -208,14 +185,17 @@
     "start": "August 1, 2020",
     "end": "present",
     "links": {
-      "view": "https://masseyhacks.ca"
+      "view": "http://go.yuxiqin.ca/ehc-imgur",
+      "insta": "http://go.yuxiqin.ca/ehc-insta",
+      "book": "http://go.yuxiqin.ca/ehc-book"
     },
     "tags": ["design"],
     "image": "EHC banner.png",
     "description": {
-      "text": "WORK IN PROGRESS",
-      "image": "description filler.png",
-      "text ": "WORK IN PROGRESS"
+      "text" : "Eye Hope Canada (EHC) is a student-led, non-profit organization dedicated to the fight against childhood eye cancer and being a reliable source for relevant information, updates, and opportunities within the healthcare community.",
+      "text " : "As a social media creator, I used Canva to create engaging content for an audience of 1k+ followers. I researched industry related topics and developed original graphic designs for promotional posts.",
+      "text   ": "I contributed to Eye Hope Canada’s book, “Resilience: Stories of Cancer Survivorship” by interviewing cancer survivors to create personal and unique artworks to transcribe and share their experiences. "
+
     }
   },
   {
@@ -230,9 +210,9 @@
     "tags": [],
     "image": "MH6 banner.png",
     "description": {
-      "text": "WORK IN PROGRESS",
-      "image": "description filler.png",
-      "text ": "WORK IN PROGRESS"
+      "text": "MasseyHacks is Canada’s oldest and largest high school hackathon, where over 200 students from across the world come together to learn and create. Through mentors, activities, workshops, and tailored learning streams, this 24-hour virtual event opens the door to students to the world of computer science and technology",
+      "text ": "As the Head of Funding, I led a team of 2 students in approaching and contacting local, national, and international organizations to secure over $10,000 in sponsorships and grants. I communicated directly with 15+ sponsors and partners to process sponsorship details both pre and post-event. ",
+      "text  ": "I coordinated and designed an event category dedicated to innovating solutions related to COVID-19, and acted as a moderator during the event, working with workshop hosts to ensure a smooth workshop experience for attendees."
     }
   },
   {
@@ -242,14 +222,17 @@
     "start": "September 1, 2017",
     "end": "June 30, 2019",
     "links": {
-      "view": "https://masseyhacks.ca"
+      "view": "http://go.yuxiqin.ca/frc-bluealliance"
     },
     "tags": [],
     "image": "FRC banner.png",
     "description": {
-      "text": "WORK IN PROGRESS",
-      "image": "description filler.png",
-      "text ": "WORK IN PROGRESS"
+      "text": "FIRST Robotics Competition (FRC) is an international competition in which students are challenged to design, build, and compete with industrial-level robots according to an annual game theme. A single strategic play can be the determining factor for success.",
+      "text ": "As Strategy Captain of FRC 4903,  I led a team of over 40 high school students in collecting scouting data during real-time robotics competitions. I organized and developed scouting training materials for all 80 team members, and used Tableau to perform professional data-analysis, formulating game strategies at regional, provincial, and international events. ",
+      "text  ": "In addition to these responsibilities, I helped secure over $6000 in grants from industry-level sponsors such as FCA Canada, and helped develop a comprehensive business plan that won my team the Entrepreneurship Award (sponsored by Kleiner Perkins Caufield and Byers) at the regional level against 40 teams.",
+      "image": "frc4903-team.jpg",
+      "text   ": "FIRST LEGO League (FLL) is an international competition where elementary school students build, design, program, and compete with LEGO Mindstorm robots in order to complete game missions at regional, provincial, and world competitions.",
+      "text    ": "As a mentor to 3 FLL teams within the local community, I inspired 20+ elementary students to apply design and programming concepts to ensure structural stability, code clarity, and efficient robot design."
     }
   },
   {
@@ -265,25 +248,8 @@
     "image": "CR banner.png",
     "description": {
       "text": "WORK IN PROGRESS",
-      "image": "description filler.png",
+      "image": "codereach.jpg",
       "text ": "WORK IN PROGRESS!!"
-    }
-  },
-  {
-    "name": "STEM Day",
-    "tagline": "Workshop Host",
-    "section": "experience",
-    "start": "November 23, 2018",
-    "end": "November 23, 2018",
-    "links": {
-      "view": "https://masseyhacks.ca"
-    },
-    "tags": ["hardware"],
-    "image": "SD banner.png",
-    "description": {
-      "text": "WORK IN PROGRESS",
-      "image": "description filler.png",
-      "text ": "WORK IN PROGRESS"
     }
   }
 
