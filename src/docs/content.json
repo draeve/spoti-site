@@ -35,9 +35,10 @@
     "image": "AOR banner.png",
     "description": {
       "video": "gwiFnPR-_Bc",
-      "text": "WORK IN PROGRESS",
-      "image": "description filler.png",
-      "text ": "WORK IN PROGRESS"
+      "text": "Every student knows the struggle of using too many different platforms for a single class. One for meetings, another for notes, and countless others to finish niche tasks for the sake of coursework. It’s exhausting, and alt-tabbing can only get you so far.",
+      "text ": "This web app aims to centralize different platforms to streamline communication and productivity. Every distinct platform has its own place, and within its section, all the information a user would need to stay updated.",
+      "text  ": "Backend user verification involved the Vonage API, and Microsoft Teams/Slack for starter platforms.",
+      "text   ": "Designed in Figma, implemented using React."
     }
   },
   {
