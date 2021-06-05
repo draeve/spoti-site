@@ -56,9 +56,7 @@
     "image": "EH banner.png",
     "description": {
       "video": "9fc0nwjsDy4",
-      "text": "WORK IN PROGRESS",
-      "image": "description filler.png",
-      "text ": "WORK IN PROGRESS"
+      "text": "WORK IN PROGRESS"
     }
   },
   {
@@ -75,9 +73,7 @@
     "image": "throwing computer out the window.jpg",
     "description": {
       "video": "4i5Rg6EGQqU",
-      "text": "WORK IN PROGRESS",
-      "image": "description filler.png",
-      "text ": "WORK IN PROGRESS"
+      "text": "WORK IN PROGRESS"
     }
   },
   {
@@ -95,9 +91,7 @@
     "image": "DDG banner.png",
     "description": {
       "video": "rsJX7Yymyfg",
-      "text": "WORK IN PROGRESS",
-      "image": "description filler.png",
-      "text ": "WORK IN PROGRESS"
+      "text": "WORK IN PROGRESS"
     }
   },
   {
@@ -169,13 +163,13 @@
     "tags": ["design"],
     "links": {
       "view": "https://7wc.vmcs.club",
-      "7WC": "https://vmcs.club",
-      "MH7": "http://github.com/masseyhacks"
+      "VMCSC": "https://vmcs.club",
+      "MH7": "http://masseyhacks.ca"
     },
     "description": {
       "text": "The 7 Week Challenge (7WC) is a series of events hosted by Vincent Massey’s Computer Science in partnership with Canada’s oldest and largest high school hackathon, Masseyhacks. The 7WC is an extension of MasseyHacks’ goal to inspire innovation, the development of big ideas, and a passion for learning.",
-      "image": "description filler.png",
-      "text ": "I established and designed a comprehensive brand image and custom outreach strategy to increase community engagement and reach. This entailed designing a branding package and website prototype, coordinating weekly articles, creating the sponsorship prospectus, and developing promotional materials. "
+      "text ": "I established and designed a comprehensive brand image and custom outreach strategy to increase community engagement and reach. This entailed designing a branding package and website prototype, coordinating weekly articles, creating the sponsorship prospectus, and developing promotional materials. ",
+      "text  ": "... work in progress ..."
     }
   },
   {
@@ -242,14 +236,12 @@
     "start": "December 27, 2019",
     "end": "June 30, 2020",
     "links": {
-      "view": "https://masseyhacks.ca"
+      "view": "https://codereach.ca"
     },
     "tags": ["python"],
     "image": "CR banner.png",
     "description": {
-      "text": "WORK IN PROGRESS",
-      "image": "codereach.jpg",
-      "text ": "WORK IN PROGRESS!!"
+      "text": "WORK IN PROGRESS"
     }
   }
 
