@@ -10,7 +10,7 @@
       "figma": "http://go.yuxiqin.ca/spotisite-figma"
     },
     "tags": ["design", "web-dev"],
-    "image": "throwing computer out the window.jpg",
+    "image": "SS banner.png",
     "description": {
       "text": "This personal website portfolio was inspired by Spotify, a popular music streaming service. I used Figma to design and prototype the initial product for both desktop and mobile users, and developed it with a mobile-first mindset during implementation.",
       "text ": "I used React and Typescript to dynamically generate content from a JSON file, and SweetAlert2 to display said content into modals. All components and stylesheets are original, although the UI/UX was heavily inspired by Spotify — kudos to them for a beautiful interface and simple colour scheme!",
@@ -70,7 +70,7 @@
       "github": "http://go.yuxiqin.ca/pysafe-github"
     },
     "tags": ["python", "hardware"],
-    "image": "throwing computer out the window.jpg",
+    "image": "PYS banner.png",
     "description": {
       "video": "4i5Rg6EGQqU",
       "text": "WORK IN PROGRESS"
