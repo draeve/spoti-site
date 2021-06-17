@@ -1,5 +1,6 @@
 .splash-intro {
     flex-direction: column;
+    -webkit-appearance: none;
 }
 
 a:hover {

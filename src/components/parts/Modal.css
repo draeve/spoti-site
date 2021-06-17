@@ -113,10 +113,12 @@ body > * {
 
 @media screen and (min-width: 576px) {
     .swal2-content{
+        -webkit-appearance: none;
         padding: 0;
     }
 
     .modal-container {
+        -webkit-appearance: none;
         padding: 3%;
     }
 
