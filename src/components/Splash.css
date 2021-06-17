@@ -69,6 +69,7 @@ p {
 }
 
 .resume-btn-holder {
+    -webkit-appearance: none;
     display: flex;
     justify-content: flex-start;
     align-items: center;
