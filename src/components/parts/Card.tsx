@@ -1,3 +1,4 @@
+//Copyright © Yuxi Qin - Check me out at yuxiqin.ca
 // @ts-ignore
 import React from 'react';// Require context image folder
 

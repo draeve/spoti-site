@@ -1,5 +1,6 @@
-import React from 'react';
+//Copyright © Yuxi Qin - Check me out at yuxiqin.ca
 
+import React from 'react';
 import './Footer.css';
 
 import Resume from './parts/Resume'

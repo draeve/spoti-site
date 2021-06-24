@@ -1,7 +1,7 @@
+//Copyright © Yuxi Qin - Check me out at yuxiqin.ca
 import React from 'react';
 
 import './Description.css'
-import Tag from "./Tag";
 
 
 // when adding different paragraphs/text things, just add an additional space cus that's technically a different key and i'm lazy

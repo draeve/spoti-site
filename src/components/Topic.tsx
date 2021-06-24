@@ -1,3 +1,4 @@
+//Copyright © Yuxi Qin - Check me out at yuxiqin.ca
 import React from 'react';
 
 import Swal2 from 'sweetalert2'

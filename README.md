@@ -1,6 +1,11 @@
 # Spotisite
 This personal portfolio was made using React.
 
+#### Remember: Inspiration is okay, plagarism isn't. Don't steal my code and designs just to call it your own. That's not cool.
+
+The primary Topic component loads each section (project/experience), where there are Cards (upon click, they open up the corresponding Modal).
+Each Card features the object's title, tagline, image, and tags. Each Modal (loaded using SweetAlert2) includes the title, tagline, section, start/end dates, relevant links, summarized description, and tags (categories).
+
 ### JSON guide
 ```
 {
@@ -10,8 +15,8 @@ This personal portfolio was made using React.
     "start": "Month Day, Year",
     "end": "Month Day, Year",
     "links": {
-        "view": "https://yuxiqin.ca", //'main' button (stylized differently)
-        "key": "https://yuxiqin.ca" //any other key 
+        "view": "https://yuxiqin.ca",
+        "key": "https://yuxiqin.ca"  
     },
     "tags": ["design", "python", "web-dev", "hardware"],
     "image": "cover.png",
@@ -19,77 +24,50 @@ This personal portfolio was made using React.
         "text": "Lorem Ipsum",
         "video": "id",
         "image": "example.png",
-        "link": "https://yuxiqin.ca",
-       
+        "link": ["text", "https://yuxiqin.ca"],
+        "style": ["text", "bold italic underline"]
     }
 }
 ```
+
 ###### name
 Keep this under 40 characters.
+
 ###### tagline
 Keep this one under 50 characters.
 
 ###### start / end
-This is a required date format - it's not case-sensitive, but the JSON looks neater with proper capitalization, no? Yes the comma is necessary.
+This is a required date format - it's not case-sensitive, but the JSON looks neater with proper capitalization, no? Yes the comma is necessary. Ex. January 1, 2000
 
-For example: January 1, 2000
+The duration of the project/experience is automatically calculated, and creates a condensed version in the Modal itself. Ex. Jan 2000 - Dec 2000
 
 ###### section
-This is case-sensitive at the moment, unless you want to make it Not. This has to be an actual section being loaded using a Topic component, so it can't just be `<section id="xyz"/>`. 
+This is case-sensitive at the moment. This has to be an actual section being loaded using a Topic component, so it can't just be `<section id="xyz"/>`. 
 
 ###### links
 Keep the keys under 10 characters.
-To use a primary button (essentially just uses the primary colour), set the key as 'view'.
+To use a primary button (essentially just uses the primary colour), set the key as 'view' along with the corresponding link.
 It is recommended to only have one primary button, otherwise it just looks obnoxious and confusing design-wise.
-Any key other than 'view' will result in a generic button style shown.
+Any key other than 'view' will result in a generic button style.
 
 This is generally reserved for the Most Important Link, for example (descending level of Importance): website/prototype link, video demonstration, Github, and everything else.
 For each project, try to have 2 - 4 (max) links; 1 demonstration (site or video), 1 Github, and 1 miscellaneous (Figma, etc.).
 
+###### description
+Everything is loaded in the order displayed in the JSON.
 
-# Getting Started with Create React App
+Each additional object has its own padding, so think of it as its own `<br>`.
+When using additional instances of text/video/image/link/style, just add extra space(s) after the key, like 'text', 'text ', and so on.
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Is it janky? Only slightly. Does it work? Yes.
 
-## Available Scripts
+For the video, use the Youtube Video ID, it's pretty self-explanatory.
+For the image, poke around in `Description.tsx` to modify the actual relative path.
+I prefer to just enter the file name to make things simpler.
 
-In the project directory, you can run:
+For the link and style, the hyperlink and formatting only applies to whatever is in the indicated text.
 
-### `yarn start`
+## Everything Else
+What, do you want me to hold your hand too? Look through the code yourself - it's seriously so simple. Just do it, don't let your dreams be dreams.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
-
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
-
-### `yarn test`
-
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
-
-### `yarn build`
-
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `yarn eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
-
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
-
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
+Remember - copying is bad, and stealing ideas isn't good. You'll only be cheating yourself.
