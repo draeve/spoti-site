@@ -6,6 +6,17 @@
     padding: 10px 0 10px;
 }
 
+.bold {
+    font-weight: bold;
+}
+
+.italic {
+    font-style: italic;
+}
+
+.underline {
+    text-decoration: underline;
+}
 .descrip-image-wrapper{
     padding: 20px 0;
 }

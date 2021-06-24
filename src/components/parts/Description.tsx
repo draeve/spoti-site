@@ -1,6 +1,7 @@
 import React from 'react';
 
 import './Description.css'
+import Tag from "./Tag";
 
 
 // when adding different paragraphs/text things, just add an additional space cus that's technically a different key and i'm lazy
@@ -20,15 +21,22 @@ function Description(props: { type: any; content: any; }){
     } else if (type === "video") {
         return (
             <div className="yt-container">
-            <iframe src={`https://www.youtube-nocookie.com/embed/${content}`}
-                    className="yt-video"
-                    title="YouTube video player" frameBorder="0"
-                    allow="autoplay; encrypted-media;"
-                    allowFullScreen/>
+                <iframe src={`https://www.youtube-nocookie.com/embed/${content}`}
+                        className="yt-video"
+                        title="YouTube video player" frameBorder="0"
+                        allow="autoplay; encrypted-media;"
+                        allowFullScreen/>
             </div>
         )
-    } //look into imgur embedding - blockquote fix - https://stackoverflow.com/questions/60577345/imgur-embed-does-not-show-image-in-angular-web-app
-    else {
+        //look into imgur embedding - blockquote fix - https://stackoverflow.com/questions/60577345/imgur-embed-does-not-show-image-in-angular-web-app
+    } else if (type === "link"){
+        return( <a href={content[1]}>{content[0]}</a>
+        )
+    } else if (type === "style") {
+        return (
+            <p className={content[1]}>{content[0]}</p>
+        )
+    } else {
         return (<div/>)
     }
 }

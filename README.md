@@ -1,3 +1,52 @@
+# Spotisite
+This personal portfolio was made using React.
+
+### JSON guide
+```
+{
+    "name": "Project Name",
+    "tagline": "Short description",
+    "section": "project",
+    "start": "Month Day, Year",
+    "end": "Month Day, Year",
+    "links": {
+        "view": "https://yuxiqin.ca", //'main' button (stylized differently)
+        "key": "https://yuxiqin.ca" //any other key 
+    },
+    "tags": ["design", "python", "web-dev", "hardware"],
+    "image": "cover.png",
+    "description": {
+        "text": "Lorem Ipsum",
+        "video": "id",
+        "image": "example.png",
+        "link": "https://yuxiqin.ca",
+       
+    }
+}
+```
+###### name
+Keep this under 40 characters.
+###### tagline
+Keep this one under 50 characters.
+
+###### start / end
+This is a required date format - it's not case-sensitive, but the JSON looks neater with proper capitalization, no? Yes the comma is necessary.
+
+For example: January 1, 2000
+
+###### section
+This is case-sensitive at the moment, unless you want to make it Not. This has to be an actual section being loaded using a Topic component, so it can't just be `<section id="xyz"/>`. 
+
+###### links
+Keep the keys under 10 characters.
+To use a primary button (essentially just uses the primary colour), set the key as 'view'.
+It is recommended to only have one primary button, otherwise it just looks obnoxious and confusing design-wise.
+Any key other than 'view' will result in a generic button style shown.
+
+This is generally reserved for the Most Important Link, for example (descending level of Importance): website/prototype link, video demonstration, Github, and everything else.
+For each project, try to have 2 - 4 (max) links; 1 demonstration (site or video), 1 Github, and 1 miscellaneous (Figma, etc.).
+
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).

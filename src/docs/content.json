@@ -6,8 +6,8 @@
     "start": "April 11, 2021",
     "end": "April 18, 2021",
     "links": {
-      "view": "http://go.yuxiqin.ca/spotisite-firebaseapp",
-      "figma": "http://go.yuxiqin.ca/spotisite-figma"
+      "view": "https://go.yuxiqin.ca/spotisite-firebaseapp",
+      "figma": "https://go.yuxiqin.ca/spotisite-figma"
     },
     "tags": ["design", "web-dev"],
     "image": "SS banner.png",
@@ -15,7 +15,9 @@
       "text": "This personal website portfolio was inspired by Spotify, a popular music streaming service. I used Figma to design and prototype the initial product for both desktop and mobile users, and developed it with a mobile-first mindset during implementation.",
       "text ": "I used React and Typescript to dynamically generate content from a JSON file, and SweetAlert2 to display said content into modals. All components and stylesheets are original, although the UI/UX was heavily inspired by Spotify — kudos to them for a beautiful interface and simple colour scheme!",
       "text  ": "SpotiSite is currently hosted on Firebase Hosting, although all the code is kept on Github. I keep my original code private to prevent plagiarism, but am willing to provide sneak peeks upon request.",
-      "text    ": "The development (design, implementation, refinement) of this scalable project took an estimated total of 20 hours."
+      "text    ": "The development (design, implementation, refinement) of this scalable project took an estimated total of 20 hours.",
+      "link": ["here", "https://masseyhacks.ca"],
+      "style": ["hello", "bold italic underline"]
     }
   },
   {
@@ -25,9 +27,9 @@
     "start": "January 15, 2021",
     "end": "January 17, 2021",
     "links": {
-      "view": "http://go.yuxiqin.ca/aortta-figma-demo",
-      "figma": "http://go.yuxiqin.ca/aortta-figma",
-      "demo": "http://go.yuxiqin.ca/aortta-ytdemo"
+      "view": "https://go.yuxiqin.ca/aortta-figma-demo",
+      "figma": "https://go.yuxiqin.ca/aortta-figma",
+      "demo": "https://go.yuxiqin.ca/aortta-ytdemo"
     },
     "tags": [
       "design", "web-dev"
@@ -48,9 +50,9 @@
     "start": "May 16, 2020",
     "end": "May 18, 2020",
     "links": {
-      "view": "http://go.yuxiqin.ca/essential-hours-ghpages",
-      "github": "http://go.yuxiqin.ca/essential-hours-github",
-      "demo": "http://go.yuxiqin.ca/essential-hours-map-ytdemo"
+      "view": "https://go.yuxiqin.ca/essential-hours-ghpages",
+      "github": "https://go.yuxiqin.ca/essential-hours-github",
+      "demo": "https://go.yuxiqin.ca/essential-hours-map-ytdemo"
     },
     "tags": ["web-dev"],
     "image": "EH banner.png",
@@ -66,8 +68,8 @@
     "start": "Dec 15, 2019",
     "end": "Dec 16, 2019",
     "links": {
-      "view": "http://go.yuxiqin.ca/pysafe-ytdemo",
-      "github": "http://go.yuxiqin.ca/pysafe-github"
+      "view": "https://go.yuxiqin.ca/pysafe-ytdemo",
+      "github": "https://go.yuxiqin.ca/pysafe-github"
     },
     "tags": ["python", "hardware"],
     "image": "PYS banner.png",
@@ -83,9 +85,9 @@
     "start": "June 6, 2020",
     "end": "June 7, 2020",
     "links": {
-      "view": "http://go.yuxiqin.ca/ddg-ghpages",
-      "github": "http://go.yuxiqin.ca/ddg-github",
-      "demo": "http://go.yuxiqin.ca/ddg-ytdemo"
+      "view": "https://go.yuxiqin.ca/ddg-ghpages",
+      "github": "https://go.yuxiqin.ca/ddg-github",
+      "demo": "https://go.yuxiqin.ca/ddg-ytdemo"
     },
     "tags": ["web-dev"],
     "image": "DDG banner.png",
@@ -101,8 +103,8 @@
     "start": "December 25, 2019",
     "end": "December 29, 2019",
     "links": {
-      "view": "http://go.yuxiqin.ca/sph3un-sim-ytdemo",
-      "github": "http://go.yuxiqin.ca/sph3un-sim-github"
+      "view": "https://go.yuxiqin.ca/sph3un-sim-ytdemo",
+      "github": "https://go.yuxiqin.ca/sph3un-sim-github"
     },
     "tags": ["python"],
     "image": "MS banner.png",
@@ -119,8 +121,8 @@
     "start": "April 9, 2019",
     "end": "June 17, 2019",
     "links": {
-      "view": "http://go.yuxiqin.ca/10fh-ytdemo",
-      "github": "http://go.yuxiqin.ca/10fh-github"
+      "view": "https://go.yuxiqin.ca/10fh-ytdemo",
+      "github": "https://go.yuxiqin.ca/10fh-github"
     },
     "tags": ["python"],
     "image": "10FH banner.png",
@@ -137,7 +139,7 @@
     "start": "November 13, 2018",
     "end": "January 21, 2019",
     "links": {
-      "view": "http://go.yuxiqin.ca/pypaint-github"
+      "view": "https://go.yuxiqin.ca/pypaint-github"
     },
     "tags": ["python"],
     "image": "DST banner.png",
@@ -164,7 +166,7 @@
     "links": {
       "view": "https://7wc.vmcs.club",
       "VMCSC": "https://vmcs.club",
-      "MH7": "http://masseyhacks.ca"
+      "MH7": "https://masseyhacks.ca"
     },
     "description": {
       "text": "The 7 Week Challenge (7WC) is a series of events hosted by Vincent Massey’s Computer Science in partnership with Canada’s oldest and largest high school hackathon, Masseyhacks. The 7WC is an extension of MasseyHacks’ goal to inspire innovation, the development of big ideas, and a passion for learning.",
@@ -179,9 +181,9 @@
     "start": "August 1, 2020",
     "end": "present",
     "links": {
-      "view": "http://go.yuxiqin.ca/ehc-imgur",
-      "insta": "http://go.yuxiqin.ca/ehc-insta",
-      "book": "http://go.yuxiqin.ca/ehc-book"
+      "view": "https://go.yuxiqin.ca/ehc-imgur",
+      "insta": "https://go.yuxiqin.ca/ehc-insta",
+      "book": "https://go.yuxiqin.ca/ehc-book"
     },
     "tags": ["design"],
     "image": "EHC banner.png",
@@ -216,7 +218,7 @@
     "start": "September 1, 2017",
     "end": "June 30, 2019",
     "links": {
-      "view": "http://go.yuxiqin.ca/frc-bluealliance"
+      "view": "https://go.yuxiqin.ca/frc-bluealliance"
     },
     "tags": [],
     "image": "FRC banner.png",
