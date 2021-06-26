@@ -30,11 +30,11 @@ function Description(props: { type: any; content: any; }){
         )
         //look into imgur embedding - blockquote fix - https://stackoverflow.com/questions/60577345/imgur-embed-does-not-show-image-in-angular-web-app
     } else if (type === "link"){
-        return( <a href={content[1]}>{content[0]}</a>
+        return( <a href={content[1]} className=" descrip-text">{content[0]}</a>
         )
     } else if (type === "style") {
         return (
-            <p className={content[1]}>{content[0]}</p>
+            <a className={content[1] + " descrip-text"}>{content[0]}</a>
         )
     } else {
         return (<div/>)

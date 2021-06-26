@@ -7,7 +7,7 @@ import './Resume.css'
 
 function Resume() {
     return(
-        <a type="button" className="resume-btn" href="resume.pdf">resume</a>
+        <a type="button" className="resume-btn" href="/docs/Yuxi Qin Resume.pdf">resume</a>
     )
 }
 
