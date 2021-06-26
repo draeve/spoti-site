@@ -167,7 +167,13 @@
       "MH7": "https://masseyhacks.ca"
     },
     "description": {
-      "text": "The 7 Week Challenge (7WC) is a series of events hosted by Vincent Massey’s Computer Science in partnership with Canada’s oldest and largest high school hackathon, Masseyhacks. The 7WC is an extension of MasseyHacks’ goal to inspire innovation, the development of big ideas, and a passion for learning.",
+      "styleBlock": {
+        "text": "The ",
+        "bold": "7 Week Challenge (7WC) ",
+        "text ": "is a series of events hosted by Vincent Massey’s Computer Science in partnership with Canada’s oldest and largest high school hackathon, ",
+        "bold ": "MasseyHacks. ",
+        "text  ": "The 7WC is an extension of MasseyHacks’ goal to inspire innovation, the development of big ideas, and a passion for learning."
+      },
       "text ": "I established and designed a comprehensive brand image and custom outreach strategy to increase community engagement and reach. This entailed designing a branding package and website prototype, coordinating weekly articles, creating the sponsorship prospectus, and developing promotional materials. ",
       "text  ": "... work in progress ..."
     }
@@ -186,7 +192,7 @@
     "tags": ["design"],
     "image": "EHC banner.png",
     "description": {
-      "text" : "Eye Hope Canada (EHC) is a student-led, non-profit organization dedicated to the fight against childhood eye cancer and being a reliable source for relevant information, updates, and opportunities within the healthcare community.",
+      "style" : ["Eye Hope Canada (EHC) is a student-led, non-profit organization dedicated to the fight against childhood eye cancer and being a reliable source for relevant information, updates, and opportunities within the healthcare community.", "bold" ],
       "text " : "As a social media creator, I used Canva to create engaging content for an audience of 1k+ followers. I researched industry related topics and developed original graphic designs for promotional posts.",
       "text   ": "I contributed to Eye Hope Canada’s book, “Resilience: Stories of Cancer Survivorship” by interviewing cancer survivors to create personal and unique artworks to transcribe and share their experiences. "
 
@@ -204,7 +210,7 @@
     "tags": [],
     "image": "MH6 banner.png",
     "description": {
-      "text": "MasseyHacks is Canada’s oldest and largest high school hackathon, where over 200 students from across the world come together to learn and create. Through mentors, activities, workshops, and tailored learning streams, this 24-hour virtual event opens the door to students to the world of computer science and technology",
+      "style": ["MasseyHacks is Canada’s oldest and largest high school hackathon, where over 200 students from across the world come together to learn and create. Through mentors, activities, workshops, and tailored learning streams, this 24-hour virtual event opens the door to students to the world of computer science and technology", "bold"],
       "text ": "As the Head of Funding, I led a team of 2 students in approaching and contacting local, national, and international organizations to secure over $10,000 in sponsorships and grants. I communicated directly with 15+ sponsors and partners to process sponsorship details both pre and post-event. ",
       "text  ": "I coordinated and designed an event category dedicated to innovating solutions related to COVID-19, and acted as a moderator during the event, working with workshop hosts to ensure a smooth workshop experience for attendees."
     }
@@ -221,11 +227,11 @@
     "tags": [],
     "image": "FRC banner.png",
     "description": {
-      "text": "FIRST Robotics Competition (FRC) is an international competition in which students are challenged to design, build, and compete with industrial-level robots according to an annual game theme. A single strategic play can be the determining factor for success.",
+      "style": ["FIRST Robotics Competition (FRC) is an international competition in which students are challenged to design, build, and compete with industrial-level robots according to an annual game theme. A single strategic play can be the determining factor for success.", "bold"],
       "text ": "As Strategy Captain of FRC 4903,  I led a team of over 40 high school students in collecting scouting data during real-time robotics competitions. I organized and developed scouting training materials for all 80 team members, and used Tableau to perform professional data-analysis, formulating game strategies at regional, provincial, and international events. ",
       "text  ": "In addition to these responsibilities, I helped secure over $6000 in grants from industry-level sponsors such as FCA Canada, and helped develop a comprehensive business plan that won my team the Entrepreneurship Award (sponsored by Kleiner Perkins Caufield and Byers) at the regional level against 40 teams.",
       "image": "frc4903-team.jpg",
-      "text   ": "FIRST LEGO League (FLL) is an international competition where elementary school students build, design, program, and compete with LEGO Mindstorm robots in order to complete game missions at regional, provincial, and world competitions.",
+      "style ": ["FIRST LEGO League (FLL) is an international competition where elementary school students build, design, program, and compete with LEGO Mindstorm robots in order to complete game missions at regional, provincial, and world competitions.", "bold"],
       "text    ": "As a mentor to 3 FLL teams within the local community, I inspired 20+ elementary students to apply design and programming concepts to ensure structural stability, code clarity, and efficient robot design."
     }
   },
@@ -241,7 +247,8 @@
     "tags": ["python"],
     "image": "CR banner.png",
     "description": {
-      "text": "WORK IN PROGRESS"
+      "style": ["CodeReach is an education program that introduces elementary school students to high-school level computer science while developing lifelong skills such as critical thinking and self-regulation.", "bold"],
+      "text": "I assisted in teaching 50+ elementary school students Python, a beginner-friendly programming language along with the Pygame module and taught them how to troubleshoot and improve overall coding efficiency. I also encouraged students to make connections between computer science, mathematics, and real life."
     }
   }
 

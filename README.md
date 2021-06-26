@@ -26,7 +26,14 @@ Everything is loaded dynamically from a JSON resource file into React components
         "video": "id",
         "image": "example.png",
         "link": ["text", "https://yuxiqin.ca"],
-        "style": ["text", "bold italic underline"]
+        "style": ["text", "bold italic underline"],
+        "styleBlock": {
+            "text": "base text ",
+            "bold": "and bold text ",
+            "italic": "and italics ",
+            "underline": "and anything else you need ",
+            "link": ["even this", "https://yuxiqin.ca"]
+        }
     }
 }
 ```
@@ -67,6 +74,10 @@ For the image, poke around in `Description.tsx` to modify the actual relative pa
 I prefer to just enter the file name to make things simpler.
 
 For the link and style, the hyperlink and formatting only applies to whatever is in the indicated text.
+
+###### styleBlock
+This is for when you want to have several styles (bold a single word, link something in a paragraph, emphasize something with italics, etc.) in a single paragraph.
+Yes you could probably avoid all of this by just inputting raw HTML into your content, but that's too messy.
 
 ## Everything Else
 What, do you want me to hold your hand too? Look through the code yourself - it's seriously so simple. Just do it, don't let your dreams be dreams.

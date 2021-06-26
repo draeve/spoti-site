@@ -2,6 +2,7 @@
 import React from 'react';
 
 import './Description.css'
+import Linkbtn from "./Linkbtn";
 
 
 // when adding different paragraphs/text things, just add an additional space cus that's technically a different key and i'm lazy
@@ -30,11 +31,22 @@ function Description(props: { type: any; content: any; }){
         )
         //look into imgur embedding - blockquote fix - https://stackoverflow.com/questions/60577345/imgur-embed-does-not-show-image-in-angular-web-app
     } else if (type === "link"){
-        return( <a href={content[1]} className=" descrip-text">{content[0]}</a>
+        return( <a href={content[1]} className=" descrip-text-inline descrip-text">{content[0]}</a>
         )
     } else if (type === "style") {
         return (
-            <a className={content[1] + " descrip-text"}>{content[0]}</a>
+            <p className={content[1] + " descrip-text-inline descrip-text"}>{content[0]}</p>
+        )
+    } else if (type === "styleBlock") {
+        var styleBlockArr = content;
+        return (
+            <div className="descrip-text">
+                {
+                    Object.keys(styleBlockArr).map((key)=> (
+                        <p className={key + " descrip-text-inline"}>{styleBlockArr[key]}</p>
+                    ))
+                }
+            </div>
         )
     } else {
         return (<div/>)

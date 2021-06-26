@@ -6,6 +6,10 @@
     padding: 10px 0 10px;
 }
 
+.descrip-text-inline {
+    display: inline;
+}
+
 .bold {
     font-weight: bold;
 }
