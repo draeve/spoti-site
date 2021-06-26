@@ -168,13 +168,13 @@
     },
     "description": {
       "styleBlock": {
-        "text": "The ",
-        "bold": "7 Week Challenge (7WC) ",
-        "text ": "is a series of events hosted by Vincent Massey’s Computer Science in partnership with Canada’s oldest and largest high school hackathon, ",
-        "bold ": "MasseyHacks. ",
-        "text  ": "The 7WC is an extension of MasseyHacks’ goal to inspire innovation, the development of big ideas, and a passion for learning."
+        "text italic": "The ",
+        "bold italic": "7 Week Challenge (7WC) ",
+        "text italic ": "is a series of events hosted by Vincent Massey’s Computer Science in partnership with Canada’s oldest and largest high school hackathon, ",
+        "bold italic ": "MasseyHacks. ",
+        "text italic  ": "The 7WC is an extension of MasseyHacks’ goal to inspire innovation, the development of big ideas, and a passion for learning."
       },
-      "text ": "I established and designed a comprehensive brand image and custom outreach strategy to increase community engagement and reach. This entailed designing a branding package and website prototype, coordinating weekly articles, creating the sponsorship prospectus, and developing promotional materials. ",
+      "text ": "I established and designed a comprehensive brand image and custom outreach strategy to increase community engagement and reach. This entailed designing an original branding package and website prototype, coordinating weekly articles, creating the sponsorship prospectus, and developing promotional materials. ",
       "text  ": "... work in progress ..."
     }
   },
@@ -192,8 +192,15 @@
     "tags": ["design"],
     "image": "EHC banner.png",
     "description": {
-      "style" : ["Eye Hope Canada (EHC) is a student-led, non-profit organization dedicated to the fight against childhood eye cancer and being a reliable source for relevant information, updates, and opportunities within the healthcare community.", "bold" ],
-      "text " : "As a social media creator, I used Canva to create engaging content for an audience of 1k+ followers. I researched industry related topics and developed original graphic designs for promotional posts.",
+      "styleBlock" : {
+        "bold italic": "Eye Hope Canada (EHC) ",
+        "text italic": "is a student-led, non-profit organization dedicated to the fight against childhood eye cancer and being a reliable source for relevant information, updates, and opportunities within the healthcare community."
+      },
+      "styleBlock ": {
+        "text": "As a social media creator, I used Canva to create engaging content for an audience of ",
+        "bold": "1k+ followers",
+        "text ": ". I researched industry related topics and developed original graphic designs for promotional posts."
+      },
       "text   ": "I contributed to Eye Hope Canada’s book, “Resilience: Stories of Cancer Survivorship” by interviewing cancer survivors to create personal and unique artworks to transcribe and share their experiences. "
 
     }
