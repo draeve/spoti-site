@@ -119,6 +119,7 @@ body > * {
 
 
 
+
 @media screen and (min-width: 576px) {
     .swal2-content{
         -webkit-appearance: none;
@@ -179,5 +180,14 @@ body > * {
         letter-spacing: 0.005em;
         line-height: 150%;
     }
+
+    .content-description p a{
+        color: #5ED9CE !important;
+    }
+
+    .content-description p a:hover{
+        color: #007ea7 !important;
+    }
+
 
 }
