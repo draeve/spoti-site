@@ -12,10 +12,7 @@
     "tags": ["design", "web-dev"],
     "image": "SS banner.png",
     "description": {
-      "text": "This personal website portfolio was inspired by Spotify, a popular music streaming service. I used Figma to design and prototype the initial product for both desktop and mobile users, and developed it with a mobile-first mindset during implementation.",
-      "text ": "I used React and Typescript to dynamically generate content from a JSON file, and SweetAlert2 to display said content into modals. All components and stylesheets are original, although the UI/UX was heavily inspired by Spotify — kudos to them for a beautiful interface and simple colour scheme!",
-      "text  ": "SpotiSite is currently hosted on Firebase Hosting, although all the code is kept on Github. I keep my original code private to prevent plagiarism, but am willing to provide sneak peeks upon request.",
-      "text    ": "The development (design, implementation, refinement) of this scalable project took an estimated total of 20 hours."
+      "markdown": "This personal website portfolio was inspired by Spotify, a popular music streaming service. I used Figma to design and prototype the initial product for both desktop and mobile users and developed it with a mobile-first mindset during implementation.\nI used React and Typescript to dynamically generate content from a JSON file, and SweetAlert2 to display said content into modals. All components and stylesheets are original, although the UI/UX was heavily inspired by Spotify — kudos to them for a beautiful interface and simple colour scheme!\nSpotiSite is currently hosted on Firebase Hosting, although all the code is kept on Github. I keep my original code private to prevent plagiarism but am willing to provide sneak peeks upon request.\nThe development (design, implementation, refinement) of this scalable project took an estimated total of 20 hours.",
     }
   },
   {

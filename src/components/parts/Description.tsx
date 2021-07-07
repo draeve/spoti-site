@@ -1,5 +1,6 @@
 //Copyright © Yuxi Qin - Check me out at yuxiqin.ca
 import React from 'react';
+import ReactMarkdown from 'react-markdown'
 
 import './Description.css'
 import Linkbtn from "./Linkbtn";
@@ -11,14 +12,17 @@ function Description(props: { type: any; content: any; }){
         content = props.content,
         imgPath;
 
-    if (type === "text"){
-        return ( <p className="descrip-text">{content}</p> )
+    if (type === "markdown"){
+        return(
+            <ReactMarkdown>{content}</ReactMarkdown>
+        )
     } else if (type === "image") {
         imgPath = '/images/description/' + content;
         return (<div className="descrip-image-wrapper">
                     <div className="descrip-image" style={{backgroundImage: `url("${imgPath}")`}}/>
                 </div>
         )
+
     } else if (type === "video") {
         return (
             <div className="yt-container">
@@ -29,28 +33,11 @@ function Description(props: { type: any; content: any; }){
                         allowFullScreen/>
             </div>
         )
-        //look into imgur embedding - blockquote fix - https://stackoverflow.com/questions/60577345/imgur-embed-does-not-show-image-in-angular-web-app
-    } else if (type === "link"){
-        return( <a href={content[1]} className=" descrip-text-inline descrip-text">{content[0]}</a>
-        )
-    } else if (type === "style") {
-        return (
-            <p className={content[1] + " descrip-text-inline descrip-text"}>{content[0]}</p>
-        )
-    } else if (type === "styleBlock") {
-        var styleBlockArr = content;
-        return (
-            <div className="descrip-text">
-                {
-                    Object.keys(styleBlockArr).map((key)=> (
-                        <p className={key + " descrip-text-inline"}>{styleBlockArr[key]}</p>
-                    ))
-                }
-            </div>
-        )
-    } else {
+    }
+         else {
         return (<div/>)
     }
 }
 
+//look into imgur embedding - blockquote fix - https://stackoverflow.com/questions/60577345/imgur-embed-does-not-show-image-in-angular-web-app
 export default Description;
