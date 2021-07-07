@@ -12,7 +12,7 @@ function Description(props: { type: any; content: any; }){
         content = props.content,
         imgPath;
 
-    if (type === "markdown"){
+    if (type === "markdown" || type === "text"){
         return(
             <ReactMarkdown>{content}</ReactMarkdown>
         )

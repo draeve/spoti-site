@@ -1,10 +1,6 @@
 
 
-.descrip-text {
-    font-size: 13px;
-    line-height: 150%;
-    padding: 10px 0 10px;
-}
+
 
 .descrip-text-inline {
     display: inline;
@@ -65,8 +61,6 @@
 
 @media screen and (min-width: 576px) {
     .descrip-text {
-        font-size: 16px;
-        padding: 10px 0 10px;
 
     }
 

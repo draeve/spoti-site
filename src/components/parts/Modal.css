@@ -108,7 +108,15 @@ body > * {
 .content-description {
     padding-bottom: 20px;
     border-bottom: 2px solid #222222;
+    font-size: 16px;
 }
+
+.content-description *{
+    padding: 10px 0 10px;
+    font-size: 14px;
+    line-height: 150%;
+}
+
 
 
 @media screen and (min-width: 576px) {
@@ -163,6 +171,13 @@ body > * {
 
     .modal-container .tags *{
         font-size: 12px;
+    }
+
+    .content-description *{
+        padding: 10px 0 10px;
+        font-size: 16px;
+        letter-spacing: 0.005em;
+        line-height: 150%;
     }
 
 }
