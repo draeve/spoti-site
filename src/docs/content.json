@@ -143,7 +143,22 @@
 
 
 
+  {
+    "name": "Freelancing",
+    "tagline": "Graphic + Web Designer",
+    "section": "experience",
+    "start": "March 6, 2021",
+    "end": "present",
+    "image": "FLD banner.png",
+    "tags": ["design", "web-dev"],
+    "links": {
+      "view": "https://yuxiqin.ca"
+    },
+    "description": {
+      "markdown": "***Work In Progress***"
+    }
 
+  },
 
   {
     "name": "7 Week Challenge x MasseyHacks",
