@@ -12,34 +12,6 @@ import Modal from './parts/Modal'
 
 const Swal = withReactContent(Swal2)
 
-    //     swal( {
-    //         buttons: [false, false],
-    //         content: (
-    //             <Modal image={props.image}
-    //                    section={props.section}
-    //                    name={props.name}
-    //                    tagline={props.tagline}
-    //                    start={props.start}
-    //                    end={props.end}
-    //                    links={props.links}
-    //                    description={props.description}
-    //                    tags={props.tags}
-    //             />
-    //         )
-    //     }
-    // );
-
-    // swal({
-    //     showConfirmButton: false,
-    //     showCloseButton: true,
-    //     showCancelButton: false,
-    //     html: htmlContent,
-    //     showClass: {
-    //         popup: 'animated fadeIn faster',
-    //     },
-    //     hideClass: {
-    //         popup: 'animated fadeOut faster',
-    //     }
 
 // integrate card click thing
 function Topic(props: { section: any; header: any; }) {
@@ -66,6 +38,13 @@ function Topic(props: { section: any; header: any; }) {
             <div className="card-wrapper">
                 {sectionContent.map((topicInfo) => (
                         <div className="topic-card-container" onClick={ () => {
+                            //
+                            // analytics.logEvent('select_content', {
+                            //     content_type: 'image',
+                            //     content_id: 'P12453',
+                            //     items: [{ name: 'Kittens' }]
+                            // });
+
 
                             var modalContent =
                                 <Modal image={topicInfo.image}
