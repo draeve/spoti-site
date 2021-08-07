@@ -1,6 +1,14 @@
 //Copyright © Yuxi Qin - Check me out at yuxiqin.ca
 import React from 'react';
 
+// Firebase App (the core Firebase SDK) is always required and must be listed first
+//import 'firebase/analytics'
+// import firebase from "firebase/app";
+
+// Add the Firebase products that you want to use
+//import "firebase/auth";
+// import "firebase/firestore";
+
 import Swal2 from 'sweetalert2'
 import withReactContent from 'sweetalert2-react-content'
 
@@ -14,9 +22,12 @@ const Swal = withReactContent(Swal2)
 
 
 // integrate card click thing
-function Topic(props: { section: any; header: any; }) {
+function Topic(props: { section: any; header: any}) {
+
     var section = props.section,
         header = props.header;
+
+    // const analytics = props.firebaseInst;
 
 
     //sorting the things by date
@@ -38,13 +49,12 @@ function Topic(props: { section: any; header: any; }) {
             <div className="card-wrapper">
                 {sectionContent.map((topicInfo) => (
                         <div className="topic-card-container" onClick={ () => {
-                            //
-                            // analytics.logEvent('select_content', {
-                            //     content_type: 'image',
-                            //     content_id: 'P12453',
-                            //     items: [{ name: 'Kittens' }]
+                            console.log("test")
+                            //analytics.logEvent("test")
+                            // analytics.logEvent('open_topic_card', {
+                            //     content_type: section,
+                            //     content_id: topicInfo.name
                             // });
-
 
                             var modalContent =
                                 <Modal image={topicInfo.image}

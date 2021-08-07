@@ -1,5 +1,23 @@
 [
   {
+    "name": "Mentis",
+    "tagline": "Voiceflow-powered Mental Health Chatbot",
+    "section": "project",
+    "start": "August 1, 2021",
+    "end": "August 5, 2021",
+    "links": {
+      "view": "http://go.yuxiqin.ca/mentis-web-demo",
+      "github": "http://go.yuxiqin.ca/mentis-github",
+      "devpost": "http://go.yuxiqin.ca/mentis-devpost"
+    },
+    "tags": ["design", "web-dev"],
+    "image": "MT banner.png",
+    "description": {
+      "video": "Z1em9MrOwYc",
+      "markdown": "WIP"
+    }
+  },
+  {
     "name": "SpotiSite",
     "tagline": "Spotify-Inspired Website Portfolio",
     "section": "project",
