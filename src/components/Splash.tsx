@@ -18,7 +18,13 @@ function Splash() {
                     <div className="pfp"/>
                 </div>
                 <div className="col col-md profile-descrip">
-                    <p className="role profile-item">WEB DEVELOPER</p>
+                    <div className="role profile-item">
+                        <span
+                            className="txt-rotate"
+                            data-period="2000"
+                            data-rotate='[ "nerdy.", "simple.", "pure JS.", "pretty.", "fun!" ]'/>
+
+                    </div>
 
                     <p className="name profile-item">Yuxi Qin</p>
                     <p className="blurb profile-item">A focused and versatile student passionate about engaging in opportunities within the STEM community.</p>
