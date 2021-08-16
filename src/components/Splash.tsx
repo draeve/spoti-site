@@ -2,13 +2,13 @@
 import React from 'react';
 
 import './Splash.css';
+import TextCarousel from './parts/TextCarousel'
 import Socials from './parts/Socials'
 import Resume from './parts/Resume'
 
 function Splash() {
 
-    // https://css-tricks.com/snippets/css/typewriter-effect/
-    // for the role item - have the thing type it out occasionaly, cycling between: web developer, graphic designer,
+    // for the role item - have the thing type it out occasionally, cycling between: web developer, graphic designer,
     //https://tilomitra.github.io/infinite/
     //maybe make a loading screen?
     return (
@@ -18,14 +18,7 @@ function Splash() {
                     <div className="pfp"/>
                 </div>
                 <div className="col col-md profile-descrip">
-                    <div className="role profile-item">
-                        <span
-                            className="txt-rotate"
-                            data-period="2000"
-                            data-rotate='[ "nerdy.", "simple.", "pure JS.", "pretty.", "fun!" ]'/>
-
-                    </div>
-
+                    <TextCarousel/>
                     <p className="name profile-item">Yuxi Qin</p>
                     <p className="blurb profile-item">A focused and versatile student passionate about engaging in opportunities within the STEM community.</p>
                 </div>
