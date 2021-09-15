@@ -170,10 +170,10 @@
     "image": "FLD banner.png",
     "tags": ["design", "web-dev"],
     "links": {
-      "view": "https://yuxiqin.ca"
+      "view": "http://go.yuxiqin.ca/design-portfolio"
     },
     "description": {
-      "markdown": "***Work In Progress***"
+      "markdown": "As a freelance web and graphic designer, I create custom templates, graphic elements, and promotional materials for a range of clients and purposes. I currently use Figma for web, Clip Studio/Inkscape for graphic, and AutoDesk/Blender for 3D design.\n\nMy design portfolio (Web, Graphic, 3D) is accessible by clicking the ‘VIEW’ button in the header, or by opening the link [here](http://go.yuxiqin.ca/design-portfolio).\n\n"
     }
 
   },
