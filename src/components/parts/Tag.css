@@ -19,6 +19,18 @@
     color: #5ED9CE;
 }
 
+.prototype-tag{
+    color: #FFEF9F;
+}
+
+.admin-tag{
+    color: #97DB4F;
+}
+
+.cad-tag{
+    color: #AAFFE5;
+}
+
 .tags {
     display: inline-flex;
     bottom: 0;

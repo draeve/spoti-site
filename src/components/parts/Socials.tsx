@@ -27,12 +27,12 @@ function Socials() {
                 </a>
             </li>
 
-            <li className="social-object fa-stack fa-2x">
-                <a href="https://go.yuxiqin.ca/twitter" target="_blank" rel="noreferrer noopener">
-                    <i className="fa fa-circle fa-stack-2x icon-background"/>
-                    <i className="fab fa-twitter  fa-stack-1x social-icon"/>
-                </a>
-            </li>
+            {/*<li className="social-object fa-stack fa-2x">*/}
+            {/*    <a href="https://go.yuxiqin.ca/twitter" target="_blank" rel="noreferrer noopener">*/}
+            {/*        <i className="fa fa-circle fa-stack-2x icon-background"/>*/}
+            {/*        <i className="fab fa-twitter  fa-stack-1x social-icon"/>*/}
+            {/*    </a>*/}
+            {/*</li>*/}
 
             <li className="social-object fa-stack fa-2x">
                 <a href="mailto:contact@yuxiqin.ca" target="_blank" rel="noreferrer noopener">
