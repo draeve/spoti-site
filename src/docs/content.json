@@ -1,6 +1,22 @@
 [
 
   {
+    "name": "Custom Wind Turbine",
+    "tagline": "McMaster 1P13 - Project 1",
+    "section": "project",
+    "start": "September 23, 2021",
+    "end": "October 24, 2021",
+    "links": {
+      "view": "http://go.yuxiqin.ca/1p13-p1-notion"
+    },
+    "tags": ["cad", "prototype"],
+    "image": "P1 banner.png",
+    "description": {
+      "markdown": "WIP"
+    }
+  },
+
+  {
     "name": "Finalist - Jr Design",
     "tagline": "McMaster Engineering Competition 2021",
     "section": "project",
@@ -179,6 +195,43 @@
 
 
 
+
+
+
+  {
+    "name": "Seismic Design",
+    "tagline": "General Architecture Member",
+    "section": "experience",
+    "start": "October 5, 2021",
+    "end": "present",
+    "image": "SEIS banner.png",
+    "tags": [
+      "design"
+    ],
+    "links": {
+    },
+    "description": {
+      "markdown": "WIP"
+    }
+  },
+
+
+  {
+    "name": "Developer Student Clubs",
+    "tagline": "Web Developer",
+    "section": "experience",
+    "start": "October 5, 2021",
+    "end": "present",
+    "image": "GDSC banner.png",
+    "tags": [
+      "web-dev"
+    ],
+    "links": {
+    },
+    "description": {
+      "markdown": "WIP"
+    }
+  },
 
   {
     "name": "Freelancing",
