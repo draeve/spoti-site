@@ -20,7 +20,7 @@ function Splash() {
                 <div className="col col-md profile-descrip">
                     <TextCarousel/>
                     <p className="name profile-item">Yuxi Qin</p>
-                    <p className="blurb profile-item">A focused and versatile student passionate about engaging in opportunities within the STEAM community.</p>
+                    <p className="blurb profile-item">A focused and versatile student passionate about engaging in opportunities within the STEAM (Science, Technology, Engineering, Arts, and Mathematics) community.</p>
                 </div>
             </div>
 
