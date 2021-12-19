@@ -240,7 +240,8 @@
     "end": "present",
     "image": "E1DB banner.png",
     "tags": [
-      "admin"
+      "admin",
+      "software"
     ],
     "links": {
     },
@@ -297,7 +298,7 @@
     },
     "description": {
       "markdown": "As a freelance web and graphic designer, I create custom templates, graphic elements, and promotional materials for a range of clients and purposes. I currently use Figma for web, Clip Studio/Inkscape for graphic, and AutoDesk/Blender for 3D design.\n\nMy design portfolio (Web, Graphic, 3D) can be seen below, or by opening the link [here](http://go.yuxiqin.ca/design-portfolio).\n\n",
-      "pdf-embed": "http://go.yuxiqin.ca/design-portfolio"
+      "pdf-embed": "https://yuxiqin.ca/docs/Yuxi%20Qin%20-%20Design%20Portfolio.pdf"
     }
 
   },
