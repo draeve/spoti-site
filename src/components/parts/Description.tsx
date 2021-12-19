@@ -33,6 +33,27 @@ function Description(props: { type: any; content: any; }){
                         allowFullScreen/>
             </div>
         )
+    } else if (type === "3d-embed"){
+        return (
+            <div className="sketchfab-embed-wrapper embed-container">
+                <iframe
+                    src={content}
+                    className="embed-model"
+                    title="1P13 P1 - Wind Turbine Bonus"
+                    allow="autoplay; fullscreen; xr-spatial-tracking"
+                />
+
+            </div>
+        )
+    } else if (type === "pdf-embed"){
+        return (
+            <div className="embed-container">
+                <iframe
+                    src={content}
+                    className="embed-pdf"
+                    />
+            </div>
+        )
     }
          else {
         return (<div/>)

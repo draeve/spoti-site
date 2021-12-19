@@ -1,18 +1,53 @@
 [
+  {
+    "name": "Eng1 Discord Bot",
+    "tagline": "Server Moderation",
+    "section": "project",
+    "start": "November 27, 2021",
+    "end": "December 3, 2021",
+    "tags": ["software"],
+    "image": "E1DB banner.png",
+    "links": {
+      "view": ""
+    },
+    "description": {
+      "markdown": "Created in Python and using the Discord.py library, this Discord bot serves over 1.3k students with custom commands that offer various resources to enhance community experience.\n\nTo prevent academic dishonesty during major assessments, we introduced a custom lockdown command that temporarily modifies channel and user permissions in varying levels of security.\n"
+    }
+  },
+  {
+    "name": "Surgical Tool Container",
+    "tagline": "McMaster 1P13 - Project 2",
+    "section": "project",
+    "start": "October 25, 2021",
+    "end": "December 15, 2021",
+    "links": {
+      "view": "http://go.yuxiqin.ca/1p13-p2-notion"
+    },
+    "tags": ["cad", "prototype"],
+    "image": "P2 banner.png",
+    "description": {
+      "markdown": "Those living in remote areas of Canada have reduced access to healthcare, leading to decreased life expectancy and poor health. Remote-controlled surgery can be used to combat this issue and increase treatment options in rural communities. The equipment would consist of embedded sensors, tailored containers, and specialized programs to place tools into autoclaves that sterilize them through highly pressurized steam.\n\nOur project is meant to provide a solution to this problem, meaning that we had to design a lightweight and portable container that can securely hold a surgical tool while facilitating sterilization, as well as a program to pick up a container and transfer it to a specified position.\n\nTo achieve this, we designed a prototype sterilization-optimized container and developed a computer program that moved the container to an autoclave using a Q-Arm and its sensor data.\n\nAs Modelling Administrator, I was in charge of Milestone Submissions and ensuring all design requirements were met. I used Inventor to create a container and tool assembly (below), and various engineering drawings to clarify dimensions to peers.\n\nOur design is both time and material-efficient, taking only 30% of the provided 3D-printing timeframe, and less than 15g of PLA material.\n",
+      "3d-embed": "https://sketchfab.com/models/6a1ac4ca3b6348a0b7c5e17826cfdb9c/embed?autostart=1&ui_theme=dark&dnt=1"
+    }
+  },
 
   {
     "name": "Custom Wind Turbine",
     "tagline": "McMaster 1P13 - Project 1",
-    "section": "project",
+    "section": "highlights",
     "start": "September 23, 2021",
     "end": "October 24, 2021",
     "links": {
-      "view": "http://go.yuxiqin.ca/1p13-p1-notion"
+      "view": "http://go.yuxiqin.ca/1p13-p1-notion",
+      "turbine": "https://sketchfab.com/3d-models/1p13-p1-wind-turbine-bonus-528cf65d932d40daa9521624997cf62c",
+      "blade": "https://sketchfab.com/3d-models/1p13-p1-turbine-blade-a72c35912d2a49c8845d0edc1205d8c7"
     },
     "tags": ["cad", "prototype"],
     "image": "P1 banner.png",
     "description": {
-      "markdown": "This is a humanitarian project aiming to aid Guatemalan villagers who live in an off-grid, developing area of Quetzaltenango where electricity is inaccessible. \n\n Our team’s goal is to design a durable, compact component of the system using easily accessible materials near the village, which efficiently creates the required aerodynamic lift and drag to convert air movement into electrical energy through rotation. This is meant to serve as a reliable source of energy for Guatemalan villagers, generating electricity necessary for domestic lighting. \n\n The component should be simple and cost-effective to operate while having a minimal maintenance frequency and require no machinery or tailor-made tools for assembly."
+      "markdown": "This is a humanitarian project aiming to aid Guatemalan villagers who live in an off-grid, developing area of Quetzaltenango where electricity is inaccessible. \n\n Our team’s goal is to design a durable, compact component of the system using easily accessible materials near the village, which efficiently creates the required aerodynamic lift and drag to convert air movement into electrical energy through rotation. This is meant to serve as a reliable source of energy for Guatemalan villagers, generating electricity necessary for domestic lighting. \n\n The component should be simple and cost-effective to operate while having a minimal maintenance frequency and require no machinery or tailor-made tools for assembly.",
+      "3d-embed": "https://sketchfab.com/models/528cf65d932d40daa9521624997cf62c/embed?autostart=1&camera=0&ui_theme=dark&dnt=1",
+      "3d-embed ": "https://sketchfab.com/models/a72c35912d2a49c8845d0edc1205d8c7/embed?autostart=1&ui_theme=dark&dnt=1"
     }
   },
 
@@ -31,7 +66,8 @@
     "image": "MEC banner.png",
     "description": {
       "video": "EmRB8ChK8Ts",
-      "markdown": "WIP"
+      "markdown": "The [McMaster Engineering Competition](https://www.eventbrite.ca/e/mcmaster-engineering-competition-2021-tickets-179641902767) required Junior Design competitors to develop and manufacture four vehicles between four team members, each completing individual tasks with bonus points for completing multiple tasks per vehicle.\n\nOver the course of 6 hours, my team and I successfully researched, created, and refined a hybrid prototype vehicle that completed three of the four objectives using custom attachments:\n- Carrier - move an object from one location to another\n- Eco Car - use less than 5 materials\n- Bulldozer - knock an object using the vehicle\n- Powerhouse - vehicle travels over 3 meters\n\nOur vehicle, also known as the ‘3 Piece McNugget Meal’, featured a mouse trap drivetrain that applied mechanical advantage to minimize the amount of force required to travel long distances.\n\nAfter being chosen for pitch interviews and vehicle demonstrations, we were one of the **Top 5 Finalists** in the 2021 Junior Design Competition.",
+      "pdf-embed": "https://yuxiqin.ca/docs/3S1H_Presentation.pdf"
     }
   },
   {
@@ -49,7 +85,7 @@
     "image": "MT banner.png",
     "description": {
       "video": "Z1em9MrOwYc",
-      "markdown": "WIP"
+      "markdown": "Created for the **[Queen’s School of Computing Programming Contest](https://queens-suminternship.devpost.com/)**, my team and I designed and developed a rapid prototype website to host our mental health chatbot, which introduced dynamic conversation to provide access to resources such as calming exercises and appointment bookings.\n\nOur chatbot, Mentis, is powered by Voiceflow, where we were able to use response steps, user input, and the Google Sheets API to improve bot interaction and accessibility.\n\nWe pitched our prototype to a judge panel of university professors and industry professionals, winning **First Place** among 10 other projects.\n"
     }
   },
   {
@@ -196,7 +232,22 @@
 
 
 
-
+  {
+    "name": "Discord Server Owner",
+    "tagline": "1st Year Engineering",
+    "section": "experience",
+    "start": "October 5, 2021",
+    "end": "present",
+    "image": "E1DB banner.png",
+    "tags": [
+      "admin"
+    ],
+    "links": {
+    },
+    "description": {
+      "markdown": "WIP"
+    }
+  },
 
   {
     "name": "Seismic Design",
@@ -234,9 +285,9 @@
   },
 
   {
-    "name": "Freelancing",
+    "name": "Freelancer",
     "tagline": "Graphic + Web Designer",
-    "section": "experience",
+    "section": "highlights",
     "start": "March 6, 2021",
     "end": "present",
     "image": "FLD banner.png",
@@ -245,7 +296,8 @@
       "view": "http://go.yuxiqin.ca/design-portfolio"
     },
     "description": {
-      "markdown": "As a freelance web and graphic designer, I create custom templates, graphic elements, and promotional materials for a range of clients and purposes. I currently use Figma for web, Clip Studio/Inkscape for graphic, and AutoDesk/Blender for 3D design.\n\nMy design portfolio (Web, Graphic, 3D) is accessible by clicking the ‘VIEW’ button in the header, or by opening the link [here](http://go.yuxiqin.ca/design-portfolio).\n\n"
+      "markdown": "As a freelance web and graphic designer, I create custom templates, graphic elements, and promotional materials for a range of clients and purposes. I currently use Figma for web, Clip Studio/Inkscape for graphic, and AutoDesk/Blender for 3D design.\n\nMy design portfolio (Web, Graphic, 3D) can be seen below, or by opening the link [here](http://go.yuxiqin.ca/design-portfolio).\n\n",
+      "pdf-embed": "http://go.yuxiqin.ca/design-portfolio"
     }
 
   },
@@ -253,7 +305,7 @@
   {
     "name": "7 Week Challenge x MasseyHacks",
     "tagline": "Co-Founder + Co-Director",
-    "section": "experience",
+    "section": "highlights",
     "start": "October 9, 2020",
     "end": "August 31, 2021",
     "image": "7WC x MH7.png",
@@ -264,7 +316,8 @@
       "MH7": "https://masseyhacks.ca"
     },
     "description": {
-      "markdown": "*The* ***7 Week Challenge (7WC)*** *is a series of events hosted by Vincent Massey’s Computer Science in partnership with Canada’s oldest and largest high school hackathon,* ***Masseyhacks*** *. The 7WC is an extension of MasseyHacks’ goal to inspire innovation, the development of big ideas, and a passion for learning.*\n\nAs Co-Director of the 7WC, I co-led a team of 9 students in organizing a 7-week-long virtual STEAM festival that welcomed **over 230 participants**, 16 workshop hosts, and 24 mentors. A total of **156 projects** were submitted over the course of 7 weeks!\n\nI established and designed a comprehensive brand image and custom outreach strategy to increase community engagement and reach. This entailed designing a branding package and website prototype, coordinating weekly articles, creating the sponsorship prospectus, and developing promotional materials. \n\nAs the primary point of contact between the 7WC and our sponsors, I connected with 15+ local, national, and international organizations to obtain **over $8,000 in sponsorships**.\n\nI worked closely with workshop hosts to create unique materials for weekly activities, workshops, and challenges.\n"
+      "markdown": "*The* ***7 Week Challenge (7WC)*** *is a series of events hosted by Vincent Massey’s Computer Science in partnership with Canada’s oldest and largest high school hackathon,* ***Masseyhacks*** *. The 7WC is an extension of MasseyHacks’ goal to inspire innovation, the development of big ideas, and a passion for learning.*\n\nAs Co-Director of the 7WC, I co-led a team of 9 students in organizing a 7-week-long virtual STEAM festival that welcomed **over 230 participants**, 16 workshop hosts, and 24 mentors. A total of **156 projects** were submitted over the course of 7 weeks!\n\nI established and designed a comprehensive brand image and custom outreach strategy to increase community engagement and reach. This entailed designing a branding package and website prototype, coordinating weekly articles, creating the sponsorship prospectus, and developing promotional materials. \n\nAs the primary point of contact between the 7WC and our sponsors, I connected with 15+ local, national, and international organizations to obtain **over $8,000 in sponsorships**.\n\nI worked closely with workshop hosts to create unique materials for weekly activities, workshops, and challenges.\n",
+      "pdf-embed": "https://yuxiqin.ca/docs/MH7_7WC_Transparency_Report.pdf"
     }
   },
   {
@@ -296,7 +349,8 @@
     "tags": ["admin"],
     "image": "MH6 banner.png",
     "description": {
-      "markdown": "***MasseyHacks*** *is Canada’s oldest and largest high school hackathon, where over 200 students from across the world come together to learn and create. Through mentors, activities, workshops, and tailored learning streams, this 24-hour virtual event opens the door to students to the world of computer science and technology.*\n\nAs the Head of Funding, I led a team of 2 students in approaching and contacting local, national, and international organizations to secure **over $18,000 in sponsorships, grants, and prizes.** I communicated directly with 15+ sponsors and partners to process sponsorship details both pre and post-event. \n\nI coordinated and designed an event category dedicated to innovating solutions related to COVID-19, and acted as a moderator during the event, working with workshop hosts to ensure a smooth workshop experience for attendees.\n"
+      "markdown": "***MasseyHacks*** *is Canada’s oldest and largest high school hackathon, where over 200 students from across the world come together to learn and create. Through mentors, activities, workshops, and tailored learning streams, this 24-hour virtual event opens the door to students to the world of computer science and technology.*\n\nAs the Head of Funding, I led a team of 2 students in approaching and contacting local, national, and international organizations to secure **over $18,000 in sponsorships, grants, and prizes.** I communicated directly with 15+ sponsors and partners to process sponsorship details both pre and post-event. \n\nI coordinated and designed an event category dedicated to innovating solutions related to COVID-19, and acted as a moderator during the event, working with workshop hosts to ensure a smooth workshop experience for attendees.\n",
+      "pdf-embed": "https://yuxiqin.ca/docs/MH6_Transparency_Report.pdf"
     }
   },
   {

@@ -49,7 +49,6 @@ function Topic(props: { section: any; header: any}) {
             <div className="card-wrapper">
                 {sectionContent.map((topicInfo) => (
                         <div className="topic-card-container" onClick={ () => {
-                            console.log("test")
                             //analytics.logEvent("test")
                             // analytics.logEvent('open_topic_card', {
                             //     content_type: section,

@@ -112,11 +112,16 @@ body > * {
 }
 
 .content-description *{
-    padding: 10px 0 10px;
+    padding-top: 10px;
+    padding-bottom: 10px;
     font-size: 14px;
     line-height: 150%;
 }
 
+
+.content-description li, blockquote{
+    padding: initial;
+}
 
 
 
@@ -161,22 +166,27 @@ body > * {
 - make tagline text bigger but figure it out prperly and not janky
 */
 
+    .section-text, .name-tagline-wrapper, .timeline, .topic-links, .content-description, .tags{
+        padding-top: 3%;
+    }
+
     .tagline-text {
         padding-top: 15px;
         font-size: 15px;
     }
 
     .name-tagline-wrapper {
-        padding-top: 40px;
+        padding-top: 5%;
     }
 
     .modal-container .tags *{
         font-size: 12px;
     }
-
     .content-description *{
-        padding: 10px 0 10px;
-        font-size: 16px;
+        padding-top: 10px;
+        padding-bottom: 10px;
+
+        font-size: 14px;
         letter-spacing: 0.005em;
         line-height: 150%;
     }
