@@ -47,6 +47,11 @@ function Modal(props: { image: string; section: string; name: string; tagline: s
     if (startMo === endMo){
         timeline = startMo;
         duration = "  •  1 mo"
+    } else if (monthDiff >= 12){
+        var years = Math.floor(monthDiff/12),
+            months = monthDiff%12;
+        duration = "  •  " + years + " yr " +  months +" mo"
+
     }
 
     return (

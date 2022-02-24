@@ -1,5 +1,5 @@
 //Copyright © Yuxi Qin - Check me out at yuxiqin.ca
-import React from 'react';
+import React, {useState} from 'react';
 
 // Firebase App (the core Firebase SDK) is always required and must be listed first
 //import 'firebase/analytics'
@@ -11,7 +11,6 @@ import React from 'react';
 
 import Swal2 from 'sweetalert2'
 import withReactContent from 'sweetalert2-react-content'
-
 import ContentInfo from '../docs/content.json'
 
 import './Topics.css';
@@ -20,12 +19,14 @@ import Modal from './parts/Modal'
 
 const Swal = withReactContent(Swal2)
 
-
 // integrate card click thing
 function Topic(props: { section: any; header: any}) {
-
     var section = props.section,
         header = props.header;
+
+    const [isOn, toggleIsOn] = useState(false) // toggle seemore/seeless button
+    //https://reactjs.org/docs/animation.html
+    //add animation so that the toggle buttons arent weird ;-;
 
     // const analytics = props.firebaseInst;
 
@@ -34,21 +35,18 @@ function Topic(props: { section: any; header: any}) {
     function custom_sort(a: { end: string | number | Date; }, b: { end: string | number | Date; }) {
         var a_newEnd = (a.end === "present") ? (new Date().getTime()) : (a.end);
         var b_newEnd = (b.end === "present") ? (new Date().getTime()) : (b.end);
-
         return new Date(b_newEnd).getTime() - new Date(a_newEnd).getTime();
     }
-
     ContentInfo.sort(custom_sort);
 
     var sectionContent = ContentInfo.filter(a => a.section === section);
-
+    sectionContent = isOn? sectionContent: sectionContent.slice(0,6)
     return (
         <section id={section} className="topic-wrapper">
             <div className="topic-header">{header}</div>
-
             <div className="card-wrapper">
                 {sectionContent.map((topicInfo) => (
-                        <div className="topic-card-container" onClick={ () => {
+                        <div className={`topic-card-container ${topicInfo.tags.join(" ")}`} onClick={ () => {
                             //analytics.logEvent("test")
                             // analytics.logEvent('open_topic_card', {
                             //     content_type: section,
@@ -83,13 +81,21 @@ function Topic(props: { section: any; header: any}) {
                         }}>
                             <Card
                                 image={topicInfo.image}
-                                  title={topicInfo.name}
-                                  tagline={topicInfo.tagline}
-                                  tags={topicInfo.tags}
+                                title={topicInfo.name}
+                                tagline={topicInfo.tagline}
+                                tags={topicInfo.tags}
                             />
                         </div>
                     )
                 )}
+            </div>
+
+            <div className="seemore-btn-wrapper seemore-btn">
+                <button onClick={()=>{
+                    toggleIsOn(prevState => !prevState)
+                }}>
+                    {isOn? "See less": "See more"}</button>
+
             </div>
         </section>
 
