@@ -30,8 +30,11 @@
     display: None;
 }
 
-.seemore-btn, button{
+.seemore-btn {
     display: None;
+}
+
+.seemore-btn, button{
     transition: all 250ms ease-in-out;
     background: transparent;
     text-align: center;
