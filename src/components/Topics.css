@@ -31,6 +31,7 @@
 }
 
 .seemore-btn, button{
+    display: None;
     transition: all 250ms ease-in-out;
     background: transparent;
     text-align: center;
@@ -47,6 +48,7 @@
 
 
 .seemore-btn button{
+
     color: #f2f2f2;
 
     text-decoration: none;

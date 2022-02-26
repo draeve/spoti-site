@@ -10,12 +10,10 @@ function TextCarousel() {
         <div className="typing-carousel-wrapper">
             <Typed
                 strings={["Engineer", "Web Developer", "Graphic Designer", "Artist"]}
-                shuffle
                 typeSpeed={60}
                 backSpeed={70}
                 startDelay={500}
                 backDelay={2000}
-
                 loop
             />
 
