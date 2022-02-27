@@ -24,7 +24,8 @@ function Topic(props: { section: any; header: any}) {
     var section = props.section,
         header = props.header;
 
-    const [isOn, toggleIsOn] = useState(false) // toggle seemore/seeless button
+    var [isOn, toggleIsOn] = useState(false) // toggle seemore/seeless button
+    isOn = window.innerWidth < 576
     //https://reactjs.org/docs/animation.html
     //add animation so that the toggle buttons arent weird ;-;
 
@@ -41,6 +42,7 @@ function Topic(props: { section: any; header: any}) {
 
     var sectionContent = ContentInfo.filter(a => a.section === section);
     sectionContent = isOn? sectionContent: sectionContent.slice(0,6)
+
     return (
         <section id={section} className="topic-wrapper">
             <div className="topic-header">{header}</div>
