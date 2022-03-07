@@ -23,9 +23,9 @@ const Swal = withReactContent(Swal2)
 function Topic(props: { section: any; header: any}) {
     var section = props.section,
         header = props.header;
-
+    var isOnDesktop= window.innerWidth > 576;
     var [isOn, toggleIsOn] = useState(false) // toggle seemore/seeless button
-    isOn = window.innerWidth < 576
+    console.log(isOn)
     //https://reactjs.org/docs/animation.html
     //add animation so that the toggle buttons arent weird ;-;
 
@@ -41,7 +41,8 @@ function Topic(props: { section: any; header: any}) {
     ContentInfo.sort(custom_sort);
 
     var sectionContent = ContentInfo.filter(a => a.section === section);
-    sectionContent = isOn? sectionContent: sectionContent.slice(0,6)
+    sectionContent = (!isOn && isOnDesktop)? sectionContent.slice(0,6): sectionContent
+
 
     return (
         <section id={section} className="topic-wrapper">
@@ -95,6 +96,8 @@ function Topic(props: { section: any; header: any}) {
             <div className="seemore-btn-wrapper seemore-btn">
                 <button onClick={()=>{
                     toggleIsOn(prevState => !prevState)
+                    console.log('trigger!')
+                    console.log(isOn)
                 }}>
                     {isOn? "See less": "See more"}</button>
 
