@@ -2,7 +2,7 @@
 
   {
     "name": "Engineering Portfolio",
-    "tagline": "Computer-Aided Designs + Case Studies",
+    "tagline": "CAD + Case Studies",
     "section": "highlights",
     "start": "August 1, 2018",
     "end": "present",
@@ -34,12 +34,48 @@
     }
   },
 
+
+
+
+
+  {
+    "name": "\uD83C\uDFC6 1st Place - Vescue",
+    "tagline": "McMaster Designathon 2022",
+    "section": "highlights",
+    "start": "March 4, 2022",
+    "end": "March 6, 2022",
+    "tags": ["cad", "prototype"],
+    "image": "mdl_assembly.gif",
+    "links": {
+      "view": "https://go.yuxiqin.ca/mdl_2022_designathon_yt_demo",
+      "pdf": "https://go.yuxiqin.ca/mdl_2022_presentation",
+      "gallery": "https://go.yuxiqin.ca/mdl_2022_designathon_imgur"
+    },
+    "description": {
+      "markdown": "Coming soon!"
+    }
+  },
+  {
+    "name": "\uD83C\uDFC6 3rd Place - FYC Material Selection",
+    "tagline": "2022 McMaster MATL Hacks",
+    "section": "project",
+    "start": "March 5, 2022",
+    "end": "March 6, 2022",
+    "tags": ["cad", "prototype"],
+    "image": "MATL 22 banner.png",
+    "links": {
+      "view": ""
+    },
+    "description": {
+      "markdown": "Coming soon!"
+    }
+  },
   {
     "name": "Discord Bot",
     "tagline": "McMaster 2025/26 Engineering Server",
     "section": "project",
     "start": "November 27, 2021",
-    "end": "present",
+    "end": "February 6, 2022",
     "tags": ["software"],
     "image": "E1DB banner.png",
     "links": {
@@ -67,7 +103,7 @@
   },
 
   {
-    "name": "Custom Wind Turbine",
+    "name": "\uD83C\uDFC6 Custom Wind Turbine",
     "tagline": "McMaster 1P13 - Project 1",
     "section": "project",
     "start": "September 23, 2021",
@@ -78,7 +114,7 @@
       "blade": "https://sketchfab.com/3d-models/1p13-p1-turbine-blade-a72c35912d2a49c8845d0edc1205d8c7"
     },
     "tags": ["cad", "prototype"],
-    "image": "P1 banner.png",
+    "image": "P1 BONUS.gif",
     "description": {
       "markdown": "In a humanitarian case study meant to aid Guatemalan villagers living in the off-grid and developing region of Quetzaltenango, our team was tasked with designing a durable and compact mechanism made of accessible materials that converted kinetic energy into electricity.\n\nThis was meant to serve as a reliable source of energy for Guatemalan villagers, generating electricity for domestic lighting. Overall, the component should be simple and cost-effective to operate while requiring minimal maintenance and no machinery/tailor-made tools for assembly.\n\nGRANTA was used to determine the optimal material when minimizing volume and mass, and Autodesk Inventor to simulate turbine blade deflection as shell thickness varied. Bamboo was concluded to be the best material given its accessibility and durability, despite its trade-offs in blade thickness and length.",
       "3d-embed": "https://sketchfab.com/models/a72c35912d2a49c8845d0edc1205d8c7/embed?autostart=1&ui_theme=dark&dnt=1",
@@ -88,7 +124,7 @@
   },
 
   {
-    "name": "Finalist - Jr Design",
+    "name": "\uD83C\uDFC6 Finalist - Jr Design",
     "tagline": "McMaster Engineering Competition 2021",
     "section": "project",
     "start": "October 23, 2021",
@@ -106,7 +142,7 @@
     }
   },
   {
-    "name": "1st Place - Mentis",
+    "name": "\uD83C\uDFC6 1st Place - Mentis",
     "tagline": "Voiceflow-powered Mental Health Chatbot",
     "section": "project",
     "start": "August 1, 2021",
@@ -305,7 +341,7 @@
   {
     "name": "7 Week Challenge x MasseyHacks",
     "tagline": "Co-Founder + Co-Director",
-    "section": "highlights",
+    "section": "experience",
     "start": "October 9, 2020",
     "end": "August 31, 2021",
     "image": "7WC x MH7.png",
