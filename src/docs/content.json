@@ -12,7 +12,7 @@
     "tags": ["cad", "prototype"],
     "image": "ENG banner.gif",
     "description": {
-      "markdown": "As an avid tinkerer and long-term Mark Rober viewer, I often spend my free time participating in designathons and creating products from household solutions to hackathon finalist projects. My current focus is on designing and implementing mechatronic systems to increase interactivity between users and robots.\n\nMy engineering portfolio (CAD + case studies) can be accessed above, or by clicking [here](https://yuxiqin.ca/engineering-portfolio).\n"
+      "markdown": "As an avid tinkerer and long-term Mark Rober viewer, I often spend my free time participating in designathons and creating products from household solutions to hackathon finalist projects. My current focus is on designing and implementing mechatronic systems to increase interactivity between users and robots.\n\nMy engineering portfolio (CAD + case studies) can be accessed above, or by clicking [here](https://go.yuxiqin.ca/engineering-portfolio).\n"
     }
   },
   {
@@ -52,7 +52,10 @@
       "gallery": "https://go.yuxiqin.ca/mdl_2022_designathon_imgur"
     },
     "description": {
-      "markdown": "Coming soon!"
+      "video": "XkPc9LWcov8",
+      "markdown": "Developed for the ‘Scuba Assist’ problem stream at the 2022 [McMaster Design League](https://www.mcmasterdesignleague.com) Designathon, my team ([Aidan De Shane-Gill](http://go.yuxiqin.ca/aidandsg_linkedin), [Anshul Keswani](http://go.yuxiqin.ca/anshulkeswani_linkedin)) and I (the 3 Hawaiian Shirts) were tasked with designing an emergency device that allows the user to resurface in a quick yet controlled manner to avoid the effects of decompression sickness when free diving to deep depths.\n\nTo address this problem statement, we created **Vescue**, a *self-regulating, reusable, and portable safety device created for divers*. It is made up of two main components: the inflation device and floatation vest. \n\nThis safety tool is deployed via a pull cord, where enclosed mechanism pierces a CO2 cartridge and starts inflating the built-in floatation vest. Internal piping direct the pressurized gas to the globe valve, which is open by default to allow instantaneous inflation, but features a manual knob to allow user override. When the air has passed through the jacket, it is then directed into a one-way valve, which allows air to escape and auto-regulate the life jacket’s internal pressure while keeping water out. Once the diver has resurfaced, the airtight capsule’s cap can be unscrewed to access the first aid items inside.",
+      "image": "MDL_vescue_assembly_closeup.png",
+      "markdown ": "Overall, this designathon allowed my team and I to explore the different facets of product design and development. By performing market research, brainstorming ideas, creating prototypes, conceptualizing models, and creating a comprehensive business plan, my team and I won **First place** in the ‘Scuba Assist’ problem stream against 16 other teams.\n\nAdditional materials such as the [video demo](http://go.yuxiqin.ca/mdl_2022_designathon_yt_demo), [presentation](http://go.yuxiqin.ca/mdl_2022_presentation), and [image gallery](http://go.yuxiqin.ca/mdl_2022_designathon_imgur) can be accessed by clicking the links here or above.\n"
     }
   },
   {
@@ -85,6 +88,7 @@
       "markdown": "As an administrator for the McMaster 2025/2026 Engineering Discord Server, I developed a **Discord bot** in **Python using Discord.py**, currently serving over **1.3k students** with 30+ custom commands that offer easy access to academic resources.\n\nThe introduction of this bot saw community engagement increase by **27%, with 300+ bot usages** per month.\n"
     }
   },
+
   {
     "name": "Sterilization Container",
     "tagline": "McMaster 1P13 - Project 2",
@@ -95,7 +99,7 @@
       "view": "http://go.yuxiqin.ca/1p13-p2-notion"
     },
     "tags": ["cad", "prototype"],
-    "image": "P2 banner.png",
+    "image": "P2 model banner.png",
     "description": {
       "markdown": "In a healthcare case study addressing reduced medical access in remote areas of Canada, remote-controlled surgery was identified as the primary method to combatting this issue.\n\nThis process’ equipment would consist of embedded sensors, tailored containers, and specialized programs to place surgical tools into autoclaves that sterilize them through highly pressurized steam. This prompted our team to design a lightweight and portable container that could securely hold a surgical tool while facilitating sterilization.\n\nAs Modelling Administrator, I ensured that all design requirements were met, and used **Autodesk Inventor** to create a container and tool assembly. Our design (below) ended up being highly efficient in printing time and materials used, taking only 30% of the allocated printing timeframe (2 hours) at half the size.\n",
       "3d-embed": "https://sketchfab.com/models/6a1ac4ca3b6348a0b7c5e17826cfdb9c/embed?autostart=1&ui_theme=dark&dnt=1"
@@ -114,11 +118,11 @@
       "blade": "https://sketchfab.com/3d-models/1p13-p1-turbine-blade-a72c35912d2a49c8845d0edc1205d8c7"
     },
     "tags": ["cad", "prototype"],
-    "image": "P1 BONUS.gif",
+    "image": "P1 bonus banner.png",
     "description": {
       "markdown": "In a humanitarian case study meant to aid Guatemalan villagers living in the off-grid and developing region of Quetzaltenango, our team was tasked with designing a durable and compact mechanism made of accessible materials that converted kinetic energy into electricity.\n\nThis was meant to serve as a reliable source of energy for Guatemalan villagers, generating electricity for domestic lighting. Overall, the component should be simple and cost-effective to operate while requiring minimal maintenance and no machinery/tailor-made tools for assembly.\n\nGRANTA was used to determine the optimal material when minimizing volume and mass, and Autodesk Inventor to simulate turbine blade deflection as shell thickness varied. Bamboo was concluded to be the best material given its accessibility and durability, despite its trade-offs in blade thickness and length.",
       "3d-embed": "https://sketchfab.com/models/a72c35912d2a49c8845d0edc1205d8c7/embed?autostart=1&ui_theme=dark&dnt=1",
-      "markdown ": "The helical wind turbine (below) was evolved from a combination of the Darrieus and Gorlov wind turbines, taking advantage of the Vertical Axis Wind Turbine’s (VAWT) omnidirectional wind intake and low sensitivity to turbulent flow. Created as a bonus for this project, this turbine prioritizes both aesthetics and functionality.",
+      "markdown ": "The helical wind turbine (below) was evolved from a combination of the Darrieus and Gorlov wind turbines, taking advantage of the Vertical Axis Wind Turbine’s (VAWT) omnidirectional wind intake and low sensitivity to turbulent flow. Created as a bonus for this project, this turbine prioritizes both aesthetics and functionality, winning as one of the Top 11 designs across the entire ENG1P13 course",
       "3d-embed ": "https://sketchfab.com/models/528cf65d932d40daa9521624997cf62c/embed?autostart=1&camera=0&ui_theme=dark&dnt=1"
     }
   },
@@ -138,7 +142,7 @@
     "image": "MEC banner.png",
     "description": {
       "video": "EmRB8ChK8Ts",
-      "markdown": "The [McMaster Engineering Competition](https://www.eventbrite.ca/e/mcmaster-engineering-competition-2021-tickets-179641902767) required Junior Design competitors to develop and manufacture four vehicles between four team members, each completing individual tasks with bonus points for completing multiple tasks per vehicle.\n\nOver the course of 6 hours, my team and I successfully researched, created, and refined a hybrid prototype vehicle that completed three of the four objectives using custom attachments:\n- Carrier - move an object from one location to another\n- Eco Car - use less than 5 materials\n- Bulldozer - knock an object using the vehicle\n- Powerhouse - vehicle travels over 3 meters\n\nOur vehicle, also known as the ‘3 Piece McNugget Meal’, featured a mouse trap drivetrain that applied mechanical advantage to minimize the amount of force required to travel long distances.\n\nAfter being chosen for pitch interviews and vehicle demonstrations, we were one of the **Top 5 Finalists** in the 2021 Junior Design Competition."
+      "markdown": "The [McMaster Engineering Competition](https://www.eventbrite.ca/e/mcmaster-engineering-competition-2021-tickets-179641902767) required Junior Design competitors to develop and manufacture four vehicles between four team members, each completing individual tasks with bonus points for completing multiple tasks per vehicle.\n\nOver the course of 6 hours, my team ([Aidan De Shane-Gill](http://go.yuxiqin.ca/aidandsg_linkedin), [Anshul Keswani](http://go.yuxiqin.ca/anshulkeswani_linkedin), Leon Yao) and I successfully researched, created, and refined a hybrid prototype vehicle that completed three of the four objectives using custom attachments:\n- Carrier - move an object from one location to another\n- Eco Car - use less than 5 materials\n- Bulldozer - knock an object using the vehicle\n- Powerhouse - vehicle travels over 3 meters\n\nOur vehicle, also known as the ‘3 Piece McNugget Meal’, featured a mouse trap drivetrain that applied mechanical advantage to minimize the amount of force required to travel long distances.\n\nAfter being chosen for pitch interviews and vehicle demonstrations, we were one of the **Top 5 Finalists** in the 2021 Junior Design Competition."
     }
   },
   {
