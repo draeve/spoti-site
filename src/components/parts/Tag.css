@@ -31,6 +31,10 @@
     color: #AAFFE5;
 }
 
+.matsci-tag {
+    color: #ffd449;
+}
+
 .tags {
     display: inline-flex;
     bottom: 0;
