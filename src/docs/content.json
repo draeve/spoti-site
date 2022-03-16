@@ -67,10 +67,14 @@
     "tags": ["cad", "prototype"],
     "image": "MATL 22 banner.png",
     "links": {
-      "view": ""
+      "view": "http://go.yuxiqin.ca/matl_2022_report",
+      "pres": "http://go.yuxiqin.ca/matl_2022_presentation"
     },
     "description": {
-      "markdown": "Coming soon!"
+      "image": "MATL_2022_simscale.png",
+      "markdown": "As part of the first annual McMaster University [**MATLS Hacks**](https://www.mcmastermse.com/matls-hacks), [Hima Patel](http://go.yuxiqin.ca/himapatel_linkedin), [Michael Nelson](http://go.yuxiqin.ca/michaelnelson-linkedin), [Faizan Muhammad](http://go.yuxiqin.ca/faizanmuhammad-linkedin) and I participated in the First Year Challenge (FYC) Material Selection design stream,  where we were given the opportunity to explore and determine the optimal material to create a durable yet lightweight velo-vehicle frame.\n\nWe started by performing market research and taking inspiration from common materials used to create sturdy bike frames, then executed material selection using GRANTA Edupack according to varying criteria (stiffness, strength, toughness, and weight density). \n\nWe then created a prototype frame using Autodesk Inventor, performed stress and displacement FEA simulations using Simscale, and developed a cost and manufacturing analysis. In the end, we determined that Aluminum Alloys would be the best material for a land human-operated vehicle (L-HPV) due to its lightweight, affordable, and flexible features, which would be greatly beneficial in the manufacturing process.\n",
+      "image ": "MATL_2022_frame.png",
+      "markdown ": "By the end, we were able to generate a comprehensive report that detailed our entire design and thinking process. Thanks to this event, we were able to apply our materials selection skills in a real-world situation and undergo the more technical aspects of product development, winning us **Third Place**! "
     }
   },
   {
