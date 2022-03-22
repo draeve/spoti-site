@@ -72,7 +72,7 @@ function Topic(props: { section: any; header: any}) {
                             return (
                                 Swal.fire({
                                     width: 900,
-                                    background: 'linear-gradient(180deg, rgba(94, 217, 206, 0.3) 0%, rgba(255, 255, 255, 0) 30%), #191919',
+                                    background: 'linear-gradient(180deg, rgba(94, 217, 206, 0.5) 0%, rgba(255, 255, 255, 0) 30%), #191919',
                                     html: modalContent,
                                     showConfirmButton: false,
                                     showCloseButton: true,
