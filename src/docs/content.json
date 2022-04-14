@@ -57,7 +57,7 @@
       "markdown ": "I led the software and electrical sub-teams in developing and hosting Python code on a Raspberry Pi, which was connected to Arduinos that controlled the gantry’s motors and claw’s continuous servos. We used Pyfirmata to convert Python into operable Arduino code, and the Pygame module to interface controller data to operate motors and servos. Due to COREXY’s unique arrangement, we underwent countless testing trials to optimize performance and ease of usage.",
       "markdown  ": "As Project Manager, I oversaw task delegation and coordinated meeting timelines to ensure my team remained on task while maintaining an open line of communication throughout the design process. From creating physical mid-fidelity models of the initial design to debugging hardware and software alike, this project was an amazing leadership and learning opportunity. ",
       "image": "p4_team.jpg",
-      "markdown   ": "Additional materials such as the [video presentation]( http://go.yuxiqin.ca/1p13-p4-yt), [Github]( http://go.yuxiqin.ca/1p13-p4-github), [Notion]( http://go.yuxiqin.ca/1p13-p4-notion), and [image gallery]( http://go.yuxiqin.ca/1p13-p4-imgur) can be accessed by clicking the links here or above."
+      "markdown   ": "Additional materials such as the [video presentation](http://go.yuxiqin.ca/1p13-p4-yt), [Github]( http://go.yuxiqin.ca/1p13-p4-github), [Notion]( http://go.yuxiqin.ca/1p13-p4-notion), and [image gallery]( http://go.yuxiqin.ca/1p13-p4-imgur) can be accessed by clicking the links here or above."
     }
   },
 
