@@ -36,12 +36,35 @@
 
 
 
+  {
+    "name": "The Grappler",
+    "tagline": "McMaster 1P13 - Final Project",
+    "section": "highlights",
+    "start": "March 2, 2022",
+    "end": "April 11, 2022",
+    "tags": ["hardware", "software"],
+    "image": "P4_banner.png",
+    "links": {
+      "view": "http://go.yuxiqin.ca/1p13-p4-yt",
+      "github": "http://go.yuxiqin.ca/1p13-p4-github",
+      "notion": "http://go.yuxiqin.ca/1p13-p4-notion",
+      "imgur": "http://go.yuxiqin.ca/1p13-p4-imgur"
 
+    },
+    "description": {
+      "video": "uwe9A0Sw2DQ",
+      "markdown": "As part of the McMaster Engineering 1P13 course, The Grappler was developed for a product design case study meant to improve a client’s quality of life, whose hypermobile Ehlers-Danlos syndrome weakens their connective tissue and causes severe strain when performing daily activities.\n\nTo address this, [Aum Shah](http://go.yuxiqin.ca/aum-shah-linkedin), [Hazel Al Afif](http://go.yuxiqin.ca/hazel-al-afif-linkedin), [Gordon Tam](http://go.yuxiqin.ca/gordon-tam-linkedin), Ghena Hatoum, and I created a fully operable claw mounted on a COREXY-inspired gantry system to eliminate excessive lateral movement when playing board games. Using a set of ergonomic joystick controllers, a highly adaptable claw mechanism, and an MIT-inspired gantry system, the user can pick up and deposit game pieces across the board with minimal input and no learning curve.\n",
+      "markdown ": "I led the software and electrical sub-teams in developing and hosting Python code on a Raspberry Pi, which was connected to Arduinos that controlled the gantry’s motors and claw’s continuous servos. We used Pyfirmata to convert Python into operable Arduino code, and the Pygame module to interface controller data to operate motors and servos. Due to COREXY’s unique arrangement, we underwent countless testing trials to optimize performance and ease of usage.",
+      "markdown  ": "As Project Manager, I oversaw task delegation and coordinated meeting timelines to ensure my team remained on task while maintaining an open line of communication throughout the design process. From creating physical mid-fidelity models of the initial design to debugging hardware and software alike, this project was an amazing leadership and learning opportunity. ",
+      "image": "p4_team.jpg",
+      "markdown   ": "Additional materials such as the [video presentation]( http://go.yuxiqin.ca/1p13-p4-yt), [Github]( http://go.yuxiqin.ca/1p13-p4-github), [Notion]( http://go.yuxiqin.ca/1p13-p4-notion), and [image gallery]( http://go.yuxiqin.ca/1p13-p4-imgur) can be accessed by clicking the links here or above."
+    }
+  },
 
   {
     "name": "\uD83C\uDFC6 1st Place - Vescue",
     "tagline": "McMaster Designathon 2022",
-    "section": "highlights",
+    "section": "project",
     "start": "March 4, 2022",
     "end": "March 6, 2022",
     "tags": ["cad", "prototype"],
