@@ -18,7 +18,7 @@
     "react": "^17.0.2",
     "react-dom": "^17.0.2",
     "react-markdown": "^6.0.2",
-    "react-scripts": "4.0.3",
+    "react-scripts": "^5.0.1",
     "react-typed": "^1.2.0",
     "sweetalert2": "^10.16.2",
     "sweetalert2-react-content": "^3.3.1",
