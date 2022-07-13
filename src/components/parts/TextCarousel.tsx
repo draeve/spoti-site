@@ -9,15 +9,13 @@ function TextCarousel() {
     return (
         <div className="typing-carousel-wrapper">
             <Typed
-                strings={["Engineer", "Web Developer", "Graphic Designer", "Artist"]}
+                strings={["Engineer", "Web Developer", "Graphic Designer", "Hobbyist"]}
                 typeSpeed={60}
                 backSpeed={70}
                 startDelay={500}
                 backDelay={2000}
                 loop
             />
-
-
         </div>
     )
 }

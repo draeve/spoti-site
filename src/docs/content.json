@@ -1,41 +1,4 @@
 [
-
-  {
-    "name": "Engineering Portfolio",
-    "tagline": "CAD + Case Studies",
-    "section": "highlights",
-    "start": "August 1, 2018",
-    "end": "present",
-    "links": {
-      "view": "https://go.yuxiqin.ca/engineering-portfolio"
-    },
-    "tags": ["cad", "prototype"],
-    "image": "ENG banner.gif",
-    "description": {
-      "markdown": "As an avid tinkerer and long-term Mark Rober viewer, I often spend my free time participating in designathons and creating products from household solutions to hackathon finalist projects. My current focus is on designing and implementing mechatronic systems to increase interactivity between users and robots.\n\nMy engineering portfolio (CAD + case studies) can be accessed above, or by clicking [here](https://go.yuxiqin.ca/engineering-portfolio).\n"
-    }
-  },
-  {
-    "name": "Design Portfolio",
-    "tagline": "Graphic, Web + UI/UX Design",
-    "section": "highlights",
-    "start": "March 6, 2021",
-    "end": "present",
-    "image": "FLD banner.png",
-    "tags": [
-      "design",
-      "web-dev"
-    ],
-    "links": {
-      "view": "https://go.yuxiqin.ca/design-portfolio"
-    },
-    "description": {
-      "markdown": "As a freelance web and graphic designer, I use **Procreate, Clip Studio, and Figma** to create a range of custom templates, graphic elements, and promotional materials for clients across Ontario. In my spare time, I organize and participate in hackathons to create app mockups, prototype websites, and design original stickers. \n\nMy design portfolio (Graphic, Web, and UI/UX) can be accessed above, or by clicking [here](https://go.yuxiqin.ca/design-portfolio).\n"
-    }
-  },
-
-
-
   {
     "name": "The Grappler",
     "tagline": "McMaster 1P13 - Final Project",
@@ -64,7 +27,7 @@
   {
     "name": "\uD83C\uDFC6 1st Place - Vescue",
     "tagline": "McMaster Designathon 2022",
-    "section": "project",
+    "section": "highlights",
     "start": "March 4, 2022",
     "end": "March 6, 2022",
     "tags": ["cad", "prototype"],
@@ -334,11 +297,29 @@
 
 
 
+  {
+    "name": "HCA Dance Theatre",
+    "tagline": "Web Designer",
+    "section": "experience",
+    "start": "May 16, 2022",
+    "end": "present",
+    "image": "HCA banner.png",
+    "tags": [
+      "design",
+      "admin"
+    ],
+    "links": {
+      "view": "http://go.yuxiqin.ca/hcarts"
+    },
+    "description": {
+      "markdown": "As a web designer and project manager at the **HCA Dance Theatre**, I managed two high-traffic websites through Wordpress.com and organized numerous demands with rapid turnaround. \n\nI oversaw the transition from a traditional Wordpress-based class registration system to JackRabbit, a modern class management tool as requested. This required me to provide project updates on a consistent basis to collaborating teams, where I worked with design and function requests to smoothly integrate the new tool into the updated site. \n\nI coordinated with Marketing and Administration teams to ensure a streamlined end-user experience and an effective long-term management system. By developing a detailed Gantt project schedule and work plan, I defined scopes and objectives to predict resources required to reach objectives."
+    }
+  },
 
   {
     "name": "Hack The 6ix 2022",
     "tagline": "Design Executive",
-    "section": "experience",
+    "section": "highlights",
     "start": "January 5, 2022",
     "end": "present",
     "image": "HT6 banner.png",
@@ -346,9 +327,28 @@
       "design"
     ],
     "links": {
+      "view": "http://go.yuxiqin.ca/ht6"
     },
     "description": {
-      "markdown": "WIP"
+      "markdown": "**[Hack The 6ix](https://hackthe6ix.com/)** is Toronto's largest student-run and non-profit summer hackathon.\n\nAs a **UI/UX Design Executive**, I performed competitive analysis research and user case studies to optimize site experience for hackers, mentors, and sponsors alike. Using Figma, I conceptualized low to high fidelity user workflows alongside design professionals and team members.\n\nThroughout the onboarding website and user dashboard redesign process, we collaborated with graphic, web development, and marketing teams to implement a thorough brand identity and prepare design handoffs for ease of use and implementation."
+    }
+  },
+
+  {
+    "name": "McMaster University",
+    "tagline": "Library Assistant",
+    "section": "experience",
+    "start": "September 4, 2021",
+    "end": "May 1, 2022",
+    "image": "LNMC banner.png",
+    "tags": [
+      "design",
+      "hardware"
+    ],
+    "links": {
+    },
+    "description": {
+      "markdown": "As a Library Assistant at the **McMaster University Lyons New Media Center**, I helped process **1k+ 3D prints** while completing regular machine maintenance. Through this, I optimized and **reduced 3D printing times by 35%** using Cura Ultimaker, increasing product output and patron satisfaction, especially during high-volume terms. When working with professional filming equipment for patron rentals, I underwent procedural and diligent maintenance to ensure high cleaning and operational standards.\n\nIn creating media projects using **Adobe Creative Cloud** software, I improved community engagement by 340% through creative social media campaigns, workshop promotion, and equipment rentals."
     }
   },
 
@@ -357,15 +357,16 @@
     "tagline": "Web Developer",
     "section": "experience",
     "start": "October 5, 2021",
-    "end": "present",
+    "end": "April 29, 2022",
     "image": "GDSC banner.png",
     "tags": [
       "web-dev"
     ],
     "links": {
+      "view": "http://go.yuxiqin.ca/mcmasterdsc"
     },
     "description": {
-      "markdown": "WIP"
+      "markdown": "As a web developer for the **McMaster Google Developers Student Club**, I performed light website maintenance using **React, Tailwind.css, and Gatsby** to regularly update content and stylization. I also researched methods to develop a storefront from scratch by reviewing old code and Google Cloud documentation."
     }
   },
 
