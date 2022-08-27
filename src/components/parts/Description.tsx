@@ -3,8 +3,6 @@ import React from 'react';
 import ReactMarkdown from 'react-markdown'
 
 import './Description.css'
-import Linkbtn from "./Linkbtn";
-
 
 // when adding different paragraphs/text things, just add an additional space cus that's technically a different key and i'm lazy
 function Description(props: { type: any; content: any; }){
