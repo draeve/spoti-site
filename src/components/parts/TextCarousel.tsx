@@ -1,20 +1,24 @@
 
 import './TextCarousel.css'
 import React from "react";
-import Typed from "react-typed";
+import Typewriter from 'typewriter-effect';
 
 // https://mattboldt.github.io/typed.js/docs/
+// this looks like it's no longer supported??? just throws an error whenver i try to use it
+// look into implementing this one instead
+// https://npm.io/package/typewriter-effect
 
 function TextCarousel() {
     return (
         <div className="typing-carousel-wrapper">
-            <Typed
-                strings={["She/They","Engineer", "Web Developer", "Graphic Designer", "Hobbyist"]}
-                typeSpeed={60}
-                backSpeed={70}
-                startDelay={500}
-                backDelay={2000}
-                loop
+            <Typewriter
+                options={{
+                    strings: ["She/They","Engineer", "Web Developer", "Graphic Designer", "Hobbyist"],
+                    autoStart: true,
+                    loop: true,
+                    delay: 100,
+                    deleteSpeed: 70,
+                }}
             />
         </div>
     )
