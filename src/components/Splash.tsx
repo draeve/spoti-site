@@ -7,7 +7,6 @@ import Socials from './parts/Socials'
 import Resume from './parts/Resume'
 
 function Splash() {
-
     // for the role item - have the thing type it out occasionally, cycling between: web developer, graphic designer,
     //https://tilomitra.github.io/infinite/
     //maybe make a loading screen?

@@ -68,6 +68,7 @@
     width: 60%;
 }
 
+
 @media screen and (min-width: 576px) {
     .topic-wrapper{
         padding: 15px 0;
@@ -101,5 +102,11 @@
 
     #highlights .seemore-btn{
         display: None;
+    }
+}
+
+@media screen and (min-width: 1650px) {
+    .card-wrapper {
+        padding: 2.5% 10% 5%;
     }
 }

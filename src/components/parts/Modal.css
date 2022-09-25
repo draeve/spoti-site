@@ -80,11 +80,11 @@ body > * {
 
 .tagline-text, .timeline {
     font-size: 14px;
-    color: #BDBDBD;
 }
 
 .tagline-text {
     padding-top: 5px;
+    color: #f4f4f4;
 }
 
 .timeline {
@@ -93,7 +93,7 @@ body > * {
 
 .duration-text {
     padding-left: 5px;
-    font-weight: 600;
+    font-weight: 500;
     color: #E0E0E0;
 }
 
@@ -173,6 +173,7 @@ body > * {
     .tagline-text {
         padding-top: 15px;
         font-size: 15px;
+        font-weight: 600;
     }
 
     .name-tagline-wrapper {

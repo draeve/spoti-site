@@ -1,8 +1,36 @@
 [
   {
+    "name": "\uD83C\uDFC6 Britafull",
+    "tagline": "Finalist @ Hack the North 2022",
+    "projID": "htn22-britafull",
+    "section": "highlights",
+    "start": "September 16, 2022",
+    "end": "September 18, 2022",
+    "tags": ["hardware", "python"],
+    "image": "HTN22 banner.jpg",
+    "links": {
+      "view": "http://go.yuxiqin.ca/htn22-demo",
+      "github": "http://go.yuxiqin.ca/britafull-github",
+      "devpost": "http://go.yuxiqin.ca/htn22-devpost",
+      "feature": "http://go.yuxiqin.ca/htn22-communitech-feature"
+
+    },
+    "description": {
+      "markdown": "***“The biggest cheers went to a karaoke app and to a cheeky device called the “Britafull,” a sensor that scolds roommates who neglect to refill a shared water jug.”***  [**— Communitech**](http://go.yuxiqin.ca/htn22-communitech-highlight)",
+      "video": "jJyzhVwLqvY",
+      "markdown ": "At [Hack the North](https://hackthenorth.com), Canada’s largest hackathon, I was given the opportunity to work with [Lydia Farag](http://go.yuxiqin.ca/lydiafarag-linkedin), [Kailin Chu](http://go.yuxiqin.ca/kailinchu-linkedin), and [Anna Yang](http://go.yuxiqin.ca/annayang-linkedin) to create Britafull, a **Finalist (Top 12)** winning project among 1000+ participants. \n\n **Britafull** is a *sensor system solution that reminds your housemate to refill the Brita so you don’t have to*. It detects when a water container is returned empty after usage, which activates a speaker to remind them to refill it. If they fail to do so within a short timeframe, a message is sent to the group chat and written in stone.",
+      "image": "htn22_communitech.jpg",
+      "markdown  ": "This process is performed using a **force sensing resistor (FSR)** that detects applied changes in force, pressure, or mechanical stress. This analog data is passed to an **Arduino**, then converted and sent as a digital signal to our **Raspberry Pi 4**. We developed **Python** functions to check and compare the current weight against previous data and using **Twilio**’s communication API to send an SMS message to a set of contacts if the water container remains unfilled. \n\n When working with the FSRs to obtain the weight, we found that results often fluctuated as both the water and sensor settled. To work with this, we gathered data across three seconds in 500ms intervals to give us a reliable set of data points, which we cleaned up with the **numpy** library (removing outliers with standard deviation) for increased accuracy. \n\n Lastly, in our pursuit of ensuring nonconfrontational hydration for all, we created a product mock-up of Britafull to maximize utility within household routines (seen below). \n\n Modern problems require modern solutions, and here at Britafull, we know how to get results.",
+      "image ": "htn22_product.png",
+      "markdown   ": "Check out our [live demo](http://go.yuxiqin.ca/htn22-demo), [Github](http://go.yuxiqin.ca/britafull-github), [Devpost](http://go.yuxiqin.ca/htn22-devpost), and [Communitech Article Feature](http://go.yuxiqin.ca/htn22-communitech-feature)."
+    }
+  },
+
+  {
     "name": "The Grappler",
     "tagline": "McMaster 1P13 - Final Project",
-    "section": "highlights",
+    "projID": "grappler-1p13",
+    "section": "project",
     "start": "March 2, 2022",
     "end": "April 11, 2022",
     "tags": ["hardware", "python"],
@@ -25,8 +53,9 @@
   },
 
   {
-    "name": "\uD83C\uDFC6 1st Place - Vescue",
-    "tagline": "McMaster Designathon 2022",
+    "name": "\uD83C\uDFC6 Vescue",
+    "tagline": "1st Place @ McMaster Designathon 2022",
+    "projID": "designathon22-vescue",
     "section": "highlights",
     "start": "March 4, 2022",
     "end": "March 6, 2022",
@@ -45,8 +74,9 @@
     }
   },
   {
-    "name": "\uD83C\uDFC6 3rd Place - FYC Material Selection",
-    "tagline": "2022 McMaster MATL Hacks",
+    "name": "\uD83C\uDFC6 FYC Matls Selec.",
+    "tagline": "3rd Place @ McMaster MATL Hacks 2022",
+    "projID": "matls22-fyc",
     "section": "project",
     "start": "March 5, 2022",
     "end": "March 6, 2022",
@@ -54,7 +84,7 @@
     "image": "MATL 22 banner.png",
     "links": {
       "view": "http://go.yuxiqin.ca/matl_2022_report",
-      "pres": "http://go.yuxiqin.ca/matl_2022_presentation"
+      "slides": "http://go.yuxiqin.ca/matl_2022_presentation"
     },
     "description": {
       "image": "MATL_2022_simscale.png",
@@ -66,6 +96,7 @@
   {
     "name": "Discord Bot",
     "tagline": "McMaster 2025/26 Engineering Server",
+    "projID": "mac2526-bot",
     "section": "projects",
     "start": "November 27, 2021",
     "end": "February 6, 2022",
@@ -82,6 +113,7 @@
   {
     "name": "Sterilization Container",
     "tagline": "McMaster 1P13 - Project 2",
+    "projID": "proj2-1p13",
     "section": "project",
     "start": "October 25, 2021",
     "end": "December 15, 2021",
@@ -99,6 +131,7 @@
   {
     "name": "\uD83C\uDFC6 Custom Wind Turbine",
     "tagline": "McMaster 1P13 - Project 1",
+    "projID": "proj2-1p13",
     "section": "project",
     "start": "September 23, 2021",
     "end": "October 24, 2021",
@@ -118,8 +151,9 @@
   },
 
   {
-    "name": "\uD83C\uDFC6 Finalist - Jr Design",
-    "tagline": "McMaster Engineering Competition 2021",
+    "name": "\uD83C\uDFC6 Jr Design",
+    "tagline": "Finalist @ McMaster Engineering Competition 2021",
+    "projID": "designathon21-jrdesign",
     "section": "project",
     "start": "October 23, 2021",
     "end": "October 24, 2021",
@@ -136,8 +170,9 @@
     }
   },
   {
-    "name": "\uD83C\uDFC6 1st Place - Mentis",
-    "tagline": "Voiceflow-powered Mental Health Chatbot",
+    "name": "\uD83C\uDFC6 Mentis",
+    "tagline": "1st Place @ Queen's Computing Contest",
+    "projID": "queens21-mentis",
     "section": "project",
     "start": "August 1, 2021",
     "end": "August 5, 2021",
@@ -156,6 +191,7 @@
   {
     "name": "SpotiSite",
     "tagline": "Spotify-Inspired Website Portfolio",
+    "projID": "personal-spotisite",
     "section": "project",
     "start": "April 11, 2021",
     "end": "April 18, 2021",
@@ -172,6 +208,7 @@
   {
     "name": "Aortta",
     "tagline": "Getting to the heart of communication",
+    "projID": "htn21-aortta",
     "section": "project",
     "start": "January 15, 2021",
     "end": "January 17, 2021",
@@ -192,6 +229,7 @@
   {
     "name": "Essential Hours",
     "tagline": "Crowd-sourced Database",
+    "projID": "essential-hrs",
     "section": "project",
     "start": "May 16, 2020",
     "end": "May 18, 2020",
@@ -210,6 +248,7 @@
   {
     "name": "PySafe",
     "tagline": "Arduino-Powered Safe",
+    "projID": "hth19-pysafe",
     "section": "project",
     "start": "Dec 15, 2019",
     "end": "Dec 16, 2019",
@@ -227,6 +266,7 @@
   {
     "name": "Duck Duck Goose",
     "tagline": "Choose Your Own Story",
+    "projID": "htne20-ddg",
     "section": "project",
     "start": "June 6, 2020",
     "end": "June 7, 2020",
@@ -245,6 +285,7 @@
   {
     "name": "SPH3UN Simulator",
     "tagline": "Grade 11 Enriched Physics Simulator",
+    "projID": "sph3un-sim",
     "section": "project",
     "start": "December 25, 2019",
     "end": "December 29, 2019",
@@ -263,6 +304,7 @@
   {
     "name": "10 Fast Honks",
     "tagline": "ICS3U Final Project",
+    "projID": "ics3u-final",
     "section": "project",
     "start": "April 9, 2019",
     "end": "June 17, 2019",
@@ -280,6 +322,7 @@
   {
     "name": "DST PyPaint",
     "tagline": "ICS3U Midterm Project",
+    "projID": "ics3u-midterm",
     "section": "project",
     "start": "November 13, 2018",
     "end": "January 21, 2019",
@@ -300,6 +343,7 @@
   {
     "name": "HCA Dance Theatre",
     "tagline": "Web Designer",
+    "projID": "hcadt-exp",
     "section": "experience",
     "start": "May 16, 2022",
     "end": "present",
@@ -319,6 +363,7 @@
   {
     "name": "Hack the 6ix 2022",
     "tagline": "Design Executive",
+    "projID": "ht6-exp",
     "section": "highlights",
     "start": "January 5, 2022",
     "end": "present",
@@ -337,6 +382,7 @@
   {
     "name": "McMaster University",
     "tagline": "Library Assistant",
+    "projID": "mac-library-exp",
     "section": "experience",
     "start": "September 4, 2021",
     "end": "May 1, 2022",
@@ -355,6 +401,7 @@
   {
     "name": "McMaster GDSC",
     "tagline": "Web Developer",
+    "projID": "macgdsc-webdev",
     "section": "experience",
     "start": "October 5, 2021",
     "end": "April 29, 2022",
@@ -373,6 +420,7 @@
   {
     "name": "7 Week Challenge x MasseyHacks",
     "tagline": "Co-Founder + Co-Director",
+    "projID": "mh7-7wc-exp",
     "section": "experience",
     "start": "October 9, 2020",
     "end": "August 31, 2021",
@@ -390,6 +438,7 @@
   {
     "name": "Eye Hope Canada",
     "tagline": "Social Media Creator",
+    "projID": "ehc20-exp",
     "section": "experience",
     "start": "August 1, 2020",
     "end": "June 25, 2021",
@@ -407,6 +456,7 @@
   {
     "name": "MasseyHacks VI",
     "tagline": "Head of Funding",
+    "projID": "mh6-exp",
     "section": "experience",
     "start": "May 14, 2019",
     "end": "June 30, 2020",
@@ -422,6 +472,7 @@
   {
     "name": "FIRST Robotics",
     "tagline": "Strategy Captain + FLL Mentor",
+    "projID": "frc-hs-exp",
     "section": "experience",
     "start": "September 1, 2017",
     "end": "June 30, 2019",
@@ -439,6 +490,7 @@
   {
     "name": "CodeReach",
     "tagline": "Teaching Assistant",
+    "projID": "cr19-exp",
     "section": "experience",
     "start": "December 27, 2019",
     "end": "June 30, 2020",
@@ -455,6 +507,7 @@
   {
     "name": "STEM Day",
     "tagline": "Workshop Host",
+    "projID": "stem2018-exp",
     "section": "experience",
     "start" : "November 23, 2018",
     "end": "November 23, 2018",

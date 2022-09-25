@@ -23,7 +23,7 @@ const Swal = withReactContent(Swal2)
 function Topic(props: { section: any; header: any}) {
     var section = props.section,
         header = props.header;
-    var isOnDesktop= window.innerWidth > 576;
+    var isOnDesktop = window.innerWidth > 576;
     var [isOn, toggleIsOn] = useState(false) // toggle seemore/seeless button
     console.log(isOn)
     //https://reactjs.org/docs/animation.html
@@ -49,7 +49,7 @@ function Topic(props: { section: any; header: any}) {
             <div className="topic-header">{header}</div>
             <div className="card-wrapper">
                 {sectionContent.map((topicInfo) => (
-                        <div className={`topic-card-container ${topicInfo.tags.join(" ")}`} onClick={ () => {
+                        <div id={topicInfo.projID} className={`topic-card-container ${topicInfo.tags.join(" ")}`} onClick={ () => {
                             //analytics.logEvent("test")
                             // analytics.logEvent('open_topic_card', {
                             //     content_type: section,

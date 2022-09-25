@@ -25,7 +25,7 @@ function Modal(props: { image: string; section: string; name: string; tagline: s
 
     //next step - make code cleaner and implement string substitution instead of the janky + signs
     const monthNames = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
-    var msDiff, monthDiff, startMo, endMo, timeline, duration,
+    var msDiff, dayDiff, monthDiff, startMo, endMo, timeline, duration,
         startDate = new Date(start);
 
     //first 3 letters of month + year
@@ -39,12 +39,15 @@ function Modal(props: { image: string; section: string; name: string; tagline: s
         endMo = monthNames[endDate.getMonth()].substring(0,3) + " " + endDate.getFullYear();
     }
     monthDiff = Math.floor(msDiff / (1000 * 60 * 60 * 24 * 30)); //duration of the project/exp in MONTHS
+    dayDiff = Math.floor(msDiff / (1000 * 60 * 60 * 24)); // duration of the project/exp in days
 
     timeline = startMo + " - " + endMo;
     duration =  "  •  " + monthDiff + " mo";
 
-    //if it was a <1 month project/exp
-    if (startMo === endMo){
+    if (dayDiff <= 4){ //if it was a weekend project/exp
+        timeline = startMo;
+        duration = "  •  1 weekend"
+    } else if (dayDiff <= 31 && startMo == endMo){ //if it was a <1 month project/exp
         timeline = startMo;
         duration = "  •  1 mo"
     } else if (monthDiff >= 12){

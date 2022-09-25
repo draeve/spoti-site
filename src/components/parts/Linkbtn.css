@@ -12,7 +12,6 @@
 
     padding: 2% 8%;
     font-size: 14px;
-
     margin-bottom: 15px;
 }
 
@@ -43,18 +42,17 @@
 
 @media screen and (min-width: 576px) {
     .main-btn {
-        padding: 5px 40px;
+        padding: 3px 20px;
     }
 
     .modal-link-btn {
         max-width: 150px;
-        font-size: 16px;
+        font-size: 0.8empx;
         border-radius: 40px;
-
         margin-bottom: 2.5%;
     }
 
     .other-btn {
-        padding: 5px 20px;
+        padding: 3px 15px;
     }
 }

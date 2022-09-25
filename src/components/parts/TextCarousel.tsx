@@ -13,7 +13,7 @@ function TextCarousel() {
         <div className="typing-carousel-wrapper">
             <Typewriter
                 options={{
-                    strings: ["She/They","Engineer", "Web Developer", "Graphic Designer", "Hobbyist"],
+                    strings: ["She/They","Engineer", "Web Developer", "Graphic Designer", "Hobbyist", "Hackathon Organizer"],
                     autoStart: true,
                     loop: true,
                     delay: 100,
