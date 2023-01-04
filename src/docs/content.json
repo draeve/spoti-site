@@ -6,14 +6,16 @@
     "section": "highlights",
     "start": "September 16, 2022",
     "end": "September 18, 2022",
-    "tags": ["hardware", "python"],
+    "tags": [
+      "hardware",
+      "python"
+    ],
     "image": "HTN22 banner.jpg",
     "links": {
       "view": "http://go.yuxiqin.ca/htn22-demo",
       "github": "http://go.yuxiqin.ca/britafull-github",
       "devpost": "http://go.yuxiqin.ca/htn22-devpost",
       "feature": "http://go.yuxiqin.ca/htn22-communitech-feature"
-
     },
     "description": {
       "markdown": "***“The biggest cheers went to a karaoke app and to a cheeky device called the “Britafull,” a sensor that scolds roommates who neglect to refill a shared water jug.”***  [**— Communitech**](http://go.yuxiqin.ca/htn22-communitech-highlight)",
@@ -25,7 +27,6 @@
       "markdown   ": "Check out our [live demo](http://go.yuxiqin.ca/htn22-demo), [Github](http://go.yuxiqin.ca/britafull-github), [Devpost](http://go.yuxiqin.ca/htn22-devpost), and [Communitech Article Feature](http://go.yuxiqin.ca/htn22-communitech-feature)."
     }
   },
-
   {
     "name": "Mini RC Hovercraft",
     "tagline": "Personal Summer Project",
@@ -33,17 +34,18 @@
     "section": "project",
     "start": "June 14, 2022",
     "end": "July 19, 2022",
-    "tags": ["hardware", "cad"],
+    "tags": [
+      "hardware",
+      "cad"
+    ],
     "image": "MRCH banner.png",
     "links": {
-      
     },
     "description": {
       "markdown ": "***Demo and model to be released***\n\n\n",
       "markdown": "**MRCH** is a **Mini Remote-Controlled Hovercraft** I created to practice my product design, CAD, and manufacturing skills. Inspired by a viral TikTok detailing University of British Columbia’s second year Mechanical Engineering final project, I sought out to create my own. \n\n I started by conducting research on the evolution of modern hovercraft designs. When I understood the general functionality and component makeup of a hovercraft, I referenced online resources to design one according to personal size, cost, and weight constraints. I designed, simulated, and assembled everything in **Autodesk Invento**r before using **Ultimaker Cura** to prepare it for 3D-printing on my **Ender 3 Pro.** \n\n MRCH was created using two brushless DC motors, two brushless electric speed controllers (ESC), a LiPo battery, a Flysky GT5 RC controller, and an assortment of small hardware. To prevent excessive connective wear and improve power control, I soldered a toggle switch to the ESCs, which doubles to ensure stable electrical connection throughout the device. \n\n The hovercraft has three primary methods of movement - lift, thrust, and steer. Lift and thrust are accomplished with custom-printed propellers attached to the aforementioned DC motors. While the lift component is mounted directly in the center (directed downwards), thrust is a separate element mounted on the back of the body (directed backwards), with a rudder attached to it to steer. \n\nAlthough the concept appeared simple at its core, I had to overcome numerous unforeseen technical difficulties such as explosive ESCs, printer malfunctions, screw misalignment, and lack of hardware documentation, just to name a few. No amount of planning could account for the unforeseen. In the end, I’m proud to have created a functional prototype of a miniature hovercraft."
     }
   },
-
   {
     "name": "The Grappler",
     "tagline": "McMaster 1P13 - Final Project",
@@ -51,25 +53,26 @@
     "section": "project",
     "start": "March 2, 2022",
     "end": "April 11, 2022",
-    "tags": ["hardware", "python"],
+    "tags": [
+      "hardware",
+      "python"
+    ],
     "image": "P4_banner.png",
     "links": {
       "view": "http://go.yuxiqin.ca/1p13-p4-yt",
       "github": "http://go.yuxiqin.ca/1p13-p4-github",
       "notion": "http://go.yuxiqin.ca/1p13-p4-notion",
       "imgur": "http://go.yuxiqin.ca/1p13-p4-imgur"
-
     },
     "description": {
       "video": "uwe9A0Sw2DQ",
-      "markdown": "As part of the McMaster Engineering 1P13 course, The Grappler was developed for a product design case study meant to improve a client’s quality of life, whose hypermobile Ehlers-Danlos syndrome weakens their connective tissue and causes severe strain when performing daily activities.\n\nTo address this, [Aum Shah](http://go.yuxiqin.ca/aum-shah-linkedin), [Hazel Al Afif](http://go.yuxiqin.ca/hazel-al-afif-linkedin), [Gordon Tam](http://go.yuxiqin.ca/gordon-tam-linkedin), Ghena Hatoum, and I created a fully operable claw mounted on a COREXY-inspired gantry system to eliminate excessive lateral movement when playing board games. Using a set of ergonomic joystick controllers, a highly adaptable claw mechanism, and an MIT-inspired gantry system, the user can pick up and deposit game pieces across the board with minimal input and no learning curve.\n",
-      "markdown ": "I led the software and electrical sub-teams in developing and hosting Python code on a Raspberry Pi, which was connected to Arduinos that controlled the gantry’s motors and claw’s continuous servos. We used Pyfirmata to convert Python into operable Arduino code, and the Pygame module to interface controller data to operate motors and servos. Due to COREXY’s unique arrangement, we underwent countless testing trials to optimize performance and ease of usage.",
-      "markdown  ": "As Project Manager, I oversaw task delegation and coordinated meeting timelines to ensure my team remained on task while maintaining an open line of communication throughout the design process. From creating physical mid-fidelity models of the initial design to debugging hardware and software alike, this project was an amazing leadership and learning opportunity. ",
-      "image": "p4_team.jpg",
-      "markdown   ": "Additional materials such as the [video presentation](http://go.yuxiqin.ca/1p13-p4-yt), [Github]( http://go.yuxiqin.ca/1p13-p4-github), [Notion]( http://go.yuxiqin.ca/1p13-p4-notion), and [image gallery]( http://go.yuxiqin.ca/1p13-p4-imgur) can be accessed by clicking the links here or above."
+      "markdown": "As part of the McMaster Engineering 1P13 course, The Grappler was developed for a product design case study meant to improve a client’s quality of life, whose hypermobile Ehlers-Danlos syndrome weakens their connective tissue and causes severe strain when performing daily activities.\n\nTo address this,  [Aum Shah](http://go.yuxiqin.ca/aum-shah-linkedin),  [Hazel Al Afif](http://go.yuxiqin.ca/hazel-al-afif-linkedin),  [Gordon Tam](http://go.yuxiqin.ca/gordon-tam-linkedin), Ghena Hatoum, and I created a fully operable claw mounted on a **COREXY-inspired gantry system** to eliminate excessive lateral movement when playing board games. Using a set of ergonomic joystick controllers, a highly adaptable claw mechanism, and an MIT-inspired gantry system, the user can pick up and deposit game pieces across the board with minimal input and no learning curve.",
+      "markdown ": "**I led the software and electrical sub-teams** in developing and hosting **Python** code on a **Raspberry Pi**, which was connected to Arduinos that controlled the gantry’s motors and claw’s continuous servos. We used **Pyfirmata** to convert Python into operable Arduino code **(C++)**, and the **Pygame** module to interface controller data to operate motors and servos. Due to COREXY’s unique arrangement, we underwent countless testing trials to optimize performance and ease of usage.",
+      "image": "p4_wip.jpg",
+      "markdown  ": "As **Project Manager**, I oversaw task delegation and coordinated meeting timelines to ensure my team remained on task while maintaining an open line of communication throughout the design process. \n\nFor example, when the team was split between traditional and industrial gantry systems, I researched alternative solutions to discover the COREXY system. This required minimal materials and equipment to implement, making it ideal for small scale development and hence the most viable solution. By addressing this with my team, I was able to overcome internal conflict and streamline the overall development process. This taught me how to work with a team under pressure while adhering to a project timeline, meaning I was able to coordinate problem-solving discussions and help make executive decisions. \n  \nWe faced another obstacle when creating and implementing separate machine components. Since we had limited time and resources, I created and delegated a list of itemized tasks to team members according to skill and interest. Over a few days, a handful of parts and CAD models were transformed into a fully functional product, teaching me the importance of task delegation and time management.\n\nFrom creating physical mid-fidelity models to debugging mechatronic components, this project allowed me to gain valuable leadership and project management skills within a team of diverse students from all skill levels.",
+      "image ": "p4_team.jpg"
     }
   },
-
   {
     "name": "\uD83C\uDFC6 Vescue",
     "tagline": "1st Place @ McMaster Designathon 2022",
@@ -77,7 +80,9 @@
     "section": "highlights",
     "start": "March 4, 2022",
     "end": "March 6, 2022",
-    "tags": ["cad", "prototype"],
+    "tags": [
+      "cad"
+    ],
     "image": "MDL_assembly.png",
     "links": {
       "view": "https://go.yuxiqin.ca/mdl_2022_designathon_yt_demo",
@@ -98,7 +103,10 @@
     "section": "project",
     "start": "March 5, 2022",
     "end": "March 6, 2022",
-    "tags": ["cad", "matsci"],
+    "tags": [
+      "cad",
+      "matsci"
+    ],
     "image": "MATL 22 banner.png",
     "links": {
       "view": "http://go.yuxiqin.ca/matl_2022_report",
@@ -112,23 +120,6 @@
     }
   },
   {
-    "name": "Discord Bot",
-    "tagline": "McMaster 2025/26 Engineering Server",
-    "projID": "mac2526-bot",
-    "section": "projects",
-    "start": "November 27, 2021",
-    "end": "February 6, 2022",
-    "tags": ["software"],
-    "image": "E1DB banner.png",
-    "links": {
-      "view": ""
-    },
-    "description": {
-      "markdown": "As an administrator for the McMaster 2025/2026 Engineering Discord Server, I developed a **Discord bot** in **Python using Discord.py**, currently serving over **1.3k students** with 30+ custom commands that offer easy access to academic resources.\n\nThe introduction of this bot saw community engagement increase by **27%, with 300+ bot usages** per month.\n"
-    }
-  },
-
-  {
     "name": "Sterilization Container",
     "tagline": "McMaster 1P13 - Project 2",
     "projID": "proj2-1p13",
@@ -138,14 +129,15 @@
     "links": {
       "view": "http://go.yuxiqin.ca/1p13-p2-notion"
     },
-    "tags": ["cad", "prototype"],
+    "tags": [
+      "cad"
+    ],
     "image": "P2 model banner.png",
     "description": {
       "markdown": "In a healthcare case study addressing reduced medical access in remote areas of Canada, remote-controlled surgery was identified as the primary method to combatting this issue.\n\nThis process’ equipment would consist of embedded sensors, tailored containers, and specialized programs to place surgical tools into autoclaves that sterilize them through highly pressurized steam. This prompted our team to design a lightweight and portable container that could securely hold a surgical tool while facilitating sterilization.\n\nAs Modelling Administrator, I ensured that all design requirements were met, and used **Autodesk Inventor** to create a container and tool assembly. Our design (below) ended up being highly efficient in printing time and materials used, taking only 30% of the allocated printing timeframe (2 hours) at half the size.\n",
       "3d-embed": "https://sketchfab.com/models/6a1ac4ca3b6348a0b7c5e17826cfdb9c/embed?autostart=1&ui_theme=dark&dnt=1"
     }
   },
-
   {
     "name": "\uD83C\uDFC6 Custom Wind Turbine",
     "tagline": "McMaster 1P13 - Project 1",
@@ -158,7 +150,9 @@
       "turbine": "https://sketchfab.com/3d-models/1p13-p1-wind-turbine-bonus-528cf65d932d40daa9521624997cf62c",
       "blade": "https://sketchfab.com/3d-models/1p13-p1-turbine-blade-a72c35912d2a49c8845d0edc1205d8c7"
     },
-    "tags": ["cad", "prototype"],
+    "tags": [
+      "cad"
+    ],
     "image": "P1 bonus banner.png",
     "description": {
       "markdown": "In a humanitarian case study meant to aid Guatemalan villagers living in the off-grid and developing region of Quetzaltenango, our team was tasked with designing a durable and compact mechanism made of accessible materials that converted kinetic energy into electricity.\n\nThis was meant to serve as a reliable source of energy for Guatemalan villagers, generating electricity for domestic lighting. Overall, the component should be simple and cost-effective to operate while requiring minimal maintenance and no machinery/tailor-made tools for assembly.\n\nGRANTA was used to determine the optimal material when minimizing volume and mass, and Autodesk Inventor to simulate turbine blade deflection as shell thickness varied. Bamboo was concluded to be the best material given its accessibility and durability, despite its trade-offs in blade thickness and length.",
@@ -167,7 +161,6 @@
       "3d-embed ": "https://sketchfab.com/models/528cf65d932d40daa9521624997cf62c/embed?autostart=1&camera=0&ui_theme=dark&dnt=1"
     }
   },
-
   {
     "name": "\uD83C\uDFC6 Jr Design",
     "tagline": "Finalist @ McMaster Engineering Competition 2021",
@@ -180,7 +173,9 @@
       "canva": "http://go.yuxiqin.ca/mec21-canva-pres",
       "gallery": "http://go.yuxiqin.ca/mec21-gallery"
     },
-    "tags": ["design", "prototype"],
+    "tags": [
+      "design"
+    ],
     "image": "MEC banner.png",
     "description": {
       "video": "EmRB8ChK8Ts",
@@ -199,7 +194,10 @@
       "github": "http://go.yuxiqin.ca/mentis-github",
       "devpost": "http://go.yuxiqin.ca/mentis-devpost"
     },
-    "tags": ["design", "web-dev"],
+    "tags": [
+      "design",
+      "webdev"
+    ],
     "image": "MT banner.png",
     "description": {
       "video": "Z1em9MrOwYc",
@@ -217,10 +215,13 @@
       "view": "https://go.yuxiqin.ca/spotisite-firebaseapp",
       "figma": "https://go.yuxiqin.ca/spotisite-figma"
     },
-    "tags": ["design", "web-dev"],
+    "tags": [
+      "design",
+      "webdev"
+    ],
     "image": "SS banner.png",
     "description": {
-      "markdown": "This personal website portfolio was inspired by Spotify, a popular music streaming service. I used Figma to design and prototype the initial product for both desktop and mobile users and developed it with a mobile-first mindset during implementation.\n\nI used React and Typescript to dynamically generate content from a JSON file, and SweetAlert2 to display said content into modals. All components and stylesheets are original, although the UI/UX was heavily inspired by Spotify — kudos to them for a beautiful interface and simple colour scheme!\n\nSpotiSite is currently hosted on Firebase Hosting, although all the code is kept on Github. I keep my original code private to prevent plagiarism but am willing to provide sneak peeks upon request.\n\nThe development (design, implementation, refinement) of this scalable project took an estimated total of 20 hours.\n\n"
+      "markdown": "This personal website portfolio was inspired by Spotify, a popular music streaming service. I used Figma to design and prototype the initial product for both desktop and mobile users and developed it with a mobile-first mindset during implementation.\n\nI used React and Typescript to dynamically generate content from a JSON file*, and SweetAlert2 to display said content into modals. All components and stylesheets are original, although the UI/UX was heavily inspired by Spotify — kudos to them for a beautiful interface and simple colour scheme!\n\nSpotiSite is currently hosted on Firebase Hosting, set up with Github Actions for automated deployment. The development (design, implementation, refinement) of this scalable portfolio took an estimated total of 20 hours, exclusive of numerous minor post-production updates.\n\n**Each object's content structure can be summarized with the sample below:*\n```  \n{\n    \"name\": \"Project Name\",\n    \"tagline\": \"Short description\",\n    \"section\": \"project\",\n    \"start\": \"Month Day, Year\",\n    \"end\": \"Month Day, Year\",\n    \"links\": {\n        \"view\": \"https://yuxiqin.ca\",\n        \"key\": \"https://yuxiqin.ca\"\n    },\n    \"tags\": [\"design\", \"python\", \"webdev\", \"hardware\", \"leadership\", \"cad\"],\n    \"image\": \"banner.png\",\n    \"description\": {\n        \"markdown\": \"#Lorem Ipsum text in markdown form\",\n        \"video\": \"youtube-id\",\n        \"image\": \"example.png\",\n        \"3d-embed\": \"https://sketchfab.com/models/xxx\",\n        \"pdf-embed\": \"https://files.yuxiqin.ca/file.pdf\"\n        }\n    }\n}  \n```"
     }
   },
   {
@@ -236,7 +237,8 @@
       "demo": "https://go.yuxiqin.ca/aortta-ytdemo"
     },
     "tags": [
-      "design", "web-dev"
+      "design",
+      "webdev"
     ],
     "image": "AOR banner.png",
     "description": {
@@ -256,7 +258,9 @@
       "github": "https://go.yuxiqin.ca/essential-hours-github",
       "demo": "https://go.yuxiqin.ca/essential-hours-map-ytdemo"
     },
-    "tags": ["web-dev"],
+    "tags": [
+      "webdev"
+    ],
     "image": "EH banner.png",
     "description": {
       "video": "9fc0nwjsDy4",
@@ -274,7 +278,10 @@
       "view": "https://go.yuxiqin.ca/pysafe-ytdemo",
       "github": "https://go.yuxiqin.ca/pysafe-github"
     },
-    "tags": ["python", "hardware"],
+    "tags": [
+      "python",
+      "hardware"
+    ],
     "image": "PYS banner.png",
     "description": {
       "video": "4i5Rg6EGQqU",
@@ -293,7 +300,9 @@
       "github": "https://go.yuxiqin.ca/ddg-github",
       "demo": "https://go.yuxiqin.ca/ddg-ytdemo"
     },
-    "tags": ["web-dev"],
+    "tags": [
+      "webdev"
+    ],
     "image": "DDG banner.png",
     "description": {
       "video": "rsJX7Yymyfg",
@@ -311,8 +320,9 @@
       "view": "https://go.yuxiqin.ca/sph3un-sim-ytdemo",
       "github": "https://go.yuxiqin.ca/sph3un-sim-github"
     },
-
-    "tags": ["python"],
+    "tags": [
+      "python"
+    ],
     "image": "MS banner.png",
     "description": {
       "video": "EMcNa_L6yHo",
@@ -330,7 +340,9 @@
       "view": "https://go.yuxiqin.ca/10fh-ytdemo",
       "github": "https://go.yuxiqin.ca/10fh-github"
     },
-    "tags": ["python"],
+    "tags": [
+      "python"
+    ],
     "image": "10FH banner.png",
     "description": {
       "video": "mIIrXhh67To",
@@ -347,17 +359,14 @@
     "links": {
       "view": "https://go.yuxiqin.ca/pypaint-github"
     },
-    "tags": ["python"],
+    "tags": [
+      "python"
+    ],
     "image": "DST banner.png",
     "description": {
       "markdown": "This is a “Don’t Starve Together” themed paint program created using Python and the Pygame module, complete with 170+ unique stamps, 15+ backgrounds, and full music playback capability!\n\n*Developed for my ICS3U midterm project over the course of 2 months.*\n"
     }
   },
-
-
-
-
-
   {
     "name": "HCA Dance Theatre",
     "tagline": "Web Designer",
@@ -368,35 +377,34 @@
     "image": "HCA banner.png",
     "tags": [
       "design",
-      "admin"
+      "leadership"
     ],
     "links": {
       "view": "http://go.yuxiqin.ca/hcarts"
     },
     "description": {
-      "markdown": "As a web designer and project manager at the **HCA Dance Theatre**, I managed two high-traffic websites through Wordpress.com and organized numerous demands with rapid turnaround. \n\nI oversaw the transition from a traditional Wordpress-based class registration system to JackRabbit, a modern class management tool as requested. This required me to provide project updates on a consistent basis to collaborating teams, where I worked with design and function requests to smoothly integrate the new tool into the updated site. \n\nI coordinated with Marketing and Administration teams to ensure a streamlined end-user experience and an effective long-term management system. By developing a detailed Gantt project schedule and work plan, I defined scopes and objectives to predict the required resources"
+      "markdown": "As a freelance web designer and project manager at the **[HCA Dance Theatre](https://www.hcadancetheatre.com)**, I managed two high-traffic websites through Wordpress and organized numerous demands with rapid turnaround.\n\nI oversaw the transition from a traditional Wordpress-based class registration system to JackRabbit, a modern class management tool per request. This required me to provide project updates on a consistent basis to collaborating teams, where I worked with design and function requests to smoothly integrate the new tool into the updated sites. I regularly updated and debugged past programmers' PHP code to improve cybersecurity and site functionality.\n\nI coordinated with Marketing and Administration teams to ensure a streamlined end-user experience and an effective long-term management system. By developing a detailed Gantt project schedule and work plan, I defined scopes and objectives to predict the required resources."
     }
   },
-
   {
-    "name": "Hack the 6ix 2022",
-    "tagline": "Design Executive",
+    "name": "Hack the 6ix",
+    "tagline": "Design Co-Director (Prev. UI/UX Exec.)",
     "projID": "ht6-exp",
     "section": "highlights",
     "start": "January 5, 2022",
     "end": "present",
-    "image": "HT6 banner.png",
+    "image": "HT6 banner 2.jpg",
     "tags": [
-      "design"
+      "leadership"
     ],
     "links": {
       "view": "http://go.yuxiqin.ca/ht6"
     },
     "description": {
-      "markdown": "**[Hack The 6ix](https://hackthe6ix.com/)** is Toronto's largest student-run and non-profit summer hackathon.\n\nAs a **UI/UX Design Executive**, I performed competitive analysis research and user case studies to optimize site experience for hackers, mentors, and sponsors alike. Using Figma, I conceptualized low to high fidelity user workflows alongside design professionals and team members.\n\nThroughout the onboarding website and user dashboard redesign process, we collaborated with graphic, web development, and marketing teams to implement a thorough brand identity and prepare design handoffs for ease of use and implementation."
+      "markdown": "**[Hack The 6ix](https://hackthe6ix.com/)** (Ht6) is the largest summer student-run, not-for-profit hackathon now in its eighth iteration, based in Toronto. We take pride in the diversity and talent of our hackers, who help us become a key player in the Toronto tech ecosystem.\n\nAs **Design Co-Director**, I coordinated a team of 5 organizers to deliver the Ht6 2023 visual direction, website, hacker dashboard, and business development sponsorship package across 8 months in biweekly sprints.\n\nAs a former **UI/UX Design Executive**, I performed competitive analysis research and user case studies to optimize site experience for hackers, mentors, and sponsors alike. Using Figma, I conceptualized low to high fidelity user workflows alongside design professionals, collaborating with team members to develop a cohesive brand image. Throughout the website onboarding and user dashboard redesign process, we worked with graphic, web development, and marketing teams to implement a thorough brand identity, preparing design handoffs for ease of use and implementation.\n\n*Hack the 6ix 2022 empowered **600+ hackers** to create **90+ projects** in the span of a weekend.*",
+      "image": "ht622_team2.jpg"
     }
   },
-
   {
     "name": "McMaster University",
     "tagline": "Library Assistant",
@@ -415,7 +423,6 @@
       "markdown": "As a Library Assistant at the **McMaster University Lyons New Media Center**, I helped process **1k+ 3D prints** while completing regular machine maintenance. Through this, I optimized and **reduced 3D printing times by 35%** using Cura Ultimaker, increasing product output and patron satisfaction, especially during high-volume terms. When working with professional filming equipment for patron rentals, I underwent procedural and diligent maintenance to ensure high cleaning and operational standards.\n\nIn creating media projects using **Adobe Creative Cloud** software, I improved community engagement by 340% through creative social media campaigns, workshop promotion, and equipment rentals."
     }
   },
-
   {
     "name": "McMaster GDSC",
     "tagline": "Web Developer",
@@ -425,7 +432,7 @@
     "end": "April 29, 2022",
     "image": "GDSC banner.png",
     "tags": [
-      "web-dev"
+      "webdev"
     ],
     "links": {
       "view": "http://go.yuxiqin.ca/mcmasterdsc"
@@ -434,7 +441,6 @@
       "markdown": "As a web developer for the **McMaster Google Developers Student Club**, I performed light website maintenance using **React, Tailwind.css, and Gatsby** to regularly update content and stylization. I also researched methods to develop a storefront from scratch by reviewing old code and Google Cloud documentation."
     }
   },
-
   {
     "name": "7 Week Challenge x MasseyHacks",
     "tagline": "Co-Founder + Co-Director",
@@ -443,7 +449,10 @@
     "start": "October 9, 2020",
     "end": "August 31, 2021",
     "image": "7WC x MH7.png",
-    "tags": ["design", "admin"],
+    "tags": [
+      "design",
+      "leadership"
+    ],
     "links": {
       "view": "https://7wc.vmcs.club",
       "VMCSC": "https://vmcs.club",
@@ -465,7 +474,9 @@
       "insta": "https://go.yuxiqin.ca/ehc-insta",
       "book": "https://go.yuxiqin.ca/ehc-book"
     },
-    "tags": ["design"],
+    "tags": [
+      "design"
+    ],
     "image": "EHC banner.png",
     "description": {
       "markdown": "***Eye Hope Canada (EHC)*** *is a student-led, non-profit organization dedicated to the fight against childhood eye cancer and being a reliable source for relevant information, updates, and opportunities within the healthcare community.*\n\nAs a social media creator, I used Canva to create engaging content for an audience of 1k+ followers. I researched industry related topics and developed original graphic designs for promotional posts.\n\nI contributed to Eye Hope Canada’s book, “Resilience: Stories of Cancer Survivorship” by interviewing cancer survivors to create personal and unique artworks to transcribe and share their experiences. \n"
@@ -481,7 +492,9 @@
     "links": {
       "view": "https://mh6.masseyhacks.ca"
     },
-    "tags": ["admin"],
+    "tags": [
+      "leadership"
+    ],
     "image": "MH6 banner.png",
     "description": {
       "markdown": "***MasseyHacks*** *is Canada’s oldest and largest high school hackathon, where over 200 students from across the world come together to learn and create. Through mentors, activities, workshops, and tailored learning streams, this 24-hour virtual event opens the door to students to the world of computer science and technology.*\n\nAs the Head of Funding, I led a team of 2 students in approaching and contacting local, national, and international organizations to secure **over $18,000 in sponsorships, grants, and prizes.** I communicated directly with 15+ sponsors and partners to process sponsorship details both pre and post-event. \n\nI coordinated and designed an event category dedicated to innovating solutions related to COVID-19, and acted as a moderator during the event, working with workshop hosts to ensure a smooth workshop experience for attendees.\n"
@@ -497,7 +510,9 @@
     "links": {
       "view": "https://go.yuxiqin.ca/frc-bluealliance"
     },
-    "tags": ["admin"],
+    "tags": [
+      "leadership"
+    ],
     "image": "FRC banner.png",
     "description": {
       "markdown": "***FIRST Robotics Competition (FRC)*** *is an international competition in which students are challenged to design, build, and compete with industrial-level robots according to an annual game theme. A single strategic play can be the determining factor for success.*\n\nAs **Strategy Captain** of FRC 4903,  I led a team of **over 40 high school students** in collecting scouting data during real-time robotics competitions. I organized and developed scouting training materials for all 80 team members, and used **Tableau** to perform professional data-analysis, formulating game strategies at regional, provincial, and international events. \n\nIn addition to these responsibilities, I helped secure **over $6,000 in grants** from industry-level sponsors and helped develop a comprehensive business plan that won my team the **Entrepreneurship Award** (sponsored by Kleiner Perkins Caufield and Byers) at the regional level against 40 teams.",
@@ -515,26 +530,26 @@
     "links": {
       "view": "https://codereach.ca"
     },
-    "tags": ["python"],
+    "tags": [
+      "python"
+    ],
     "image": "CR banner.png",
     "description": {
       "markdown": "***CodeReach*** *is an educational program that introduces elementary school students to high-school level computer science while developing life-long skills such as critical thinking and self-regulation.*\n\nI assisted in teaching 50+ elementary school students Python, a beginner-friendly programming language along with the Pygame module and taught them how to troubleshoot and improve overall coding efficiency. I also encouraged students to make connections between computer science, mathematics, and real life.\n"
     }
   },
-
   {
     "name": "STEM Day",
     "tagline": "Workshop Host",
     "projID": "stem2018-exp",
     "section": "experience",
-    "start" : "November 23, 2018",
+    "start": "November 23, 2018",
     "end": "November 23, 2018",
     "links": {},
-    "tags" : [],
+    "tags": [],
     "image": "SD banner.png",
     "description": {
       "markdown": "***STEM Day*** *is an annual and free event where elementary school students experience a day of engineering, ranging from mechanical and electrical design workshops to robot demonstrations. This one-day event demonstrates to students the countless opportunities available to them in the STEM industry.*\n\nAs a workshop host, I introduced students to Computer-Aided Design through interactive presentations and activities. I also assisted mentors and workshop hosts with technical support and troubleshooting throughout the event.\n"
     }
   }
-
 ]

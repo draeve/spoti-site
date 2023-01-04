@@ -50,11 +50,13 @@ function Modal(props: { image: string; section: string; name: string; tagline: s
     } else if (dayDiff <= 31 && startMo == endMo){ //if it was a <1 month project/exp
         timeline = startMo;
         duration = "  •  1 mo"
-    } else if (monthDiff >= 12){
+    } else if (monthDiff > 12){
         var years = Math.floor(monthDiff/12),
             months = monthDiff%12;
-        duration = "  •  " + years + " yr " +  months +" mo"
-
+        duration = "  •  " + years + " yr " +  months +" mo";
+    } else if (monthDiff == 12){
+        var years = Math.floor(monthDiff/12);
+        duration = "  •  " + years + " yr ";
     }
 
     return (

@@ -17,29 +17,33 @@ Everything is loaded dynamically from a JSON resource file into React components
     "end": "Month Day, Year",
     "links": {
         "view": "https://yuxiqin.ca",
-        "key": "https://yuxiqin.ca"  
+        "key": "https://yuxiqin.ca"
     },
-    "tags": ["design", "python", "web-dev", "hardware"],
-    "image": "cover.png",
+    "tags": ["design", "python", "webdev", "hardware", "leadership", "cad"],
+    "image": "banner.png",
     "description": {
         "markdown": "#Lorem Ipsum text in markdown form",
         "video": "id",
         "image": "example.png",
+        "3d-embed": "https://sketchfab.com/models/xxx",
+        "pdf-embed": "https://files.yuxiqin.ca/file.pdf"
         }
     }
 }
 ```
 
 ###### name
-Keep this under 40 characters.
+Keep this under 40 characters. (Aesthetic purposes)
 
 ###### tagline
-Keep this one under 50 characters.
+Keep this one under 50 characters. (Aesthetic purposes)
 
 ###### start / end
-This is a required date format - it's not case-sensitive, but the JSON looks neater with proper capitalization, no? Yes the comma is necessary. Ex. January 1, 2000
+This is a required date format - it's not case-sensitive, but the JSON looks neater with proper capitalization, no? Yes the comma is necessary. _Ex. January 1, 2000_
 
-The duration of the project/experience is automatically calculated, and creates a condensed version in the Modal itself. Ex. Jan 2000 - Dec 2000
+The duration of the project/experience is automatically calculated, and creates a condensed version in the Modal itself. _Ex. Jan 2000 - Dec 2000_
+
+Duration: Automatically reduces it to # of years if 0 months. If entered 'present', it will auto-populate the text with "Present" and dynamically update the duration of the experience/project according to start date. _Ex. Jan 2022 - Present • 1 yr_ 
 
 ###### section
 This is case-sensitive at the moment. This has to be an actual section being loaded using a Topic component, so it can't just be `<section id="xyz"/>`. 

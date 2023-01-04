@@ -37,7 +37,7 @@ function Description(props: { type: any; content: any; }){
                 <iframe
                     src={content}
                     className="embed-model"
-                    title="1P13 P1 - Wind Turbine Bonus"
+                    title="3D Embed"
                     allow="autoplay; fullscreen; xr-spatial-tracking"
                 />
 

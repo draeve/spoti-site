@@ -19,7 +19,6 @@ body > * {
 .modal-container {
     color: #F2F2F2;
     text-align: left;
-
 }
 
 .modal-container .tags {
@@ -61,6 +60,10 @@ body > * {
 
 .section-text, .name-tagline-wrapper, .timeline, .topic-links, .content-description, .tags{
     padding-top: 20px;
+}
+
+.content-description *{
+    color: #F2F2F2;
 }
 
 .section-text{
