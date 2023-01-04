@@ -62,7 +62,7 @@ body > * {
     padding-top: 20px;
 }
 
-.content-description *{
+.content-description pep{
     color: #F2F2F2;
 }
 
@@ -131,7 +131,7 @@ body > * {
 @media screen and (min-width: 576px) {
     .swal2-content{
         -webkit-appearance: none;
-        padding: 0;
+        padding: 0 !important;
     }
 
     .modal-container {
