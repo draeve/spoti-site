@@ -71,10 +71,9 @@ p {
 
 .resume-btn-holder {
     -webkit-appearance: none;
-    display: flex;
     justify-content: flex-start;
     align-items: center;
-
+    display: flex;
     min-width: 200px;
     padding: 0;
 }
@@ -94,7 +93,7 @@ p {
 
 @media screen and (min-width: 576px) {
     .row {
-        padding-bottom: 30px;
+        padding-bottom: 20px;
         display: flex;
     }
 
@@ -127,6 +126,7 @@ p {
 
     .resume-btn-holder{
         justify-content: center;
+        display: block;
     }
 
     .role{
@@ -144,6 +144,9 @@ p {
     .socials-holder {
         transform: translateX(-10px);
         text-align: left;
+
+        display: flex;
+        align-items: center;
     }
 
     .copyright-text{

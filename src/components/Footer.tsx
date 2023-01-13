@@ -42,7 +42,7 @@ function Footer() {
                 </div>
             </div>
             <div className="resume-copyright-wrapper">
-                <Resume />
+                <Resume text="resume" link="https://go.yuxiqin.ca/resume" class="resume-btn"/>
                 <p className="copyright-text">
                     <br/>
                     Handmade with React and 🤍

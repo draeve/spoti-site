@@ -41,12 +41,6 @@ function Socials() {
                 </a>
             </li>
 
-            <li className="social-object fa-stack fa-2x">
-                <a href="https://go.yuxiqin.ca/engineering-portfolio" target="_blank" rel="noopener">
-                    <i className="fa fa-circle fa-stack-2x icon-background"/>
-                    <i className="fas fa-folder-open fa-stack-1x social-icon"/>
-                </a>
-            </li>
         </ul>
     )
 }
