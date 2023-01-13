@@ -26,7 +26,7 @@ function Splash() {
             <div className="row">
                 <div className="col col-sm resume-btn-holder">
                     <Resume text="resume" link="https://go.yuxiqin.ca/resume" class="resume-btn" />
-                    <Resume text="eng portfolio" link="https://go.yuxiqin.ca/engineering-portfolio" class="portfolio-btn"/>
+                    <Resume text="portfolio" link="https://go.yuxiqin.ca/engineering-portfolio" class="portfolio-btn"/>
 
                 </div>
                 <div className="col col-md socials-holder">
