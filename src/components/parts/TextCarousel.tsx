@@ -16,7 +16,7 @@ function TextCarousel() {
                     strings: ["She/They","Engineering Student", "Web Developer", "UI/UX Designer", "Hackathon Organizer", "Hobbyist"],
                     autoStart: true,
                     loop: true,
-                    delay: 100,
+                    delay: 120,
                     deleteSpeed: 70,
                 }}
             />

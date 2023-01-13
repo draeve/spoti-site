@@ -28,11 +28,15 @@ function Footer() {
                         </li>
 
                         <li>
+                            <a href="#highlights">highlights</a>
+                        </li>
+
+                        <li>
                             <a href="#experience">experience</a>
                         </li>
 
                         <li>
-                            <a href="#project">top projects</a>
+                            <a href="#project">projects</a>
                         </li>
                     </ul>
                 </div>
