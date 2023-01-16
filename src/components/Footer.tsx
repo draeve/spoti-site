@@ -17,7 +17,7 @@ function Footer() {
             <div className="contact-nav-wrapper row">
                 <div className="contact col col-6">
                     <div className="email-link">
-                        <a href="mailto:contact@yuxiqin.ca">contact@yuxiqin.ca</a>
+                        <a href="mailto:hello@yuxiqin.ca">hello@yuxiqin.ca</a>
                     </div>
                     <Socials />
                 </div>
