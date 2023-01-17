@@ -367,6 +367,38 @@
       "markdown": "This is a “Don’t Starve Together” themed paint program created using Python and the Pygame module, complete with 170+ unique stamps, 15+ backgrounds, and full music playback capability!\n\n*Developed for my ICS3U midterm project over the course of 2 months.*\n"
     }
   },
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  {
+    "name": "IEEE McMaster",
+    "tagline": "EMBS Executive",
+    "projID": "ieee-exp",
+    "section": "experience",
+    "start": "Jan 1, 2023",
+    "end": "present",
+    "image": "IEEE banner.png",
+    "tags": [
+      "hardware"
+    ],
+    "links": {  },
+    "description": {
+      "markdown": "Smth"
+    }
+  },
+
   {
     "name": "HCA Dance Theatre",
     "tagline": "Web Designer",
