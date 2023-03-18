@@ -380,13 +380,28 @@
 
 
 
-
+  {
+    "name": "Volanté Systems",
+    "tagline": "Incoming Automation Engineer",
+    "projID": "volante-exp",
+    "section": "experience",
+    "start": "May 8, 2023",
+    "end": "August 28, 2023",
+    "image": "VOLANTE banner.png",
+    "tags": [
+      "software"
+    ],
+    "links": {  },
+    "description": {
+      "markdown": "Incoming Automation Engineer @ Volanté Systems in Markham, ON"
+    }
+  },
 
   {
     "name": "IEEE McMaster",
     "tagline": "EMBS Executive",
     "projID": "ieee-exp",
-    "section": "experience",
+    "section": "experiences",
     "start": "Jan 1, 2023",
     "end": "present",
     "image": "IEEE banner.png",
@@ -395,7 +410,7 @@
     ],
     "links": {  },
     "description": {
-      "markdown": "Smth"
+      "markdown": ""
     }
   },
 
