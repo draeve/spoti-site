@@ -398,23 +398,6 @@
   },
 
   {
-    "name": "IEEE McMaster",
-    "tagline": "EMBS Executive",
-    "projID": "ieee-exp",
-    "section": "experiences",
-    "start": "Jan 1, 2023",
-    "end": "present",
-    "image": "IEEE banner.png",
-    "tags": [
-      "hardware"
-    ],
-    "links": {  },
-    "description": {
-      "markdown": ""
-    }
-  },
-
-  {
     "name": "HCA Dance Theatre",
     "tagline": "Web Designer",
     "projID": "hcadt-exp",
