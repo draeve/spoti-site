@@ -1,4 +1,25 @@
 [
+
+  {
+    "name": "ESCAN360",
+    "tagline": "Embedded Spatial Capture and Analysis Nexus 360",
+    "projID": "escan360",
+    "section": "project",
+    "start": "January 14, 2023",
+    "end": "April 17, 2023",
+    "tags": [
+      "hardware",
+      "C/C++"
+    ],
+    "image": "ESCAN banner.png",
+    "links": {
+      "view": "http://go.yuxiqin.ca/escan360-datasheet"
+    },
+    "description": {
+      "markdown": "Developed for **COMPENG 2DX3**, a Microprocessor Systems Project course, ESCAN360 is an Embedded Spatial Capture and Analysis Nexus 360, designed and built for distance-based data acquisition up to 4 meters within a surrounding area. It includes a rotary mechanism with an attached **[VL53L1X](https://www.pololu.com/product/3415)** ToF sensor to generate 360-degree measurements of the YZ axis, integrating fixed distance samples along the orthogonal X axis.\n\nThis information is communicated to the [**MSP432E401Y**](https://www.ti.com/tool/MSP-EXP432E401Y) microcontroller by I2C, then to a personal computer by UART for compilation and visualization using a custom MATLAB script and cylindrical-to-cartesian conversion.\n\nUnlike commercial Light Detection and Ranging (LIDAR) devices, ESCAN360 is proven to be more compact and cost-effective, making it ideal for indoor navigation and exploration. This device uses the quantification of analog signals, appropriately selected transducers, preconditioned signals, Analog-to-Digital Conversion (ADC), data processing, and communication/control principles to achieve programmable and accurate performance.\n\nThe core components of ESCAN360 involve digital I/O with the microcontroller, stepper motor, and ToF sensor. The experience gained through this project will provide insight into the operation of commercial data acquisition systems, making it directly applicable to future design courses and projects."
+    }
+  },
+
   {
     "name": "\uD83C\uDFC6 Britafull",
     "tagline": "Finalist @ Hack the North 2022",
