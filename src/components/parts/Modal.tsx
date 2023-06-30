@@ -38,8 +38,8 @@ function Modal(props: { image: string; section: string; name: string; tagline: s
         msDiff = endDate.getTime() - new Date(start).getTime();
         endMo = monthNames[endDate.getMonth()].substring(0,3) + " " + endDate.getFullYear();
     }
-    monthDiff = Math.floor(msDiff / (1000 * 60 * 60 * 24 * 30)); //duration of the project/exp in MONTHS
-    dayDiff = Math.floor(msDiff / (1000 * 60 * 60 * 24)); // duration of the project/exp in days
+    monthDiff = Math.round(msDiff / (1000 * 60 * 60 * 24 * 30)); //duration of the project/exp in MONTHS
+    dayDiff = Math.round(msDiff / (1000 * 60 * 60 * 24)); // duration of the project/exp in days
 
     timeline = startMo + " - " + endMo;
     duration =  "  •  " + monthDiff + " mo";
@@ -47,14 +47,14 @@ function Modal(props: { image: string; section: string; name: string; tagline: s
     if (dayDiff <= 4){ //if it was a weekend project/exp
         timeline = startMo;
         duration = "  •  1 weekend"
-    } else if (dayDiff <= 31 && startMo == endMo){ //if it was a <1 month project/exp
+    } else if (dayDiff <= 30){ //if it was a <1 month project/exp
         timeline = startMo;
-        duration = "  •  1 mo"
+        duration = "  •  <1 mo"
     } else if (monthDiff > 12){
         var years = Math.floor(monthDiff/12),
             months = monthDiff%12;
         duration = "  •  " + years + " yr " +  months +" mo";
-    } else if (monthDiff == 12){
+    } else if (monthDiff === 12){
         var years = Math.floor(monthDiff/12);
         duration = "  •  " + years + " yr ";
     }

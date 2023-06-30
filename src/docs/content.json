@@ -400,31 +400,65 @@
 
 
 
-
   {
-    "name": "Volanté Systems",
-    "tagline": "Incoming Automation Engineer",
-    "projID": "volante-exp",
+    "name": "McMaster EcoCAR",
+    "tagline": "Incoming General Member",
+    "projID": "ecocar-exp",
     "section": "experience",
-    "start": "May 8, 2023",
-    "end": "August 28, 2023",
-    "image": "VOLANTE banner.png",
+    "start": "June 1, 2023",
+    "end": "present",
+    "image": "ECOCAR banner.png",
     "tags": [
-      "software"
+      "hardware", "software"
     ],
     "links": {  },
     "description": {
-      "markdown": "Incoming Automation Engineer @ Volanté Systems in Markham, ON"
+      "markdown": "Incoming **Propulsion Controls and Modelling (PCM) / Connected and Automated Vehicle (CAV)** general member. \n\n Come back later for updates!"
+    }
+  },
+
+
+  {
+    "name": "Volanté Systems",
+    "tagline": "Automation Engineer (Co-op)",
+    "projID": "volante",
+    "section": "experience",
+    "start": "May 8, 2023",
+    "end": "August 25, 2023",
+    "image": "VOLANTE banner.png",
+    "tags": [
+      "software", "java"
+    ],
+    "links": {  },
+    "description": {
+      "markdown": "As an **Automation Engineer (Co-op)** at Volanté Systems, I used **Java** to develop automated test processes with a **Cucumber-Spring** integrated framework and **REST assured libraries**. Thorough understanding of Volante's product requirements and existing codebase allowed me to demonstrate an exploratory mindset when writing integration and end-to-end (E2E) tests for quality assurance.\n\nThis opportunity allowed me to learn and participate in industry-standard **Agile ceremonies**, including daily stand-ups, refinement, planning, and retrospective sessions. By using project and code management tools such as **Jira** and **Bitbucket**, I applied theoretical knowledge gained in courses to real-world solutions. When collaborating with other Dev teams for a release, I quickly acclimated myself with a new product to identify and report product quality issues through Jira."
+    }
+  },
+
+  {
+    "name": "IEEE McMaster",
+    "tagline": "EMBS Executive",
+    "projID": "ieee-embs",
+    "section": "experience",
+    "start": "October 5, 2022",
+    "end": "May 1, 2023",
+    "image": "IEEE banner.png",
+    "tags": [
+      "hardware"
+    ],
+    "links": { },
+    "description": {
+      "markdown": "As an **IEEE Engineering in Medicine & Biology Society (EMBS)** Executive, I helped organize workshops outlining electromyography (EMG) powered Wii Remotes using **OpenBCI** and **Arduino**. To connect the local biomedical engineering community, we reached out to McMaster Alumni and current iBiomed students for a roundtable session, where industry leaders were given the opportunity to interact with passionate engineering students.\n\nIn my time as an **EMBS Secretary**, I took detailed notes of biweekly meetings where I worked alongside a **team of 12 dedicated students** to develop engaging workshops and networking events."
     }
   },
 
   {
     "name": "HCA Dance Theatre",
-    "tagline": "Web Designer",
+    "tagline": "Web Designer (Co-op)",
     "projID": "hcadt-exp",
     "section": "experience",
     "start": "May 16, 2022",
-    "end": "present",
+    "end": "May 1, 2023",
     "image": "HCA banner.png",
     "tags": [
       "design",
@@ -438,8 +472,8 @@
     }
   },
   {
-    "name": "Hack the 6ix",
-    "tagline": "Design Co-Director (Prev. UI/UX Exec.)",
+    "name": "Hack The 6ix",
+    "tagline": "Design Co-Director",
     "projID": "ht6-exp",
     "section": "highlights",
     "start": "January 5, 2022",
@@ -452,7 +486,7 @@
       "view": "http://go.yuxiqin.ca/ht6"
     },
     "description": {
-      "markdown": "**[Hack The 6ix](https://hackthe6ix.com/)** (Ht6) is the largest summer student-run, not-for-profit hackathon now in its eighth iteration, based in Toronto. We take pride in the diversity and talent of our hackers, who help us become a key player in the Toronto tech ecosystem.\n\nAs **Design Co-Director**, I coordinated a team of 5 organizers to deliver the Ht6 2023 visual direction, website, hacker dashboard, and business development sponsorship package across 8 months in biweekly sprints.\n\nAs a former **UI/UX Design Executive**, I performed competitive analysis research and user case studies to optimize site experience for hackers, mentors, and sponsors alike. Using Figma, I conceptualized low to high fidelity user workflows alongside design professionals, collaborating with team members to develop a cohesive brand image. Throughout the website onboarding and user dashboard redesign process, we worked with graphic, web development, and marketing teams to implement a thorough brand identity, preparing design handoffs for ease of use and implementation.\n\n*Hack the 6ix 2022 empowered **600+ hackers** to create **90+ projects** in the span of a weekend.*",
+      "markdown": "**[Hack the 6ix](https://hackthe6ix.com/)** (Ht6) is the largest summer student-run, not-for-profit hackathon now in its eighth iteration, based in Toronto. We take pride in the diversity and talent of our hackers, who help us become a key player in the Toronto tech ecosystem.\n\nAs **Design Co-Director**, I coordinated a team of 5 organizers to deliver the Ht6 2023 visual direction, website, hacker dashboard, and business development sponsorship package across 8 months in biweekly sprints.\n\nAs a former **UI/UX Design Executive**, I performed competitive analysis research and user case studies to optimize site experience for hackers, mentors, and sponsors alike. Using Figma, I conceptualized low to high fidelity user workflows alongside design professionals, collaborating with team members to develop a cohesive brand image. Throughout the website onboarding and user dashboard redesign process, we worked with graphic, web development, and marketing teams to implement a thorough brand identity, preparing design handoffs for ease of use and implementation.\n\n*Hack the 6ix 2022 empowered **600+ hackers** to create **90+ projects** in the span of a weekend.*",
       "image": "ht622_team.jpg"
     }
   },
@@ -474,6 +508,7 @@
       "markdown": "As a Library Assistant at the **McMaster University Lyons New Media Center**, I helped process **1k+ 3D prints** while completing regular machine maintenance. Through this, I optimized and **reduced 3D printing times by 35%** using Cura Ultimaker, increasing product output and patron satisfaction, especially during high-volume terms. When working with professional filming equipment for patron rentals, I underwent procedural and diligent maintenance to ensure high cleaning and operational standards.\n\nIn creating media projects using **Adobe Creative Cloud** software, I improved community engagement by 340% through creative social media campaigns, workshop promotion, and equipment rentals."
     }
   },
+
   {
     "name": "McMaster GDSC",
     "tagline": "Web Developer",
@@ -533,6 +568,7 @@
       "markdown": "***Eye Hope Canada (EHC)*** *is a student-led, non-profit organization dedicated to the fight against childhood eye cancer and being a reliable source for relevant information, updates, and opportunities within the healthcare community.*\n\nAs a social media creator, I used Canva to create engaging content for an audience of 1k+ followers. I researched industry related topics and developed original graphic designs for promotional posts.\n\nI contributed to Eye Hope Canada’s book, “Resilience: Stories of Cancer Survivorship” by interviewing cancer survivors to create personal and unique artworks to transcribe and share their experiences. \n"
     }
   },
+
   {
     "name": "MasseyHacks VI",
     "tagline": "Head of Funding",
