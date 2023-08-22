@@ -7,35 +7,28 @@ function Socials() {
     return (
         <ul className="socials">
             <li className="social-object fa-stack fa-2x">
-                <a href="https://go.yuxiqin.ca/linkedin" target="_blank" rel="noopener">
+                <a href="https://go.yuxiqin.ca/linkedin" rel="noopener noreferrer">
                     <i className="fa fa-circle fa-stack-2x icon-background"/>
                     <i className="fab fa-linkedin-in fa-stack-1x social-icon"/>
                 </a>
             </li>
 
             <li className="social-object fa-stack fa-2x">
-                <a href="https://go.yuxiqin.ca/github" target="_blank" rel="noopener">
+                <a href="https://go.yuxiqin.ca/github" rel="noopener noreferrer">
                     <i className="fa fa-circle fa-stack-2x icon-background"/>
                     <i className="fab fa-github fa-stack-1x social-icon"/>
                 </a>
             </li>
 
             <li className="social-object fa-stack fa-2x">
-                <a href="https://go.yuxiqin.ca/instagram" target="_blank" rel="noopener">
+                <a href="https://go.yuxiqin.ca/instagram" rel="noopener noreferrer">
                     <i className="fa fa-circle fa-stack-2x icon-background"/>
                     <i className="fab fa-instagram fa-stack-1x social-icon"/>
                 </a>
             </li>
 
-            {/*<li className="social-object fa-stack fa-2x">*/}
-            {/*    <a href="https://go.yuxiqin.ca/twitter" target="_blank" rel="noopener">*/}
-            {/*        <i className="fa fa-circle fa-stack-2x icon-background"/>*/}
-            {/*        <i className="fab fa-twitter  fa-stack-1x social-icon"/>*/}
-            {/*    </a>*/}
-            {/*</li>*/}
-
             <li className="social-object fa-stack fa-2x">
-                <a href="mailto:hello@yuxiqin.ca" target="_blank" rel="noopener">
+                <a href="mailto:hello@yuxiqin.ca" rel="noopener noreferrer">
                     <i className="fa fa-circle fa-stack-2x icon-background"/>
                     <i className="fas fa-envelope fa-stack-1x social-icon"/>
                 </a>
