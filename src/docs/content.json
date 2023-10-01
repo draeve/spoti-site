@@ -1,4 +1,25 @@
 [
+  {
+    "name": "DishNomo",
+    "tagline": "Camera-Vision Powered Dish Monitoring System",
+    "projID": "dishnomo",
+    "section": "project",
+    "start": "September 15, 2023",
+    "end": "September 19, 2023",
+    "tags": [
+      "hardware",
+      "python"
+    ],
+    "image": "DISHNOMO banner.png",
+    "links": {
+      "view": "http://go.yuxiqin.ca/dishnomo",
+      "github": "http://go.yuxiqin.ca/dishnomo-github"
+    },
+    "description": {
+      "markdown": "At [Hack the North 2023](https://hackthenorth.com), I worked alongside [Fei Xie](http://go.yuxiqin.ca/fei-xie-linkedin) to create **DishNomo**, a dish-monitoring system powered with **image/facial recognition** (OpenCV) and **Arduino** hardware.\n\nInspired by the struggles of the average university roommate experience, we set out to develop a solution that targets one of the largest sources of frustration - dirty dishes in the sink. We brainstormed ways to address, incentivize, and gamify the dish-washing experience, and settled on a straightforward solution - *if you can't wash 'em, you can't use 'em.*\n\nBy tying facial and image recognition together using two separate camera modules (one for whoever is at the sink, and another to watch the dishes), we kept track of the dishes placed and washed by certain roommates. If any one person leaves more than a preset number of dishes in the sink, then a separate WiFi-enabled servo (using an ESP8266 WiFi board) is triggered and closes the dish cabinet from the inside. This way, the only way to use new dishes is to wash the existing dirty dishes in the sink.\n\nThis hackathon experience allowed me to experiment with OpenCV and its image processing functionality. In the future, we would like to use microcontrollers such as a Jetson Nano, where its computational power would streamline the user experience and allow a larger variety of objects to be recognized. Given more resources, we would utilize components that are optimized for its intended functionality, such as using an RF transmitter/receiver rather than a WiFi module, due to its increased speed, range, and reliability.\n",
+      "image ": "dishnomo_product.png"
+    }
+  },
 
   {
     "name": "ESCAN360",
