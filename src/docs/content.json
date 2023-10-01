@@ -398,26 +398,6 @@
 
 
 
-
-
-  {
-    "name": "McMaster EcoCAR",
-    "tagline": "Incoming General Member",
-    "projID": "ecocar-exp",
-    "section": "experience",
-    "start": "June 1, 2023",
-    "end": "present",
-    "image": "ECOCAR banner.png",
-    "tags": [
-      "hardware", "software"
-    ],
-    "links": {  },
-    "description": {
-      "markdown": "Incoming **Propulsion Controls and Modelling (PCM) / Connected and Automated Vehicle (CAV)** general member. \n\n Come back later for updates!"
-    }
-  },
-
-
   {
     "name": "Volanté Systems",
     "tagline": "Automation Engineer (Co-op)",
