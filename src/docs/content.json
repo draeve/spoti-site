@@ -414,9 +414,22 @@
 
 
 
-
-
-
+  {
+    "name": "McMaster Baja Racing",
+    "tagline": "Data Acquisition Member",
+    "projID": "baja",
+    "section": "experience",
+    "start": "October 20, 2023",
+    "end": "present",
+    "image": "BAJA banner.png",
+    "tags": [
+      "hardware"
+    ],
+    "links": {  },
+    "description": {
+      "markdown": "Stay tuned!"
+    }
+  },
 
 
   {
