@@ -45,7 +45,7 @@
     "name": "\uD83C\uDFC6 Britafull",
     "tagline": "Finalist @ Hack the North 2022",
     "projID": "htn22-britafull",
-    "section": "highlights",
+    "section": "project",
     "start": "September 16, 2022",
     "end": "September 18, 2022",
     "tags": [
@@ -119,7 +119,7 @@
     "name": "\uD83C\uDFC6 Vescue",
     "tagline": "1st Place @ McMaster Designathon 2022",
     "projID": "designathon22-vescue",
-    "section": "highlights",
+    "section": "project",
     "start": "March 4, 2022",
     "end": "March 6, 2022",
     "tags": [
@@ -414,20 +414,40 @@
 
 
 
+
   {
-    "name": "McMaster Baja Racing",
-    "tagline": "Data Acquisition Member",
-    "projID": "baja",
-    "section": "experience",
-    "start": "October 20, 2023",
+    "name": "General Dynamics Land Systems - Canada",
+    "tagline": "Test Engineering Intern",
+    "projID": "gdls",
+    "section": "highlights",
+    "start": "May 1, 2024",
     "end": "present",
-    "image": "BAJA banner.png",
+    "image": "GDLS-C banner.png",
     "tags": [
       "hardware"
     ],
     "links": {  },
     "description": {
       "markdown": "Stay tuned!"
+    }
+  },
+
+
+  {
+    "name": "McMaster Baja Racing",
+    "tagline": "Data Acquisition Co-Captain",
+    "projID": "baja",
+    "section": "highlights",
+    "start": "October 20, 2023",
+    "end": "present",
+    "image": "BAJA banner.png",
+    "tags": [
+      "hardware", "leadership"
+    ],
+    "links": {  },
+    "description": {
+      "markdown": "In my time at McMaster Baja Racing, I specialized in hardware and electrical systems projects to improve sensor reliability and operation.\n\nAs a General Member for Data Acquisition in 2023/2024, I re-designed front suspension travel sensor mounts to best capture shock position during testing and competition. This involved iterative prototyping with SolidWorks, 3D-printing, and sensor calibration using hall effect sensors.\n\nIn preparation for competitions across North America, I soldered and manufactured numerous vehicle sensor components, including but not limited to kill switches, load cell adapter (engine dynamomenter), and brake lights.\n\nStay tuned for updates!",
+      "image": "baja_cali2024.jpg"
     }
   },
 
@@ -500,7 +520,7 @@
       "view": "http://go.yuxiqin.ca/ht6"
     },
     "description": {
-      "markdown": "**[Hack the 6ix](https://hackthe6ix.com/)** (Ht6) is the largest summer student-run, not-for-profit hackathon now in its tenth iteration, based in Toronto. We take pride in the diversity and talent of our hackers, who help us become a key player in the Toronto tech ecosystem.\n\nAs **Design Co-Director**, I coordinated a team of 5 organizers to deliver the Ht6 2023 visual direction, website, hacker dashboard, and business development sponsorship package across 8 months in biweekly sprints.\n\nAs a former **UI/UX Design Executive**, I performed competitive analysis research and user case studies to optimize site experience for hackers, mentors, and sponsors alike. Using Figma, I conceptualized low to high fidelity user workflows alongside design professionals, collaborating with team members to develop a cohesive brand image. Throughout the website onboarding and user dashboard redesign process, we worked with graphic, web development, and marketing teams to implement a thorough brand identity, preparing design handoffs for ease of use and implementation.\n\n*Hack the 6ix 2022 empowered **600+ hackers** to create **90+ projects** in the span of a weekend.*",
+      "markdown": "**[Hack the 6ix](https://hackthe6ix.com/)** (Ht6) is the largest summer student-run, not-for-profit hackathon based in Toronto. We take pride in the diversity and talent of our hackers, who help us become a key player in the Toronto tech ecosystem.\n\nAs **Design Co-Director** in 2022/2023, I coordinated a team of 5 organizers to deliver the Ht6 2023 visual direction, website, hacker dashboard, and business development sponsorship package across 8 months in biweekly sprints.\n\nAs a **UI/UX Design Executive** in 2021/2022, I performed competitive analysis research and user case studies to optimize site experience for hackers, mentors, and sponsors alike. Using Figma, I conceptualized low to high fidelity user workflows alongside design professionals, collaborating with team members to develop a cohesive brand image. Throughout the website onboarding and user dashboard redesign process, we worked with graphic, web development, and marketing teams to implement a thorough brand identity, preparing design handoffs for ease of use and implementation.\n\n*Hack the 6ix 2022 empowered **600+ hackers** to create **90+ projects** in the span of a weekend.*",
       "image": "ht622_team.jpg",
       "image ": "HT6_2023_designteam.jpg"
     }

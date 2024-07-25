@@ -18,8 +18,9 @@ function Splash() {
                 </div>
                 <div className="col col-md profile-descrip">
                     <TextCarousel/>
+
                     <p className="name profile-item">Yuxi Qin</p>
-                    <p className="blurb profile-item">A focused and versatile Computer Engineering student at McMaster University, passionate about engaging in opportunities within the S.T.E.A.M. community. Currently pursuing a career in embedded hardware design.</p>
+                    <p className="blurb profile-item">A focused and versatile Computer Engineering student at McMaster University, passionate about engaging in opportunities within the STEM community. Currently pursuing a career in automotive test engineering.</p>
                 </div>
             </div>
 
