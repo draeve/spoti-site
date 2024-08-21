@@ -93,15 +93,12 @@ function Topic(props: { section: any; header: any}) {
                 )}
             </div>
 
-            <div className="seemore-btn-wrapper seemore-btn">
-                <button onClick={()=>{
-                    toggleIsOn(prevState => !prevState)
-                    console.log('trigger!')
-                    console.log(isOn)
-                }}>
-                    {isOn? "See less": "See more"}</button>
-
-            </div>
+            {/*<div className="seemore-btn-wrapper seemore-btn">*/}
+            {/*    <button onClick={()=>{*/}
+            {/*        toggleIsOn(prevState => !prevState)*/}
+            {/*    }}>*/}
+            {/*        {isOn? "See less": "See more"}</button>*/}
+            {/*</div>*/}
         </section>
 
     )
