@@ -70,7 +70,9 @@
   // Wait for the page to load first
   window.onload = function() {
     var projID = window.location.href.toString().split("#")[1]; //open corresponding project card - popup
-    document.getElementById(projID).click()
+    if(projID != null){
+      document.getElementById(projID).click();
+    }
   }
 </script>
 
