@@ -165,7 +165,9 @@
     "tags": [
       "hardware", "leadership"
     ],
-    "links": {  },
+    "links": {
+      "view": "https://www.notion.so/yuxiqin/DAQ-McMaster-Baja-Racing-151b90971dfd8047bdc0cfdb29c02308"
+    },
     "description": {
       "markdown": "In my time at [**McMaster Baja Racing**](https://www.mcmasterbaja.ca), I specialized in hardware and electrical systems projects to improve sensor reliability and operation. I used **SolidWorks** to prototype sensor mounts, and in-house dataviewer software to analyze test data. \n\nAs a **Data Acquisition General Member** in 2023/2024, I re-designed front suspension travel sensor mounts to best capture shock position during testing and competition. In preparation for competitions across North America, I soldered and manufactured numerous vehicle sensor components, including but not limited to kill switches, load cell adapter (engine dynamomenter), and brake lights.\n\nStay tuned for updates on my role as a **Data Acquisition Co-Captain**!",
       "image": "baja_cali2024.jpg"
