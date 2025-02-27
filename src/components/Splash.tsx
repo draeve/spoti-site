@@ -20,7 +20,7 @@ function Splash() {
                     <TextCarousel/>
 
                     <p className="name profile-item">Yuxi Qin</p>
-                    <p className="blurb profile-item">A focused and versatile Computer Engineering student at McMaster University, passionate about engaging in opportunities within the STEM community. Currently pursuing a career in automotive test engineering.</p>
+                    <p className="blurb profile-item">A focused and versatile Computer Engineering student at McMaster University, passionate about engaging in opportunities within the STEM community. Currently pursuing a career in vehicle test engineering.</p>
                 </div>
             </div>
 
