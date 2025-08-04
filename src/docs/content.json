@@ -1,146 +1,29 @@
 [
-  {
-    "name": "DishNomo",
-    "tagline": "Camera-Vision Dish Monitoring",
-    "projID": "dishnomo",
-    "section": "project",
-    "start": "September 15, 2023",
-    "end": "September 19, 2023",
-    "tags": [
-      "hardware",
-      "python"
-    ],
-    "image": "DISHNOMO banner.png",
-    "links": {
-      "view": "http://go.yuxiqin.ca/dishnomo-dev",
-      "github": "https://github.com/draeve/dishnomo"
-    },
-    "description": {
-      "markdown": "At [Hack the North 2023](https://hackthenorth.com), I worked alongside [Fei Xie](http://go.yuxiqin.ca/fei-xie-linkedin) to create **DishNomo**, a dish-monitoring system powered with **image/facial recognition** (OpenCV) and **Arduino** hardware.\n\nInspired by the struggles of the average university roommate experience, we set out to develop a solution that targets one of the largest sources of frustration - dirty dishes in the sink. We brainstormed ways to address, incentivize, and gamify the dish-washing experience, and settled on a straightforward solution - *if you can't wash 'em, you can't use 'em.*\n\nBy tying facial and image recognition together using two separate camera modules (one for whoever is at the sink, and another to watch the dishes), we kept track of the dishes placed and washed by certain roommates. If any one person leaves more than a preset number of dishes in the sink, then a separate WiFi-enabled servo (using an ESP8266 WiFi board) is triggered and closes the dish cabinet from the inside. This way, the only way to use new dishes is to wash the existing dirty dishes in the sink.\n\nThis hackathon experience allowed me to experiment with OpenCV and its image processing functionality. In the future, we would like to use microcontrollers such as a Jetson Nano, where its computational power would streamline the user experience and allow a larger variety of objects to be recognized. Given more resources, we would utilize components that are optimized for its intended functionality, such as using an RF transmitter/receiver rather than a WiFi module, due to its increased speed, range, and reliability.\n",
-      "image ": "dishnomo_product.png"
-    }
-  },
+
 
   {
-    "name": "ESCAN360",
-    "tagline": "LiDAR-Enabled Spatial Mapping",
-    "projID": "escan360",
-    "section": "project",
-    "start": "January 14, 2023",
-    "end": "April 17, 2023",
+    "name": "Geotab",
+    "tagline": "Vehicle Firmware Engineer",
+    "projID": "geotab",
+    "section": "experience",
+    "start": "May 1, 2025",
+    "end": "present",
+    "image": "GEOTAB banner.jpg",
     "tags": [
       "hardware",
       "C/C++"
     ],
-    "image": "ESCAN banner.png",
-    "links": {
-      "view": "http://go.yuxiqin.ca/escan360-datasheet"
-    },
+    "links": {  },
     "description": {
-      "markdown": "Developed for **COMPENG 2DX3**, a Microprocessor Systems Project course, ESCAN360 is an Embedded Spatial Capture and Analysis Nexus 360, designed and built for distance-based data acquisition up to 4 meters within a surrounding area. It includes a rotary mechanism with an attached **[VL53L1X](https://www.pololu.com/product/3415)** ToF sensor to generate 360-degree measurements of the YZ axis, integrating fixed distance samples along the orthogonal X axis.\n\nThis information is communicated to the [**MSP432E401Y**](https://www.ti.com/tool/MSP-EXP432E401Y) microcontroller by I2C, then to a personal computer by UART for compilation and visualization using a custom MATLAB script and cylindrical-to-cartesian conversion.\n\nUnlike commercial Light Detection and Ranging (LiDAR) devices, ESCAN360 is proven to be more compact and cost-effective, making it ideal for indoor navigation and exploration. This device uses the quantification of analog signals, appropriately selected transducers, preconditioned signals, Analog-to-Digital Conversion (ADC), data processing, and communication/control principles to achieve programmable and accurate performance.\n\nThe core components of ESCAN360 involve digital I/O with the microcontroller, stepper motor, and ToF sensor. The experience gained through this project will provide insight into the operation of commercial data acquisition systems, making it directly applicable to future design courses and projects."
+      "markdown": "As a **Vehicle Data Firmware Embedded Engineer** at [**Geotab**](https://www.geotab.com/), I use **C/C++** to write unit and integration tests for the GO device. This involves system-level testing in both real and simulated vehicles using custom tooling, with a focus in signal migration for process automation."
     }
   },
 
   {
-    "name": "\uD83C\uDFC6 Britafull",
-    "tagline": "Finalist @ Hack the North 2022",
-    "projID": "htn22-britafull",
-    "section": "project",
-    "start": "September 16, 2022",
-    "end": "September 18, 2022",
-    "tags": [
-      "hardware",
-      "python"
-    ],
-    "image": "HTN22 banner.jpg",
-    "links": {
-      "view": "http://go.yuxiqin.ca/htn22-demo",
-      "github": "http://go.yuxiqin.ca/britafull-github",
-      "devpost": "http://go.yuxiqin.ca/htn22-devpost",
-      "feature": "http://go.yuxiqin.ca/htn22-communitech-feature"
-    },
-    "description": {
-      "markdown": "***“The biggest cheers went to a karaoke app and to a cheeky device called the “Britafull,” a sensor that scolds roommates who neglect to refill a shared water jug.”***  [**— Communitech**](http://go.yuxiqin.ca/htn22-communitech-highlight)",
-      "video": "jJyzhVwLqvY",
-      "markdown ": "At [Hack the North](https://hackthenorth.com), Canada’s largest hackathon, I was given the opportunity to work with [Lydia Farag](http://go.yuxiqin.ca/lydiafarag-linkedin), [Kailin Chu](http://go.yuxiqin.ca/kailinchu-linkedin), and [Anna Yang](http://go.yuxiqin.ca/annayang-linkedin) to create Britafull, a **Finalist (Top 12)** winning project among 1000+ participants. \n\n **Britafull** is a *sensor system solution that reminds your housemate to refill the Brita so you don’t have to*. It detects when a water container is returned empty after usage, which activates a speaker to remind them to refill it. If they fail to do so within a short timeframe, a message is sent to the group chat and written in stone.",
-      "image": "htn22_communitech.jpg",
-      "markdown  ": "This process is performed using a **force sensing resistor (FSR)** that detects applied changes in force, pressure, or mechanical stress. This analog data is passed to an **Arduino**, then converted and sent as a digital signal to our **Raspberry Pi 4**. We developed **Python** functions to check and compare the current weight against previous data and using **Twilio**’s communication API to send an SMS message to a set of contacts if the water container remains unfilled. \n\n When working with the FSRs to obtain the weight, we found that results often fluctuated as both the water and sensor settled. To work with this, we gathered data across three seconds in 500ms intervals to give us a reliable set of data points, which we cleaned up with the **numpy** library (removing outliers with standard deviation) for increased accuracy. \n\n Lastly, in our pursuit of ensuring nonconfrontational hydration for all, we created a product mock-up of Britafull to maximize utility within household routines (seen below). \n\n Modern problems require modern solutions, and here at Britafull, we know how to get results.",
-      "image ": "htn22_product.png"
-    }
-  },
-  {
-    "name": "MRCH",
-    "tagline": "Mini RC Hovercraft",
-    "projID": "personal-mrch",
-    "section": "project",
-    "start": "June 14, 2022",
-    "end": "July 19, 2022",
-    "tags": [
-      "hardware",
-      "cad"
-    ],
-    "image": "MRCH banner.png",
-    "links": {
-    },
-    "description": {
-      "markdown": "**MRCH** is a **Mini Remote-Controlled Hovercraft** I created to practice my product design, CAD, and manufacturing skills. Inspired by a viral TikTok detailing University of British Columbia’s second year Mechanical Engineering final project, I sought out to create my own. \n\n I started by conducting research on the evolution of modern hovercraft designs. When I understood the general functionality and component makeup of a hovercraft, I referenced online resources to design one according to personal size, cost, and weight constraints. I designed, simulated, and assembled everything in **Autodesk Invento**r before using **Ultimaker Cura** to prepare it for 3D-printing on my **Ender 3 Pro.** \n\n MRCH was created using two brushless DC motors, two brushless electric speed controllers (ESC), a LiPo battery, a Flysky GT5 RC controller, and an assortment of small hardware. To prevent excessive connective wear and improve power control, I soldered a toggle switch to the ESCs, which doubles to ensure stable electrical connection throughout the device. \n\n The hovercraft has three primary methods of movement - lift, thrust, and steer. Lift and thrust are accomplished with custom-printed propellers attached to the aforementioned DC motors. While the lift component is mounted directly in the center (directed downwards), thrust is a separate element mounted on the back of the body (directed backwards), with a rudder attached to it to steer. \n\nAlthough the concept appeared simple at its core, I had to overcome numerous unforeseen technical difficulties such as explosive ESCs, printer malfunctions, screw misalignment, and lack of hardware documentation, just to name a few. No amount of planning could account for the unforeseen. In the end, I’m proud to have created a functional prototype of a miniature hovercraft."
-    }
-  },
-  {
-    "name": "Grappler",
-    "tagline": "COREXY-Enabled Gaming Claw",
-    "projID": "grappler-1p13",
-    "section": "project",
-    "start": "March 2, 2022",
-    "end": "April 11, 2022",
-    "tags": [
-      "hardware",
-      "python"
-    ],
-    "image": "P4_banner.png",
-    "links": {
-      "view": "http://go.yuxiqin.ca/1p13-p4-yt",
-      "github": "http://go.yuxiqin.ca/1p13-p4-github",
-      "notion": "http://go.yuxiqin.ca/1p13-p4-notion",
-      "imgur": "http://go.yuxiqin.ca/1p13-p4-imgur"
-    },
-    "description": {
-      "video": "uwe9A0Sw2DQ",
-      "markdown": "As part of the McMaster Engineering 1P13 course, The Grappler was developed for a product design case study meant to improve a client’s quality of life, whose hypermobile Ehlers-Danlos syndrome weakens their connective tissue and causes severe strain when performing daily activities.\n\nTo address this,  [Aum Shah](http://go.yuxiqin.ca/aum-shah-linkedin),  [Hazel Al Afif](http://go.yuxiqin.ca/hazel-al-afif-linkedin),  [Gordon Tam](http://go.yuxiqin.ca/gordon-tam-linkedin), Ghena Hatoum, and I created a fully operable claw mounted on a **COREXY-inspired gantry system** to eliminate excessive lateral movement when playing board games. Using a set of ergonomic joystick controllers, a highly adaptable claw mechanism, and an MIT-inspired gantry system, the user can pick up and deposit game pieces across the board with minimal input and no learning curve.",
-      "markdown ": "**I led the software and electrical sub-teams** in developing and hosting **Python** code on a **Raspberry Pi**, which was connected to Arduinos that controlled the gantry’s motors and claw’s continuous servos. We used **Pyfirmata** to convert Python into operable Arduino code **(C++)**, and the **Pygame** module to interface controller data to operate motors and servos. Due to COREXY’s unique arrangement, we underwent countless testing trials to optimize performance and ease of usage.",
-      "image": "p4_wip.jpg",
-      "markdown  ": "As **Project Manager**, I oversaw task delegation and coordinated meeting timelines to ensure my team remained on task while maintaining an open line of communication throughout the design process. \n\nFor example, when the team was split between traditional and industrial gantry systems, I researched alternative solutions to discover the COREXY system. This required minimal materials and equipment to implement, making it ideal for small scale development and hence the most viable solution. By addressing this with my team, I was able to overcome internal conflict and streamline the overall development process. This taught me how to work with a team under pressure while adhering to a project timeline, meaning I was able to coordinate problem-solving discussions and help make executive decisions. \n  \nWe faced another obstacle when creating and implementing separate machine components. Since we had limited time and resources, I created and delegated a list of itemized tasks to team members according to skill and interest. Over a few days, a handful of parts and CAD models were transformed into a fully functional product, teaching me the importance of task delegation and time management.\n\nFrom creating physical mid-fidelity models to debugging mechatronic components, this project allowed me to gain valuable leadership and project management skills within a team of diverse students from all skill levels.",
-      "image ": "p4_team.jpg"
-    }
-  },
-  {
-    "name": "\uD83C\uDFC6 Vescue",
-    "tagline": "1st Place @ McMaster Designathon 2022",
-    "projID": "designathon22-vescue",
-    "section": "project",
-    "start": "March 4, 2022",
-    "end": "March 6, 2022",
-    "tags": [
-      "cad"
-    ],
-    "image": "MDL_assembly.png",
-    "links": {
-      "view": "https://go.yuxiqin.ca/mdl_2022_designathon_yt_demo",
-      "pdf": "https://go.yuxiqin.ca/mdl_2022_designathon_presentation",
-      "gallery": "https://go.yuxiqin.ca/mdl_2022_designathon_imgur"
-    },
-    "description": {
-      "video": "XkPc9LWcov8",
-      "markdown": "Developed for the ‘Scuba Assist’ design challenge at the 2022 [McMaster Design League](https://www.mcmasterdesignleague.com) Designathon, my team ([Aidan De Shane-Gill](http://go.yuxiqin.ca/aidandsg_linkedin), [Anshul Keswani](http://go.yuxiqin.ca/anshulkeswani_linkedin)) and I (the 3 Hawaiian Shirts) were tasked with designing an emergency device that allows the user to resurface quickly in a controlled manner to avoid the effects of decompression sickness when free diving to deep depths.\n\nTo address this problem statement, we created **Vescue**, a *self-regulating, reusable, and portable safety device created for divers*. \n\nThis safety tool is deployed via a pull cord, where an enclosed mechanism pierces a CO2 cartridge and starts inflating the built-in floatation vest. Internal piping direct the pressurized gas to the globe valve, which is open by default to allow instantaneous inflation, but features a manual knob for user override. When the air has passed through the vest, it is then directed into a one-way valve, which allows air to escape and auto-regulate the life jacket’s internal pressure while keeping water out. Once the diver has resurfaced, the airtight capsule’s cap can be unscrewed to access the first aid items inside.",
-      "image": "MDL_vescue_assembly_closeup.png",
-      "markdown ": "Overall, this designathon allowed my team and I to explore the different facets of product design and development. By performing market research, brainstorming ideas, calculating buoyancy acceleration rates, creating prototypes, conceptualizing models, and creating a comprehensive business plan, my team and I won **First place** in the ‘Scuba Assist’ problem stream against 16 other teams."
-    }
-  },
-  {
     "name": "General Dynamics Land Systems-Canada",
     "tagline": "Test Engineer (Co-op)",
     "projID": "gdls",
-    "section": "highlights",
+    "section": "experience",
     "start": "May 1, 2024",
     "end": "August 25, 2024",
     "image": "GDLS-C banner.png",
@@ -153,12 +36,11 @@
     }
   },
 
-
   {
     "name": "McMaster Baja Racing",
-    "tagline": "Data Acquisition Team Lead",
+    "tagline": "Data Acquisition Member",
     "projID": "baja",
-    "section": "highlights",
+    "section": "experience",
     "start": "October 20, 2023",
     "end": "present",
     "image": "BAJA banner.png",
@@ -166,10 +48,10 @@
       "hardware", "leadership"
     ],
     "links": {
-      "view": "http://go.yuxiqin.ca/baja-portfolio"
+      "view": "https://www.notion.so/yuxiqin/DAQ-McMaster-Baja-Racing-151b90971dfd8047bdc0cfdb29c02308"
     },
     "description": {
-      "markdown": "In my time at [**McMaster Baja Racing**](https://www.mcmasterbaja.ca), I specialized in hardware and electrical systems projects to improve sensor reliability and operation. I used **SolidWorks** to prototype sensor mounts, and in-house dataviewer software to analyze test data. \n\nAs a **Data Acquisition General Member** in 2023/2024, I re-designed front suspension travel sensor mounts to best capture shock position during testing and competition. In preparation for competitions across North America, I soldered and manufactured numerous vehicle sensor components, including but not limited to kill switches, load cell adapter (engine dynamomenter), and brake lights.\n\nStay tuned for updates on my role as a **Data Acquisition Co-Captain**!",
+      "markdown": "In my time at [**McMaster Baja Racing**](https://www.mcmasterbaja.ca), I specialized in the design and maintenance of vehicle instrumentation for continuous design improvements across competition seasons.\n\nAs a **Data Acquisition General Member** in 2023/2024, I re-designed front suspension travel sensor mounts to best capture shock position during testing and competition. I soldered and maintained numerous vehicle sensor components, including but not limited to kill switches, load cell adapter for a custom engine dynamomenter, and brake light connections.\n\nIn my time as a **Data Acquisition Team Lead** in 2024/2025, I focused on improving sensor reliability. This involved establishing documentation standards, collaborating with subteams to integrate physical hardware during the design cycle, and performing root cause analysis on bench and vehicle-level electrical systems.",
       "image": "baja_cali2024.jpg"
     }
   },
@@ -193,23 +75,6 @@
   },
 
   {
-    "name": "IEEE McMaster",
-    "tagline": "EMBS Executive",
-    "projID": "ieee-embs",
-    "section": "experience",
-    "start": "October 5, 2022",
-    "end": "May 1, 2023",
-    "image": "IEEE banner.png",
-    "tags": [
-      "hardware"
-    ],
-    "links": { },
-    "description": {
-      "markdown": "As an **IEEE Engineering in Medicine & Biology Society (EMBS)** Executive, I helped organize workshops outlining electromyography (EMG) powered Wii Remotes using **OpenBCI** and **Arduino**. To connect the local biomedical engineering community, we reached out to McMaster Alumni and current iBiomed students for a roundtable session, where industry leaders were given the opportunity to interact with passionate engineering students.\n\nIn my time as an **EMBS Secretary**, I took detailed notes of biweekly meetings where I worked alongside a **team of 12 dedicated students** to develop engaging workshops and networking events."
-    }
-  },
-
-  {
     "name": "HCA Dance Theatre",
     "tagline": "Web Designer (Co-op)",
     "projID": "hcadt-exp",
@@ -221,7 +86,7 @@
       "design"
     ],
     "links": {
-      "view": "http://go.yuxiqin.ca/hcarts"
+      "view": "https://hcarts.ca/"
     },
     "description": {
       "markdown": "As a freelance web designer and project manager at the **[HCA Dance Theatre](https://www.hcadancetheatre.com)**, I managed two high-traffic websites through Wordpress and organized numerous demands with rapid turnaround.\n\nI oversaw the transition from a traditional Wordpress-based class registration system to JackRabbit, a modern class management tool. I regularly updated and debugged existing **PHP** to improve site functionality.\n\nI coordinated with Marketing and Administration teams to ensure a streamlined end-user experience and an effective long-term management system. By developing a detailed Gantt project schedule and work plan, I defined scopes and objectives to predict the required resources."
@@ -231,7 +96,7 @@
     "name": "Hack the 6ix",
     "tagline": "Board Member",
     "projID": "ht6-exp",
-    "section": "highlights",
+    "section": "experience",
     "start": "January 5, 2022",
     "end": "present",
     "image": "HT6 banner.png",
@@ -240,7 +105,7 @@
       "leadership"
     ],
     "links": {
-      "view": "http://go.yuxiqin.ca/ht6"
+      "view": "https://hackthe6ix.com/"
     },
     "description": {
       "markdown": "[**Hack the 6ix**](https://hackthe6ix.com) (HT6) is the largest summer student-run, not-for-profit hackathon based in Toronto. We take pride in the diversity and talent of our hackers, who help us become a key player in the Toronto tech ecosystem.\n\nAs a **UI/UX Design Executive in 2021/2022**, I performed competitive research and case studies to improve site experience. I used **Figma** to conceptualize user workflows and design a cohesive brand image. To develop the website and user dashboard, we worked closely with Web and Marketing to prepare handoffs to ease implementation efforts. Overall, *Hack the 6ix 2022 empowered 600+ hackers to create 90+ projects during our first hybrid event.*\n\nAs **Design Co-Director in 2022/2023**, I coordinated a team of 5 organizers to deliver the HT6 2023 visual direction, website, hacker dashboard, promotional materials, and sponsorship package across 8 months in biweekly sprints. I worked closely with department directors to prepare *Hack the 6ix 2023, which provided a space for 300+ hackers to develop 50+ projects in our return to in-person events.*\n\nAs **Co-Chair in 2023/2024**, I co-led a team of 35 organizers to organize all aspects of HT6 2024. This involved securing $20k+ in event partners, preparing 21 workshops/activities, and reviewing 2.1k applicants. ***Hack the 6ix 2024 welcomed 320+ hackers to forge 85 projects in celebration of 10 years of hacking.***\n\n Moving forward as a **Board Member** on the Hack the 6ix Board of Directors, I will be providing guidance for future Co-Chairs until September 2026.",
@@ -251,59 +116,69 @@
   },
 
   {
-    "name": "McMaster University",
-    "tagline": "Teaching Assistant",
-    "projID": "mac-ta-exp",
-    "section": "experience",
-    "start": "September 4, 2023",
-    "end": "present",
-    "image": "LNMC banner.png",
+    "name": "ESCAN360",
+    "tagline": "LiDAR-Enabled Spatial Mapping",
+    "projID": "escan360",
+    "section": "project",
+    "start": "January 14, 2023",
+    "end": "April 17, 2023",
     "tags": [
-      "python",
+      "hardware",
+      "C/C++"
+    ],
+    "image": "ESCAN banner.png",
+    "links": {
+      "view": "https://files.yuxiqin.ca/2DX3_ESCAN360.pdf"
+    },
+    "description": {
+      "markdown": "Developed for **COMPENG 2DX3**, a Microprocessor Systems Project course, ESCAN360 is an Embedded Spatial Capture and Analysis Nexus 360, designed and built for distance-based data acquisition up to 4 meters within a surrounding area. It includes a rotary mechanism with an attached **[VL53L1X](https://www.pololu.com/product/3415)** ToF sensor to generate 360-degree measurements of the YZ axis, integrating fixed distance samples along the orthogonal X axis.\n\nThis information is communicated to the [**MSP432E401Y**](https://www.ti.com/tool/MSP-EXP432E401Y) microcontroller by I2C, then to a personal computer by UART for compilation and visualization using a custom MATLAB script and cylindrical-to-cartesian conversion.\n\nUnlike commercial Light Detection and Ranging (LiDAR) devices, ESCAN360 is proven to be more compact and cost-effective, making it ideal for indoor navigation and exploration. This device uses the quantification of analog signals, appropriately selected transducers, preconditioned signals, Analog-to-Digital Conversion (ADC), data processing, and communication/control principles to achieve programmable and accurate performance.\n\nThe core components of ESCAN360 involve digital I/O with the microcontroller, stepper motor, and ToF sensor. The experience gained through this project will provide insight into the operation of commercial data acquisition systems, making it directly applicable to future design courses and projects."
+    }
+  },
+
+  {
+    "name": "\uD83C\uDFC6 Britafull",
+    "tagline": "Finalist @ Hack the North 2022",
+    "projID": "htn22-britafull",
+    "section": "project",
+    "start": "September 16, 2022",
+    "end": "September 18, 2022",
+    "tags": [
+      "hardware",
+      "python"
+    ],
+    "image": "HTN22 banner.jpg",
+    "links": {
+      "view": "https://youtu.be/jJyzhVwLqvY",
+      "github": "https://github.com/lydiafarag/Britafull-",
+      "devpost": "https://devpost.com/software/britafull",
+      "feature": "https://innovateon.ca/energy-drinks-and-determination-communitech/"
+    },
+    "description": {
+      "markdown": "***“The biggest cheers went to a karaoke app and to a cheeky device called the “Britafull,” a sensor that scolds roommates who neglect to refill a shared water jug.”***  [**— Communitech**](https://innovateon.ca/energy-drinks-and-determination-communitech/)",
+      "video": "jJyzhVwLqvY",
+      "markdown ": "At [Hack the North](https://hackthenorth.com), Canada’s largest hackathon, I was given the opportunity to work with Lydia Farag, Kailin Chu, and Anna Yang to create Britafull, a **Finalist (Top 12)** winning project among 1000+ participants. \n\n **Britafull** is a *sensor system solution that reminds your housemate to refill the Brita so you don’t have to*. It detects when a water container is returned empty after usage, which activates a speaker to remind them to refill it. If they fail to do so within a short timeframe, a message is sent to the group chat and written in stone.",
+      "image": "htn22_communitech.jpg",
+      "markdown  ": "This process is performed using a **force sensing resistor (FSR)** that detects applied changes in force, pressure, or mechanical stress. This analog data is passed to an **Arduino**, then converted and sent as a digital signal to our **Raspberry Pi 4**. We developed **Python** functions to check and compare the current weight against previous data and using **Twilio**’s communication API to send an SMS message to a set of contacts if the water container remains unfilled. \n\n When working with the FSRs to obtain the weight, we found that results often fluctuated as both the water and sensor settled. To work with this, we gathered data across three seconds in 500ms intervals to give us a reliable set of data points, which we cleaned up with the **numpy** library (removing outliers with standard deviation) for increased accuracy. \n\n Lastly, in our pursuit of ensuring nonconfrontational hydration for all, we created a product mock-up of Britafull to maximize utility within household routines (seen below). \n\n Modern problems require modern solutions, and here at Britafull, we know how to get results.",
+      "image ": "htn22_product.png"
+    }
+  },
+
+  {
+    "name": "MRCH",
+    "tagline": "Mini RC Hovercraft",
+    "projID": "personal-mrch",
+    "section": "project",
+    "start": "June 14, 2022",
+    "end": "July 19, 2022",
+    "tags": [
+      "hardware",
       "cad"
     ],
+    "image": "MRCH banner.png",
     "links": {
     },
     "description": {
-      "markdown": "As an Engineering 1P13A/B Teaching Assistant, I supported first-year engineering students in learning Python and Inventor Autodesk. By working closely with course instructors, I improved my communication skills in guiding and answering a variety of questions on programming, CAD design, and general project guidance.\n\n I worked as a TA throughout the Fall 2023/Winter 2024 terms."
-    }
-  },
-
-  {
-    "name": "McMaster University",
-    "tagline": "Library Assistant",
-    "projID": "mac-library-exp",
-    "section": "experience",
-    "start": "September 4, 2021",
-    "end": "Apr 16, 2024",
-    "image": "LNMC banner.png",
-    "tags": [
-      "design",
-      "hardware"
-    ],
-    "links": {
-    },
-    "description": {
-      "markdown": "As a Library Assistant at the **McMaster University Lyons New Media Center**, I helped process **1k+ 3D prints** while completing regular machine maintenance. Through this, I optimized and **reduced 3D printing times by 35%** using Cura Ultimaker, increasing product output and patron satisfaction, especially during high-volume terms. When working with professional filming equipment for patron rentals, I underwent procedural and diligent maintenance to ensure high cleaning and operational standards.\n\nIn creating media projects using **Adobe Creative Cloud** software, I improved community engagement by 340% through creative social media campaigns, workshop promotion, and equipment rentals.\n\n I worked as a Library Assistant during Fall 2021/Winter 2022, Fall 2022/Winter 2023, and Fall 2023/Winter 2024 terms."
-    }
-  },
-
-  {
-    "name": "McMaster GDSC",
-    "tagline": "Web Developer",
-    "projID": "macgdsc-webdev",
-    "section": "experience",
-    "start": "October 5, 2021",
-    "end": "April 29, 2022",
-    "image": "GDSC banner.png",
-    "tags": [
-      "webdev"
-    ],
-    "links": {
-      "view": "http://go.yuxiqin.ca/mcmasterdsc"
-    },
-    "description": {
-      "markdown": "As a web developer for the **McMaster Google Developers Student Club**, I performed light website maintenance using **React, Tailwind.css, and Gatsby** to regularly update content and stylization. I also researched methods to develop a storefront from scratch by reviewing old code and Google Cloud documentation."
+      "markdown": "**MRCH** is a **Mini Remote-Controlled Hovercraft** I created to practice my product design, CAD, and manufacturing skills. Inspired by a viral TikTok detailing University of British Columbia’s second year Mechanical Engineering final project, I sought out to create my own. \n\n I started by conducting research on the evolution of modern hovercraft designs. When I understood the general functionality and component makeup of a hovercraft, I referenced online resources to design one according to personal size, cost, and weight constraints. I designed, simulated, and assembled everything in **Autodesk Invento**r before using **Ultimaker Cura** to prepare it for 3D-printing on my **Ender 3 Pro.** \n\n MRCH was created using two brushless DC motors, two brushless electric speed controllers (ESC), a LiPo battery, a Flysky GT5 RC controller, and an assortment of small hardware. To prevent excessive connective wear and improve power control, I soldered a toggle switch to the ESCs, which doubles to ensure stable electrical connection throughout the device. \n\n The hovercraft has three primary methods of movement - lift, thrust, and steer. Lift and thrust are accomplished with custom-printed propellers attached to the aforementioned DC motors. While the lift component is mounted directly in the center (directed downwards), thrust is a separate element mounted on the back of the body (directed backwards), with a rudder attached to it to steer. \n\nAlthough the concept appeared simple at its core, I had to overcome numerous unforeseen technical difficulties such as explosive ESCs, printer malfunctions, screw misalignment, and lack of hardware documentation, just to name a few. No amount of planning could account for the unforeseen. In the end, I’m proud to have created a functional prototype of a miniature hovercraft."
     }
   }
 ]
