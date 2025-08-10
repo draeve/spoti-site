@@ -48,7 +48,7 @@
       "hardware", "leadership"
     ],
     "links": {
-      "view": "https://www.notion.so/yuxiqin/DAQ-McMaster-Baja-Racing-151b90971dfd8047bdc0cfdb29c02308"
+      "view": "https://mcmasterbaja.ca/"
     },
     "description": {
       "markdown": "In my time at [**McMaster Baja Racing**](https://www.mcmasterbaja.ca), I specialized in the design and maintenance of vehicle instrumentation for continuous design improvements across competition seasons.\n\nAs a **Data Acquisition General Member** in 2023/2024, I re-designed front suspension travel sensor mounts to best capture shock position during testing and competition. I soldered and maintained numerous vehicle sensor components, including but not limited to kill switches, load cell adapter for a custom engine dynamomenter, and brake light connections.\n\nIn my time as a **Data Acquisition Team Lead** in 2024/2025, I focused on improving sensor reliability. This involved establishing documentation standards, collaborating with subteams to integrate physical hardware during the design cycle, and performing root cause analysis on bench and vehicle-level electrical systems.",
