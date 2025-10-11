@@ -1,8 +1,6 @@
 # Spotisite
 This personal portfolio was made using React.
 
-#### Remember: Inspiration is okay, plagarism isn't. Don't steal my code and designs just to call it your own. That's not cool.
-
 The primary Topic component loads each section (project/experience), where there are Cards (upon click, they open up the corresponding Modal).
 Each Card features the object's title, tagline, image, and tags. Each Modal (loaded using SweetAlert2) includes the title, tagline, section, start/end dates, relevant links, summarized description, and tags (categories).
 Everything is loaded dynamically from a JSON resource file into React components.
@@ -67,8 +65,3 @@ For the image, poke around in `Description.tsx` to modify the actual relative pa
 I prefer to just enter the file name to make things simpler.
 
 You can see more markdown details [here](https://commonmark.org/help/)
-
-## Everything Else
-What, do you want me to hold your hand too? Look through the code yourself - it's seriously so simple. Just do it, don't let your dreams be dreams.
-
-Remember - copying is bad, and stealing ideas isn't good. You'll only be cheating yourself.
