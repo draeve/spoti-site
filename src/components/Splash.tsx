@@ -7,9 +7,6 @@ import Socials from './parts/Socials'
 import Resume from './parts/Resume'
 
 function Splash() {
-    // for the role item - have the thing type it out occasionally, cycling between: web developer, graphic designer,
-    //https://tilomitra.github.io/infinite/
-    //maybe make a loading screen?
     return (
         <section id="home" className="splash-intro">
             <div className="row">
@@ -20,13 +17,13 @@ function Splash() {
                     <TextCarousel/>
 
                     <p className="name profile-item">Yuxi Qin</p>
-                    <p className="blurb profile-item">A focused and versatile Computer Engineering student at McMaster University, passionate about engaging in opportunities within the STEM community. Currently pursuing a career in vehicle test engineering.</p>
+                    <p className="blurb profile-item">A versatile Computer Engineering student at McMaster University who thrives in unfamiliar environments, pushing boundaries to learn new skills. Seeking roles to apply extensive knowledge of electrical systems, sensor integration, and a passion for embedded development.</p>
                 </div>
             </div>
 
             <div className="row">
                 <div className="col col-sm resume-btn-holder">
-                    <Resume text="resume" link="https://drive.google.com/file/d/1OU6rosj7Tgjlrt9bPzUS4gY5lCw2WtZm/view?usp=drive_link" class="resume-btn" />
+                    <Resume text="resume" link="https://drive.google.com/file/d/10cBVurJPlTGENNGRwoRunNW5AKLN866L" class="resume-btn" />
                 </div>
                 <div className="col col-md socials-holder">
                     <Socials />

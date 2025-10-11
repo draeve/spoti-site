@@ -3,7 +3,7 @@
 
   {
     "name": "Geotab",
-    "tagline": "Vehicle Firmware Engineer",
+    "tagline": "Vehicle Embedded Engineer (Co-op)",
     "projID": "geotab",
     "section": "experience",
     "start": "May 1, 2025",
@@ -15,7 +15,7 @@
     ],
     "links": {  },
     "description": {
-      "markdown": "As a **Vehicle Data Firmware Embedded Engineer** at [**Geotab**](https://www.geotab.com/), I use **C/C++** to write unit and integration tests for the GO device. This involves system-level testing in both real and simulated vehicles using custom tooling, with a focus in signal migration for process automation."
+      "markdown": "As a **Vehicle Data Embedded Engineer** at [**Geotab**](https://www.geotab.com/), I use **C/C++** to write unit and integration tests for the GO device. This involves system-level testing in both real and simulated vehicles using custom tooling, with a focus in signal migration for process automation."
     }
   },
 
