@@ -1,8 +1,6 @@
 # Spotisite
 This personal portfolio was made using React.
 
-#### Remember: Inspiration is okay, plagarism isn't. Don't steal my code and designs just to call it your own. That's not cool.
-
 The primary Topic component loads each section (project/experience), where there are Cards (upon click, they open up the corresponding Modal).
 Each Card features the object's title, tagline, image, and tags. Each Modal (loaded using SweetAlert2) includes the title, tagline, section, start/end dates, relevant links, summarized description, and tags (categories).
 Everything is loaded dynamically from a JSON resource file into React components.
