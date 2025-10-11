@@ -65,8 +65,3 @@ For the image, poke around in `Description.tsx` to modify the actual relative pa
 I prefer to just enter the file name to make things simpler.
 
 You can see more markdown details [here](https://commonmark.org/help/)
-
-## Everything Else
-What, do you want me to hold your hand too? Look through the code yourself - it's seriously so simple. Just do it, don't let your dreams be dreams.
-
-Remember - copying is bad, and stealing ideas isn't good. You'll only be cheating yourself.
