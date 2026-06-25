@@ -1,13 +1,28 @@
 [
-
+{
+    "name": "Tesla",
+    "tagline": "Abuse Test and Engineering (Co-op)",
+    "projID": "tesla",
+    "section": "experience",
+    "start": "May 11, 2026",
+    "end": "present",
+    "image": "TESLA banner.png",
+    "tags": [
+      "hardware"
+    ],
+    "links": {  },
+    "description": {
+      "markdown": "As an **Electromechanical Engineering Intern** for the High Voltage Abuse Testing team at [**Tesla**](https://www.tesla.com/), I was responsible for the design, prototyping, and testing of high-voltage components and battery safety management. In doing so, I regularly debugged testing instrumentation, detailed and executed test plans, and leveraged my sensor-integration and microcontroller experience to perform hands-on lab work for high voltage applications."
+    }
+  },
 
   {
     "name": "Geotab",
-    "tagline": "Vehicle Embedded Engineer (Co-op)",
+    "tagline": "Vehicle Embedded + Systems Engineer (Co-op)",
     "projID": "geotab",
     "section": "experience",
     "start": "May 1, 2025",
-    "end": "present",
+    "end": "April 29, 2026",
     "image": "GEOTAB banner.jpg",
     "tags": [
       "hardware",
@@ -15,13 +30,14 @@
     ],
     "links": {  },
     "description": {
-      "markdown": "As a **Vehicle Data Embedded Engineer** at [**Geotab**](https://www.geotab.com/), I use **C/C++** to write unit and integration tests for the GO device. This involves system-level testing in both real and simulated vehicles using custom tooling, with a focus in signal migration for process automation."
+      "markdown": "As a **Vehicle Data Embedded Engineer** at [**Geotab**](https://www.geotab.com/) (8 months), I use **C/C++** to write unit and integration tests for the GO device. This involves system-level testing in both real and simulated vehicles using custom tooling, with a focus in signal migration for process automation.",
+      "markdown  ": "As a **Vehicle Systems Engineer** at [**Geotab**](https://www.geotab.com/) (4 months), I reverse-engineered vehicular systems (electrical, hardware, and CAN/UDS/DoIP communication protocols) to set embedded firmware requirements for robust data acquisition. I validated internal network behaviour through HIL/SIL testing, which involved in-vehicle and simulation tests, and regularly used traffic analysis tools (CANalyzer) and Cloud-based data solutions (BigQuery) to analyze large datasets."
     }
   },
 
   {
     "name": "General Dynamics Land Systems-Canada",
-    "tagline": "Test Engineer (Co-op)",
+    "tagline": "Test Engineering (Co-op)",
     "projID": "gdls",
     "section": "experience",
     "start": "May 1, 2024",
@@ -32,13 +48,13 @@
     ],
     "links": {  },
     "description": {
-      "markdown": "As a Test Engineer at [**General Dynamics Land Systems-Canada**](https://app.gdls.com), I had the opportunity to execute vehicle development test plans, prepare testing resources, and work on vehicle modernization programs. Specifically, I worked with a variety of military-grade connectors, laid strain gauges on minor static components, dismantled DAQ instrumentation, and maintained wiring harnesses according to electrical schematics.\n\nThis exposure to industry-standards within Data Acquisition lent relevant skills that transfer well to my experience at McMaster Baja Racing. I hope to implement strict hardware conventions, design thorough test plans, and improve existing tutorials as a result of my time at GDLS."
+      "markdown": "As a Test Engineer at [**General Dynamics Land Systems-Canada**](https://app.gdls.com), I had the opportunity to execute vehicle development test plans, prepare testing resources, and work on vehicle modernization programs. Specifically, I worked with a variety of military-grade connectors, laid strain gauges on minor static components, dismantled DAQ instrumentation, and maintained wiring harnesses according to electrical schematics."
     }
   },
 
   {
     "name": "McMaster Baja Racing",
-    "tagline": "Data Acquisition Member",
+    "tagline": "Data Acquisition (Baja SAE)",
     "projID": "baja",
     "section": "experience",
     "start": "October 20, 2023",
@@ -59,7 +75,7 @@
 
   {
     "name": "Volanté Systems",
-    "tagline": "Automation Engineer (Co-op)",
+    "tagline": "Automation Developer (Co-op)",
     "projID": "volante",
     "section": "experience",
     "start": "May 8, 2023",
@@ -70,13 +86,13 @@
     ],
     "links": {  },
     "description": {
-      "markdown": "As an **Automation Engineer (Co-op)** at Volanté Systems, I used **Java** to develop automated test processes with a **Cucumber-Spring** integrated framework and **REST assured libraries**. Thorough understanding of Volante's product requirements and existing codebase allowed me to demonstrate an exploratory mindset when writing integration and end-to-end (E2E) tests for quality assurance.\n\nThis opportunity allowed me to learn and participate in industry-standard **Agile ceremonies**, including daily stand-ups, refinement, planning, and retrospective sessions. By using project and code management tools such as **Jira** and **Bitbucket**, I applied theoretical knowledge gained in courses to real-world solutions. When collaborating with other Dev teams for a release, I quickly acclimated myself with a new product to identify and report product quality issues through Jira."
+      "markdown": "As an **Automation Developer (Co-op)** at Volanté Systems, I used **Java** to develop automated test processes with a **Cucumber-Spring** integrated framework and **REST assured libraries**. Thorough understanding of Volante's product requirements and existing codebase allowed me to demonstrate an exploratory mindset when writing integration and end-to-end (E2E) tests for quality assurance.\n\nThis opportunity allowed me to learn and participate in industry-standard **Agile ceremonies**, including daily stand-ups, refinement, planning, and retrospective sessions. By using project and code management tools such as **Jira** and **Bitbucket**, I applied theoretical knowledge gained in courses to real-world solutions. When collaborating with other Dev teams for a release, I quickly acclimated myself with a new product to identify and report product quality issues through Jira."
     }
   },
 
   {
     "name": "HCA Dance Theatre",
-    "tagline": "Web Designer (Co-op)",
+    "tagline": "Web Design (Co-op)",
     "projID": "hcadt-exp",
     "section": "experience",
     "start": "May 16, 2022",
@@ -94,7 +110,7 @@
   },
   {
     "name": "Hack the 6ix",
-    "tagline": "Board Member",
+    "tagline": "Board of Directors",
     "projID": "ht6-exp",
     "section": "experience",
     "start": "January 5, 2022",
