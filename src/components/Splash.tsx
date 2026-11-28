@@ -17,7 +17,7 @@ function Splash() {
                     <TextCarousel/>
 
                     <p className="name profile-item">Yuxi Qin</p>
-                    <p className="blurb profile-item">A versatile Computer Engineering student at McMaster University who thrives in unfamiliar environments, pushing boundaries to build something new. Seeking roles to apply extensive knowledge of electrical systems and sensor integration, with a passion for vehicular and robotics development.</p>
+                    <p className="blurb profile-item">A versatile Computer Engineering student at McMaster University who thrives in unfamiliar environments. Seeking roles to apply extensive knowledge of electrical systems, sensor integration, and a passion for vehicular and robotics development.</p>
                 </div>
             </div>
 

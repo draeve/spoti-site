@@ -3,7 +3,7 @@
     "name": "Tesla",
     "tagline": "Abuse Test and Engineering (Co-op)",
     "projID": "tesla",
-    "section": "experience",
+    "section": "highlights",
     "start": "May 11, 2026",
     "end": "August 28, 2026",
     "image": "TESLA banner.png",
@@ -20,7 +20,7 @@
     "name": "Geotab",
     "tagline": "Vehicle Embedded + Systems Engineer (Co-op)",
     "projID": "geotab",
-    "section": "experience",
+    "section": "highlights",
     "start": "May 1, 2025",
     "end": "April 29, 2026",
     "image": "GEOTAB banner.jpg",
@@ -56,7 +56,7 @@
     "name": "McMaster Baja Racing",
     "tagline": "Data Acquisition (Baja SAE)",
     "projID": "baja",
-    "section": "experience",
+    "section": "highlights",
     "start": "October 20, 2023",
     "end": "present",
     "image": "BAJA banner.png",
@@ -67,8 +67,7 @@
       "view": "https://mcmasterbaja.ca/"
     },
     "description": {
-      "markdown": "In my time at [**McMaster Baja Racing**](https://www.mcmasterbaja.ca), I specialized in the design and maintenance of vehicle instrumentation for continuous design improvements across competition seasons.\n\nAs a **Data Acquisition General Member** in 2023/2024, I re-designed front suspension travel sensor mounts to best capture shock position during testing and competition. I soldered and maintained numerous vehicle sensor components, including but not limited to kill switches, load cell adapter for a custom engine dynamomenter, and brake light connections.\n\nIn my time as a **Data Acquisition Team Lead** in 2024/2025, I focused on improving sensor reliability. This involved establishing documentation standards, collaborating with subteams to integrate physical hardware during the design cycle, and performing root cause analysis on bench and vehicle-level electrical systems.",
-      "image": "baja_cali2024.jpg"
+      "markdown": "In my time at [**McMaster Baja Racing**](https://www.mcmasterbaja.ca), I specialized in the design and maintenance of vehicle instrumentation for continuous design improvements across competition seasons.\n\nAs a **Data Acquisition General Member** in 2023/2024, I re-designed front suspension travel sensor mounts to best capture shock position during testing and competition. I soldered and maintained numerous vehicle sensor components, including but not limited to kill switches, load cell adapter for a custom engine dynamomenter, and brake light connections.\n\nIn my time as a **Data Acquisition Team Lead** in 2024/2025, I focused on improving sensor reliability. This involved establishing documentation standards, collaborating with subteams to integrate physical hardware during the design cycle, and performing root cause analysis on bench and vehicle-level electrical systems. \n\nAs a **DAQ member through 2025 to 2027**, I continued to support the team in sensor integration and instrumentation design for vehicle testing and competition, focusing on projects involving strain gauges for stress analysis, OpenCV for transmission system monitoring, and developing standalone tools to streamline subsystem testing. "
     }
   },
 
@@ -91,24 +90,6 @@
   },
 
   {
-    "name": "HCA Dance Theatre",
-    "tagline": "Web Design (Co-op)",
-    "projID": "hcadt-exp",
-    "section": "experience",
-    "start": "May 16, 2022",
-    "end": "May 1, 2023",
-    "image": "HCA banner.png",
-    "tags": [
-      "design"
-    ],
-    "links": {
-      "view": "https://hcarts.ca/"
-    },
-    "description": {
-      "markdown": "As a freelance web designer and project manager at the **[HCA Dance Theatre](https://www.hcadancetheatre.com)**, I managed two high-traffic websites through Wordpress and organized numerous demands with rapid turnaround.\n\nI oversaw the transition from a traditional Wordpress-based class registration system to JackRabbit, a modern class management tool. I regularly updated and debugged existing **PHP** to improve site functionality.\n\nI coordinated with Marketing and Administration teams to ensure a streamlined end-user experience and an effective long-term management system. By developing a detailed Gantt project schedule and work plan, I defined scopes and objectives to predict the required resources."
-    }
-  },
-  {
     "name": "Hack the 6ix",
     "tagline": "Board of Directors",
     "projID": "ht6-exp",
@@ -124,77 +105,7 @@
       "view": "https://hackthe6ix.com/"
     },
     "description": {
-      "markdown": "[**Hack the 6ix**](https://hackthe6ix.com) (HT6) is the largest summer student-run, not-for-profit hackathon based in Toronto. We take pride in the diversity and talent of our hackers, who help us become a key player in the Toronto tech ecosystem.\n\nAs a **UI/UX Design Executive in 2021/2022**, I performed competitive research and case studies to improve site experience. I used **Figma** to conceptualize user workflows and design a cohesive brand image. To develop the website and user dashboard, we worked closely with Web and Marketing to prepare handoffs to ease implementation efforts. Overall, *Hack the 6ix 2022 empowered 600+ hackers to create 90+ projects during our first hybrid event.*\n\nAs **Design Co-Director in 2022/2023**, I coordinated a team of 5 organizers to deliver the HT6 2023 visual direction, website, hacker dashboard, promotional materials, and sponsorship package across 8 months in biweekly sprints. I worked closely with department directors to prepare *Hack the 6ix 2023, which provided a space for 300+ hackers to develop 50+ projects in our return to in-person events.*\n\nAs **Co-Chair in 2023/2024**, I co-led a team of 35 organizers to organize all aspects of HT6 2024. This involved securing $20k+ in event partners, preparing 21 workshops/activities, and reviewing 2.1k applicants. ***Hack the 6ix 2024 welcomed 320+ hackers to forge 85 projects in celebration of 10 years of hacking.***\n\n Moving forward as a **Board Member** on the Hack the 6ix Board of Directors, I will be providing guidance for future Co-Chairs until September 2026.",
-      "image": "ht622_team.jpg",
-      "image ": "HT6_2023_designteam.jpg",
-      "image  ": "HT62024_team.JPG"
-    }
-  },
-
-  {
-    "name": "ESCAN360",
-    "tagline": "LiDAR-Enabled Spatial Mapping",
-    "projID": "escan360",
-    "section": "project",
-    "start": "January 14, 2023",
-    "end": "April 17, 2023",
-    "tags": [
-      "hardware",
-      "C/C++"
-    ],
-    "image": "ESCAN banner.png",
-    "links": {
-      "view": "https://files.yuxiqin.ca/2DX3_ESCAN360.pdf"
-    },
-    "description": {
-      "markdown": "Developed for **COMPENG 2DX3**, a Microprocessor Systems Project course, ESCAN360 is an Embedded Spatial Capture and Analysis Nexus 360, designed and built for distance-based data acquisition up to 4 meters within a surrounding area. It includes a rotary mechanism with an attached **[VL53L1X](https://www.pololu.com/product/3415)** ToF sensor to generate 360-degree measurements of the YZ axis, integrating fixed distance samples along the orthogonal X axis.\n\nThis information is communicated to the [**MSP432E401Y**](https://www.ti.com/tool/MSP-EXP432E401Y) microcontroller by I2C, then to a personal computer by UART for compilation and visualization using a custom MATLAB script and cylindrical-to-cartesian conversion.\n\nUnlike commercial Light Detection and Ranging (LiDAR) devices, ESCAN360 is proven to be more compact and cost-effective, making it ideal for indoor navigation and exploration. This device uses the quantification of analog signals, appropriately selected transducers, preconditioned signals, Analog-to-Digital Conversion (ADC), data processing, and communication/control principles to achieve programmable and accurate performance.\n\nThe core components of ESCAN360 involve digital I/O with the microcontroller, stepper motor, and ToF sensor. The experience gained through this project will provide insight into the operation of commercial data acquisition systems, making it directly applicable to future design courses and projects."
-    }
-  },
-
-  {
-    "name": "\uD83C\uDFC6 Britafull",
-    "tagline": "Finalist @ Hack the North 2022",
-    "projID": "htn22-britafull",
-    "section": "project",
-    "start": "September 16, 2022",
-    "end": "September 18, 2022",
-    "tags": [
-      "hardware",
-      "python"
-    ],
-    "image": "HTN22 banner.jpg",
-    "links": {
-      "view": "https://youtu.be/jJyzhVwLqvY",
-      "github": "https://github.com/lydiafarag/Britafull-",
-      "devpost": "https://devpost.com/software/britafull",
-      "feature": "https://innovateon.ca/energy-drinks-and-determination-communitech/"
-    },
-    "description": {
-      "markdown": "***“The biggest cheers went to a karaoke app and to a cheeky device called the “Britafull,” a sensor that scolds roommates who neglect to refill a shared water jug.”***  [**— Communitech**](https://innovateon.ca/energy-drinks-and-determination-communitech/)",
-      "video": "jJyzhVwLqvY",
-      "markdown ": "At [Hack the North](https://hackthenorth.com), Canada’s largest hackathon, I was given the opportunity to work with Lydia Farag, Kailin Chu, and Anna Yang to create Britafull, a **Finalist (Top 12)** winning project among 1000+ participants. \n\n **Britafull** is a *sensor system solution that reminds your housemate to refill the Brita so you don’t have to*. It detects when a water container is returned empty after usage, which activates a speaker to remind them to refill it. If they fail to do so within a short timeframe, a message is sent to the group chat and written in stone.",
-      "image": "htn22_communitech.jpg",
-      "markdown  ": "This process is performed using a **force sensing resistor (FSR)** that detects applied changes in force, pressure, or mechanical stress. This analog data is passed to an **Arduino**, then converted and sent as a digital signal to our **Raspberry Pi 4**. We developed **Python** functions to check and compare the current weight against previous data and using **Twilio**’s communication API to send an SMS message to a set of contacts if the water container remains unfilled. \n\n When working with the FSRs to obtain the weight, we found that results often fluctuated as both the water and sensor settled. To work with this, we gathered data across three seconds in 500ms intervals to give us a reliable set of data points, which we cleaned up with the **numpy** library (removing outliers with standard deviation) for increased accuracy. \n\n Lastly, in our pursuit of ensuring nonconfrontational hydration for all, we created a product mock-up of Britafull to maximize utility within household routines (seen below). \n\n Modern problems require modern solutions, and here at Britafull, we know how to get results.",
-      "image ": "htn22_product.png"
-    }
-  },
-
-  {
-    "name": "MRCH",
-    "tagline": "Mini RC Hovercraft",
-    "projID": "personal-mrch",
-    "section": "project",
-    "start": "June 14, 2022",
-    "end": "July 19, 2022",
-    "tags": [
-      "hardware",
-      "cad"
-    ],
-    "image": "MRCH banner.png",
-    "links": {
-    },
-    "description": {
-      "markdown": "**MRCH** is a **Mini Remote-Controlled Hovercraft** I created to practice my product design, CAD, and manufacturing skills. Inspired by a viral TikTok detailing University of British Columbia’s second year Mechanical Engineering final project, I sought out to create my own. \n\n I started by conducting research on the evolution of modern hovercraft designs. When I understood the general functionality and component makeup of a hovercraft, I referenced online resources to design one according to personal size, cost, and weight constraints. I designed, simulated, and assembled everything in **Autodesk Invento**r before using **Ultimaker Cura** to prepare it for 3D-printing on my **Ender 3 Pro.** \n\n MRCH was created using two brushless DC motors, two brushless electric speed controllers (ESC), a LiPo battery, a Flysky GT5 RC controller, and an assortment of small hardware. To prevent excessive connective wear and improve power control, I soldered a toggle switch to the ESCs, which doubles to ensure stable electrical connection throughout the device. \n\n The hovercraft has three primary methods of movement - lift, thrust, and steer. Lift and thrust are accomplished with custom-printed propellers attached to the aforementioned DC motors. While the lift component is mounted directly in the center (directed downwards), thrust is a separate element mounted on the back of the body (directed backwards), with a rudder attached to it to steer. \n\nAlthough the concept appeared simple at its core, I had to overcome numerous unforeseen technical difficulties such as explosive ESCs, printer malfunctions, screw misalignment, and lack of hardware documentation, just to name a few. No amount of planning could account for the unforeseen. In the end, I’m proud to have created a functional prototype of a miniature hovercraft."
+      "markdown": "[**Hack the 6ix**](https://hackthe6ix.com) (HT6) is the largest summer student-run, not-for-profit hackathon based in Toronto. We take pride in the diversity and talent of our hackers, who help us become a key player in the Toronto tech ecosystem.\n\nAs a **UI/UX Design Executive in 2021/2022**, I performed competitive research and case studies to improve site experience. I used **Figma** to conceptualize user workflows and design a cohesive brand image. To develop the website and user dashboard, we worked closely with Web and Marketing to prepare handoffs to ease implementation efforts. Overall, *Hack the 6ix 2022 empowered 600+ hackers to create 90+ projects during our first hybrid event.*\n\nAs **Design Co-Director in 2022/2023**, I coordinated a team of 5 organizers to deliver the HT6 2023 visual direction, website, hacker dashboard, promotional materials, and sponsorship package across 8 months in biweekly sprints. I worked closely with department directors to prepare *Hack the 6ix 2023, which provided a space for 300+ hackers to develop 50+ projects in our return to in-person events.*\n\nAs **Co-Chair in 2023/2024**, I co-led a team of 35 organizers to organize all aspects of HT6 2024. This involved securing $20k+ in event partners, preparing 21 workshops/activities, and reviewing 2.1k applicants. ***Hack the 6ix 2024 welcomed 320+ hackers to forge 85 projects in celebration of 10 years of hacking.***\n\n Moving forward as a **Board Member** on the Hack the 6ix Board of Directors, I will be providing guidance for future Co-Chairs."
     }
   }
 ]

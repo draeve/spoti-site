@@ -10,8 +10,8 @@ function App() {
     return (
         <div className="App">
             <Splash/>
+            <Topic section="highlights" header="Highlights"/>
             <Topic section="experience" header="Experience"/>
-            <Topic section="project" header="Projects"/>
         </div>
     );
 }
